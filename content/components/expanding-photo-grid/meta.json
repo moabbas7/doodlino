@@ -1,0 +1,62 @@
+{
+  "slug": "expanding-photo-grid",
+  "name": "Expanding Photo Grid",
+  "description": "A bento grid of travel photos where a clicked card smoothly grows into a centred detail view using shared layout animation. Free React code.",
+  "category": "Effects",
+  "categorySlug": "effects",
+  "tags": [
+    "grid",
+    "layout",
+    "gallery",
+    "expand",
+    "motion"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ExpandingPhotoGrid from \"@/components/ui/expanding-photo-grid\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/expanding-photo-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "cards",
+          "description": "Each one has id, title, description and image, and optionally eyebrow and wide.",
+          "type": "PhotoGridCard[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(card: PhotoGridCard | null) => void",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ed100e66a947",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 218
+}

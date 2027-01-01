@@ -1,0 +1,113 @@
+{
+  "slug": "drifting-grid-pattern",
+  "name": "Drifting Grid Pattern",
+  "description": "An SVG grid that slowly drifts behind your content while a few cells glow and fade. Free React code.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "grid",
+    "svg",
+    "pattern",
+    "hero"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import DriftingGridPattern from \"@/components/ui/drifting-grid-pattern\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/drifting-grid-pattern.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "cellSize",
+          "description": "Size of one grid cell in px.",
+          "type": "number",
+          "default": "44"
+        },
+        {
+          "name": "speed",
+          "description": "Drift speed in px per second. 0 keeps the grid still.",
+          "type": "number",
+          "default": "12"
+        },
+        {
+          "name": "angle",
+          "description": "Drift direction in degrees (0 = right, 90 = down).",
+          "type": "number",
+          "default": "35"
+        },
+        {
+          "name": "strokeDasharray",
+          "description": "Dash pattern for the grid lines, e.g. \"4 4\". Empty for solid lines.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "squares",
+          "description": "How many cells glow at once.",
+          "type": "number",
+          "default": "14"
+        },
+        {
+          "name": "interval",
+          "description": "Milliseconds between glowing-cell refreshes.",
+          "type": "number",
+          "default": "1600"
+        },
+        {
+          "name": "fade",
+          "description": "Fade the grid out toward the edges with a radial mask.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "lineClassName",
+          "description": "Tailwind classes for the grid lines (use a text-* colour).",
+          "type": "string",
+          "default": "\"text-border\""
+        },
+        {
+          "name": "squareClassName",
+          "description": "Tailwind classes for glowing cells (use a text-* colour).",
+          "type": "string",
+          "default": "\"text-primary\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "contentClassName",
+          "description": "Classes for the content layer that sits above the grid.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6e461022ec5a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 187
+}

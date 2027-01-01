@@ -1,0 +1,78 @@
+{
+  "slug": "add-up-pie-chart",
+  "name": "Add Up Pie Chart",
+  "description": "Pick the slices you wonder about: they step out of the pie and the middle adds them up for you. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Charts",
+  "categorySlug": "charts",
+  "tags": [
+    "donut",
+    "data",
+    "sum",
+    "selection"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import AddUpPieChart from \"@/components/ui/add-up-pie-chart\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/add-up-pie-chart.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "slices",
+          "description": "Each one has label, value and color.",
+          "type": "PieSlice[]",
+          "default": "Required"
+        },
+        {
+          "name": "format",
+          "description": "Writes a value, for example with a currency.",
+          "type": "(value: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "whole",
+          "description": "What the whole pie is, shown while nothing is picked.",
+          "type": "string",
+          "default": "\"in total\""
+        },
+        {
+          "name": "defaultPicked",
+          "description": "",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3f9d02a6c1c0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 136
+}

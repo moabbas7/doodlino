@@ -1,0 +1,71 @@
+{
+  "slug": "tone-ladder-picker",
+  "name": "Tone Ladder Picker",
+  "description": "Pick a hue and get eleven even tones from 50 to 950, each with its text contrast, ready to copy as CSS variables.",
+  "category": "Editors",
+  "categorySlug": "editors",
+  "tags": [
+    "palette",
+    "oklch",
+    "contrast"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ToneLadderPicker, { toneLadder } from \"@/components/ui/tone-ladder-picker\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/tone-ladder-picker.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "name",
+          "description": "Name used in the copied CSS variables.",
+          "type": "string",
+          "default": "\"brand\""
+        },
+        {
+          "name": "defaultHue",
+          "description": "",
+          "type": "number",
+          "default": "32"
+        },
+        {
+          "name": "defaultStrength",
+          "description": "0 is grey, 1 is as strong as the screen can show.",
+          "type": "number",
+          "default": "0.85"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(tones: Tone[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "23ea19c6671e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 142
+}

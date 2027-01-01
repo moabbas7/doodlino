@@ -1,0 +1,74 @@
+{
+  "slug": "connected-steps-process",
+  "name": "Connected Steps Process",
+  "description": "A how-it-works section where numbered steps with icons sit on a line that draws itself across the page on desktop. Free React code.",
+  "category": "How It Works",
+  "categorySlug": "how-it-works",
+  "tags": [
+    "process",
+    "steps",
+    "how-it-works",
+    "timeline",
+    "onboarding"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ConnectedStepsProcess from \"@/components/ui/connected-steps-process\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/connected-steps-process.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"How it works\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "steps",
+          "description": "Each one has title and description, and optionally number and icon.",
+          "type": "ProcessStep[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "387a5439a4c4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 135
+}

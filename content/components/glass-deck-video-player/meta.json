@@ -1,0 +1,86 @@
+{
+  "slug": "glass-deck-video-player",
+  "name": "Glass Deck Video Player",
+  "description": "A video player with a frosted glass control deck that slides away while playing, plus seek, volume, full screen and keyboard shortcuts. Free React code.",
+  "category": "Media Players",
+  "categorySlug": "media-players",
+  "tags": [
+    "video",
+    "player",
+    "media",
+    "controls",
+    "keyboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlassDeckVideoPlayer from \"@/components/ui/glass-deck-video-player\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/glass-deck-video-player.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "src",
+          "description": "Video file URL. Without it the player runs a silent preview clock over the poster.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "poster",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Chasing the Northern Lights\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "\"Episode 3 · Tromsø after midnight\""
+        },
+        {
+          "name": "previewDuration",
+          "description": "Length in seconds used by the preview clock when no src is given.",
+          "type": "number",
+          "default": "154"
+        },
+        {
+          "name": "seekStep",
+          "description": "Seconds jumped by the arrow keys and skip buttons.",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "12ea4c914372",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 404
+}

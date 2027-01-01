@@ -1,0 +1,79 @@
+{
+  "slug": "blueprint-hero",
+  "name": "Blueprint Hero",
+  "description": "A construction hero on blueprint paper: letters drop into place, dimension lines draw themselves and a crosshair tracks the pointer. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "construction",
+    "blueprint",
+    "typography",
+    "architecture"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import BlueprintHero from \"@/components/ui/blueprint-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/blueprint-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "word",
+          "description": "",
+          "type": "string",
+          "default": "\"ATLAS\""
+        },
+        {
+          "name": "company",
+          "description": "",
+          "type": "string",
+          "default": "\"Atlas Build Co.\""
+        },
+        {
+          "name": "tagline",
+          "description": "",
+          "type": "string",
+          "default": "\"Built to outlast the drawings.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "sheet",
+          "description": "Contents of the title block in the corner.",
+          "type": "{ project: string; number: string; scale: string; date: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "83b5074aba07",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 167
+}

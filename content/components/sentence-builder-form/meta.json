@@ -1,0 +1,73 @@
+{
+  "slug": "sentence-builder-form",
+  "name": "Sentence Builder Form",
+  "description": "A form that reads as a sentence. Every blank grows with what is written into it, and the ones left open are named.",
+  "category": "Forms",
+  "categorySlug": "forms",
+  "tags": [
+    "form",
+    "validation",
+    "booking",
+    "contact"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SentenceBuilderForm from \"@/components/ui/sentence-builder-form\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sentence-builder-form.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "sentence",
+          "description": "Words and fields in the order they are read. A line break is \"\\n\".",
+          "type": "(string | SentenceField)[]",
+          "default": "Required"
+        },
+        {
+          "name": "action",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onSubmit",
+          "description": "",
+          "type": "(values: Record<string, string>) => void | Promise<void>",
+          "default": "Required"
+        },
+        {
+          "name": "done",
+          "description": "Takes the place of the form once it is sent.",
+          "type": "(values: Record<string, string>) => ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a647f4dd356d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 135
+}

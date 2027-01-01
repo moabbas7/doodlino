@@ -1,0 +1,97 @@
+{
+  "slug": "text-effect",
+  "name": "Text Effect",
+  "description": "Animates any text per word, character or line with five presets: fade, blur, slide, scale and rise. Screen readers hear the full sentence. Free React code.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "animation",
+    "reveal",
+    "typography"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TextEffect from \"@/components/ui/text-effect\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/text-effect.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "preset",
+          "description": "",
+          "type": "\"fade\" | \"blur\" | \"slide\" | \"scale\" | \"rise\"",
+          "default": "\"blur\""
+        },
+        {
+          "name": "per",
+          "description": "",
+          "type": "\"word\" | \"char\" | \"line\"",
+          "default": "\"word\""
+        },
+        {
+          "name": "as",
+          "description": "Element to render.",
+          "type": "\"p\" | \"h1\" | \"h2\" | \"h3\" | \"span\" | \"div\"",
+          "default": "\"p\""
+        },
+        {
+          "name": "stagger",
+          "description": "Seconds between two pieces.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "delay",
+          "description": "Seconds before the first piece moves.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "inView",
+          "description": "Play when scrolled into view instead of on mount.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "trigger",
+          "description": "Change this value to play the effect again.",
+          "type": "string | number",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6aa465824782",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 99
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "toast-save",
+  "name": "Toast Save",
+  "description": "An ‘unsaved changes’ toast that morphs through saving and success states. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "toast",
+    "save",
+    "state",
+    "notification"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "framer-motion",
+    "lucide-react",
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+  ],
+  "importLine": "import { ToastSave } from \"@/components/ui/toast-save\";",
+  "install": "npm i framer-motion lucide-react @radix-ui/react-slot class-variance-authority",
+  "files": [
+    {
+      "path": "components/ui/toast-save.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/spinner.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "state",
+          "description": "",
+          "type": "\"initial\" | \"loading\" | \"success\"",
+          "default": "Required"
+        },
+        {
+          "name": "onReset",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "onSave",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "loadingText",
+          "description": "",
+          "type": "string",
+          "default": "\"Saving\""
+        },
+        {
+          "name": "successText",
+          "description": "",
+          "type": "string",
+          "default": "\"Changes Saved\""
+        },
+        {
+          "name": "initialText",
+          "description": "",
+          "type": "string",
+          "default": "\"Unsaved changes\""
+        },
+        {
+          "name": "resetText",
+          "description": "",
+          "type": "string",
+          "default": "\"Reset\""
+        },
+        {
+          "name": "saveText",
+          "description": "",
+          "type": "string",
+          "default": "\"Save\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8be7d466d1ed",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 472
+}

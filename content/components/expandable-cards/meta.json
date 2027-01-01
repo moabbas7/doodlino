@@ -1,0 +1,54 @@
+{
+  "slug": "expandable-cards",
+  "name": "Expandable Cards",
+  "description": "Cards that grow into a full detail dialog with a shared-layout animation, image and title flying into place, and shrink back. Free React code.",
+  "category": "Cards",
+  "categorySlug": "cards",
+  "tags": [
+    "cards",
+    "dialog",
+    "expand"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ExpandableCards from \"@/components/ui/expandable-cards\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/expandable-cards.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has id, title, tag, image, summary and body.",
+          "type": "ExpandableCard[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e43909c50fc3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 147
+}

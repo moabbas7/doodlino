@@ -1,0 +1,98 @@
+{
+  "slug": "sliding-tab-table",
+  "name": "Sliding Tab Table",
+  "description": "An invoices table with status tabs that filter the rows, live counts and a sliding underline. Free React code.",
+  "category": "Tabs",
+  "categorySlug": "tabs",
+  "tags": [
+    "tabs",
+    "table",
+    "filter",
+    "invoices",
+    "dashboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SlidingTabTable from \"@/components/ui/sliding-tab-table\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sliding-tab-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "rows",
+          "description": "Each one has id, customer, email, plan, amount, date and status, and optionally avatar.",
+          "type": "InvoiceRow[]",
+          "default": "Built in"
+        },
+        {
+          "name": "tabs",
+          "description": "Each one has value and label.",
+          "type": "TableTab[]",
+          "default": "Built in"
+        },
+        {
+          "name": "value",
+          "description": "Controlled active tab.",
+          "type": "TableTab[\"value\"]",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "Initial tab when uncontrolled.",
+          "type": "TableTab[\"value\"]",
+          "default": "\"all\""
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(value: TableTab[\"value\"]) => void",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Invoices\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "\"Payments from the last 30 days.\""
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"USD\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f322fbbcc8ab",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 241
+}

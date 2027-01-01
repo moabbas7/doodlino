@@ -1,0 +1,99 @@
+{
+  "slug": "price-histogram-slider",
+  "name": "Price Histogram Slider",
+  "description": "A price range with a chart of what there is to find at each price. Drag either end, move the whole range, or type the numbers.",
+  "category": "Sliders",
+  "categorySlug": "sliders",
+  "tags": [
+    "histogram",
+    "booking",
+    "keyboard"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import PriceHistogramSlider from \"@/components/ui/price-histogram-slider\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/price-histogram-slider.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "prices",
+          "description": "One price for every offer.",
+          "type": "number[]",
+          "default": "Required"
+        },
+        {
+          "name": "noun",
+          "description": "What the prices belong to: \"42 rooms\".",
+          "type": "string",
+          "default": "\"results\""
+        },
+        {
+          "name": "min",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "step",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "bars",
+          "description": "",
+          "type": "number",
+          "default": "32"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"USD\""
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "[number, number]",
+          "default": "None"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(value: [number, number]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "87ee3c135fd3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 161
+}

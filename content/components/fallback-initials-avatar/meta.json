@@ -1,0 +1,125 @@
+{
+  "slug": "fallback-initials-avatar",
+  "name": "Fallback Initials Avatar",
+  "description": "A user avatar with size, shape and status variants that falls back to coloured initials when the photo is missing or fails to load. Free React code.",
+  "category": "Badges",
+  "categorySlug": "badges",
+  "tags": [
+    "avatar",
+    "initials",
+    "profile",
+    "status",
+    "user"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import FallbackInitialsAvatar, { AvatarStack } from \"@/components/ui/fallback-initials-avatar\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/fallback-initials-avatar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "FallbackInitialsAvatar",
+      "rows": [
+        {
+          "name": "name",
+          "description": "Full name, used for the alt text and the initials fallback.",
+          "type": "string",
+          "default": "\"Maya Lindqvist\""
+        },
+        {
+          "name": "src",
+          "description": "Image URL. When it is missing or fails to load, initials are shown.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "shape",
+          "description": "",
+          "type": "\"circle\" | \"rounded\" | \"square\"",
+          "default": "\"circle\""
+        },
+        {
+          "name": "status",
+          "description": "",
+          "type": "\"online\" | \"away\" | \"busy\" | \"offline\"",
+          "default": "None"
+        },
+        {
+          "name": "ring",
+          "description": "Draw a ring around the avatar (useful in stacks or on images).",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "fallbackTone",
+          "description": "Use a soft tinted fallback derived from the name, or the neutral muted style.",
+          "type": "\"tinted\" | \"muted\"",
+          "default": "\"tinted\""
+        },
+        {
+          "name": "onClick",
+          "description": "Makes the avatar a focusable button.",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "AvatarStack",
+      "rows": [
+        {
+          "name": "people",
+          "description": "",
+          "type": "{ name: string; src?: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "4"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "46b8cd2c13ba",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 193
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "caret-typewriter-text",
+  "name": "Caret Typewriter Text",
+  "description": "Text that types itself out one letter at a time when it scrolls into view, with a blinking caret. Free React code.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "typewriter",
+    "text",
+    "animation",
+    "caret",
+    "headline"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import CaretTypewriterText from \"@/components/ui/caret-typewriter-text\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/caret-typewriter-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "text",
+          "description": "One phrase, or several that are typed and erased in turn.",
+          "type": "string | string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "speed",
+          "description": "Milliseconds per typed letter.",
+          "type": "number",
+          "default": "55"
+        },
+        {
+          "name": "deleteSpeed",
+          "description": "Milliseconds per erased letter.",
+          "type": "number",
+          "default": "30"
+        },
+        {
+          "name": "pause",
+          "description": "Pause after a phrase is fully typed.",
+          "type": "number",
+          "default": "1600"
+        },
+        {
+          "name": "delay",
+          "description": "Delay before typing starts once in view.",
+          "type": "number",
+          "default": "200"
+        },
+        {
+          "name": "loop",
+          "description": "Keep cycling through phrases. With one phrase and loop off, it types once and stops.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "cursor",
+          "description": "Show the blinking caret.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "as",
+          "description": "Element to render, e.g. \"h1\", \"p\" or \"span\".",
+          "type": "ElementType",
+          "default": "\"span\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "cursorClassName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onPhraseComplete",
+          "description": "Called each time a phrase finishes typing.",
+          "type": "(index: number) => void",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f0bc23a94f85",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 128
+}

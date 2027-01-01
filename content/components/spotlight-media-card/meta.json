@@ -1,0 +1,116 @@
+{
+  "slug": "spotlight-media-card",
+  "name": "Spotlight Media Card",
+  "description": "A content card with media, header, body and footer slots. A soft spotlight follows the pointer while the image zooms and the card lifts. Free React code.",
+  "category": "Cards",
+  "categorySlug": "cards",
+  "tags": [
+    "card",
+    "media",
+    "spotlight",
+    "hover",
+    "blog",
+    "grid"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SpotlightMediaCard from \"@/components/ui/spotlight-media-card\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spotlight-media-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "Card heading.",
+          "type": "string",
+          "default": "\"Designing calm interfaces for busy teams\""
+        },
+        {
+          "name": "description",
+          "description": "Short supporting copy under the title.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "eyebrow",
+          "description": "Small label above the title, e.g. a category.",
+          "type": "string",
+          "default": "\"Case study\""
+        },
+        {
+          "name": "badge",
+          "description": "Optional badge pinned to the media corner, e.g. \"New\".",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "image",
+          "description": "Media image url. Leave empty for a text-only card.",
+          "type": "string",
+          "default": "\"https://picsum.photos/seed/calm/800/450\""
+        },
+        {
+          "name": "imageAlt",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "href",
+          "description": "Makes the whole card a link (the title becomes the link target).",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "Extra body content rendered under the description.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "footer",
+          "description": "Footer content, e.g. author, stats or buttons.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "actions",
+          "description": "Actions shown on the right side of the footer. Buttons stay clickable above the card link.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "aspect",
+          "description": "Media aspect ratio.",
+          "type": "\"video\" | \"square\" | \"wide\"",
+          "default": "\"video\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e7ba9f26d4e0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 152
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "sliding-digit-countdown",
+  "name": "Sliding Digit Countdown",
+  "description": "A live countdown to a target date and time zone where every changing digit slides into place. Free React code.",
+  "category": "Clocks",
+  "categorySlug": "clocks",
+  "tags": [
+    "countdown",
+    "timer",
+    "digits",
+    "launch",
+    "clock"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import SlidingDigitCountdown from \"@/components/ui/sliding-digit-countdown\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/sliding-digit-countdown.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "target",
+          "description": "Target moment as an ISO string with offset, e.g. \"2027-03-01T09:00:00-05:00\", or a timestamp in ms.",
+          "type": "string | number",
+          "default": "\"2027-03-01T09:00:00-05:00\""
+        },
+        {
+          "name": "timeZone",
+          "description": "IANA time zone used to show the target, e.g. \"America/New_York\".",
+          "type": "string",
+          "default": "\"America/New_York\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Launch week\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Fernway 5.0 goes live in\""
+        },
+        {
+          "name": "doneLabel",
+          "description": "Shown once the target has passed.",
+          "type": "string",
+          "default": "\"We're live. Thanks for waiting.\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0a19addf5c52",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 150
+}

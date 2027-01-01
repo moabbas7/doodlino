@@ -1,0 +1,73 @@
+{
+  "slug": "ripple-wave-line",
+  "name": "Ripple Wave Line",
+  "description": "An SVG line that draws itself in, then bends toward the pointer and ripples back like a plucked string. Free React code.",
+  "category": "SVG Animations",
+  "categorySlug": "svg-animations",
+  "tags": [
+    "svg",
+    "line",
+    "wave",
+    "interactive",
+    "divider"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import RippleWaveLine from \"@/components/ui/ripple-wave-line\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/ripple-wave-line.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "stroke",
+          "description": "Any CSS colour; defaults to the text colour.",
+          "type": "string",
+          "default": "\"currentColor\""
+        },
+        {
+          "name": "strokeWidth",
+          "description": "",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "drawDuration",
+          "description": "Seconds for the line to draw itself in.",
+          "type": "number",
+          "default": "1.4"
+        },
+        {
+          "name": "strength",
+          "description": "How far the line can bend, in px.",
+          "type": "number",
+          "default": "70"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5ff17242be7e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 104
+}

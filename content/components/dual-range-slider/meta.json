@@ -1,0 +1,87 @@
+{
+  "slug": "dual-range-slider",
+  "name": "Dual Range Slider",
+  "description": "A two-thumb range slider with drag, click-to-jump, keyboard steps and value bubbles. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Sliders",
+  "categorySlug": "sliders",
+  "tags": [
+    "slider",
+    "range",
+    "dual"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import DualRangeSlider from \"@/components/ui/dual-range-slider\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/dual-range-slider.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "min",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "100"
+        },
+        {
+          "name": "step",
+          "description": "",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "[number, number]",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: [number, number]) => void",
+          "default": "Required"
+        },
+        {
+          "name": "format",
+          "description": "",
+          "type": "(v: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Range\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8790d5ea8739",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 107
+}

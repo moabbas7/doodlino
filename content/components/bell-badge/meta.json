@@ -1,0 +1,55 @@
+{
+  "slug": "bell-badge",
+  "name": "Bell Badge",
+  "description": "A notification bell that swings when something new lands; the red badge pops and rolls to the new count, and the panel lists items. Free React code.",
+  "category": "Badges",
+  "categorySlug": "badges",
+  "tags": [
+    "badge",
+    "notification",
+    "bell",
+    "counter"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import BellBadge from \"@/components/ui/bell-badge\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/bell-badge.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "initial",
+          "description": "Unread count to start with.",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "10534778932a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 151
+}

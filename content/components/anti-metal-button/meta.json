@@ -1,0 +1,69 @@
+{
+  "slug": "anti-metal-button",
+  "name": "Anti Metal Button",
+  "description": "A glossy CTA button with a lime accent tab of dot-matrix chevrons that ripple in a wave and slide across the whole button on hover. Free React code.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "cta",
+    "hover",
+    "chevron",
+    "animation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import { AntiMetalButton } from \"@/components/ui/anti-metal-button\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/anti-metal-button.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/anti-metal-button.css",
+      "lang": "css"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "Text shown on the button; falls back to children, then \"Book a demo\".",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "accentFrom",
+          "description": "Top colour of the sliding accent panel.",
+          "type": "string",
+          "default": "\"#d6f54a\""
+        },
+        {
+          "name": "accentTo",
+          "description": "Bottom colour of the sliding accent panel.",
+          "type": "string",
+          "default": "\"#c5ea2c\""
+        },
+        {
+          "name": "dotColor",
+          "description": "Colour of the animated chevron dots.",
+          "type": "string",
+          "default": "\"#0f0f0f\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0c46d4160fc3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

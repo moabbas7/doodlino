@@ -1,0 +1,80 @@
+{
+  "slug": "orbital-milestone-timeline",
+  "name": "Orbital Milestone Timeline",
+  "description": "Milestones orbit a glowing core. Picking one pauses the orbit, opens its details and lights up the milestones linked to it.",
+  "category": "Timelines",
+  "categorySlug": "timelines",
+  "tags": [
+    "timeline",
+    "orbit",
+    "roadmap",
+    "milestones",
+    "radial"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import OrbitalMilestoneTimeline from \"@/components/ui/orbital-milestone-timeline\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbital-milestone-timeline.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "events",
+          "description": "Each one has id, date, title and description, and optionally status, progress and related.",
+          "type": "OrbitEvent[]",
+          "default": "Built in"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Product roadmap\""
+        },
+        {
+          "name": "speed",
+          "description": "Seconds for one full turn of the orbit.",
+          "type": "number",
+          "default": "60"
+        },
+        {
+          "name": "defaultActiveId",
+          "description": "",
+          "type": "string | null",
+          "default": "null"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(event: OrbitEvent | null) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "7438b7b99e16",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 288
+}

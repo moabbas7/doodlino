@@ -1,0 +1,83 @@
+{
+  "slug": "collapsible-sidebar",
+  "name": "Collapsible Sidebar",
+  "description": "An app sidebar with sections and badges that collapses smoothly to an icon rail. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Sidebars",
+  "categorySlug": "sidebars",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "collapse"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import CollapsibleSidebar from \"@/components/ui/collapsible-sidebar\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/collapsible-sidebar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "sections",
+          "description": "",
+          "type": "{ title?: string; links: SidebarLink[] }[]",
+          "default": "Required"
+        },
+        {
+          "name": "footer",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "defaultCollapsed",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "active",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(label: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a6d4f79905e8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 100
+}

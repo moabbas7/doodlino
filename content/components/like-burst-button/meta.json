@@ -1,0 +1,67 @@
+{
+  "slug": "like-burst-button",
+  "name": "Like Burst Button",
+  "description": "A like button whose heart springs in, bursts into a ring of confetti and rolls the counter to the next number.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "like",
+    "heart",
+    "confetti",
+    "counter"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LikeBurstButton from \"@/components/ui/like-burst-button\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/like-burst-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "count",
+          "description": "Starting like count.",
+          "type": "number",
+          "default": "128"
+        },
+        {
+          "name": "defaultLiked",
+          "description": "Starts liked.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(liked: boolean, count: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d1b88a63d7fe",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 107
+}

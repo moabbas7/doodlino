@@ -1,0 +1,73 @@
+{
+  "slug": "playlist-sorter",
+  "name": "Playlist Sorter",
+  "description": "A playlist you put in order by dragging or with the arrow keys, with drawn covers and a running time that keeps up.",
+  "category": "Lists",
+  "categorySlug": "lists",
+  "tags": [
+    "sortable",
+    "playlist",
+    "music",
+    "reorder"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PlaylistSorter from \"@/components/ui/playlist-sorter\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/playlist-sorter.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "tracks",
+          "description": "Each one has id, title, artist, length and cover.",
+          "type": "PlaylistTrack[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultPlaying",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onReorder",
+          "description": "",
+          "type": "(tracks: PlaylistTrack[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a1e92107dfc7",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 194
+}

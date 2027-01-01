@@ -1,0 +1,97 @@
+{
+  "slug": "story-ring-avatar",
+  "name": "Story Ring Avatar",
+  "description": "An avatar with a turning story ring, status dot, unread badge and coloured initials when the photo fails to load.",
+  "category": "Avatars",
+  "categorySlug": "avatars",
+  "tags": [
+    "avatar",
+    "profile",
+    "status",
+    "badge",
+    "stories"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import StoryRingAvatar from \"@/components/ui/story-ring-avatar\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/story-ring-avatar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "src",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "shape",
+          "description": "",
+          "type": "\"circle\" | \"rounded\"",
+          "default": "\"circle\""
+        },
+        {
+          "name": "ring",
+          "description": "\"new\" draws a turning gradient ring, \"seen\" a quiet grey one.",
+          "type": "\"none\" | \"new\" | \"seen\"",
+          "default": "\"none\""
+        },
+        {
+          "name": "status",
+          "description": "",
+          "type": "\"online\" | \"away\" | \"busy\" | \"offline\"",
+          "default": "None"
+        },
+        {
+          "name": "count",
+          "description": "Unread count shown on a badge; over 99 shows 99+.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "onClick",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6262e8380cc3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 99
+}

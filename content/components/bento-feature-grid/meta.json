@@ -1,0 +1,73 @@
+{
+  "slug": "bento-feature-grid",
+  "name": "Bento Feature Grid",
+  "description": "A features section in a bento layout, fed by a typed features array with an icon, title and description per card. Free React code.",
+  "category": "Features",
+  "categorySlug": "features",
+  "tags": [
+    "features",
+    "bento",
+    "grid",
+    "saas",
+    "section"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import BentoFeatureGrid from \"@/components/ui/bento-feature-grid\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/bento-feature-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Platform\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "features",
+          "description": "Each one has icon, title and description, and optionally stat, statLabel and wide.",
+          "type": "BentoFeature[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5c35fd0a809e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 125
+}

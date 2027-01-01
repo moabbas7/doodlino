@@ -1,0 +1,112 @@
+{
+  "slug": "credit-card-form",
+  "name": "Credit Card Form",
+  "description": "A checkout form with a live credit-card preview that flips and fills in as you type. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Forms",
+  "categorySlug": "forms",
+  "tags": [
+    "form",
+    "payment",
+    "card",
+    "checkout"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import { CreditCardForm } from \"@/components/ui/credit-card-form\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/credit-card-form.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "defaultNumber",
+          "description": "Prefill values (optional).",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultHolder",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultMonth",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultYear",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultCVV",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "maskMiddle",
+          "description": "Mask digits 5..12 with * on the card front.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "ring1",
+          "description": "Override gradient accent rings (front/back :before/:after).",
+          "type": "string",
+          "default": "\"#ff6be7\""
+        },
+        {
+          "name": "ring2",
+          "description": "",
+          "type": "string",
+          "default": "\"#7288ff\""
+        },
+        {
+          "name": "showSubmit",
+          "description": "Show a submit button.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onChange",
+          "description": "Live change callback.",
+          "type": "(state: CardState, validity: CardValidity) => void",
+          "default": "None"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Submit callback.",
+          "type": "(state: CardState, validity: CardValidity) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Class for wrapping container.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "09761f66eddf",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 649
+}

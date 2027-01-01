@@ -1,0 +1,103 @@
+{
+  "slug": "orbit-beam-frame",
+  "name": "Orbit Beam Frame",
+  "description": "A wrapper that puts a thin border around any content with one, two or three light beams travelling along the rounded edge at a steady speed. Free React code.",
+  "category": "Borders",
+  "categorySlug": "borders",
+  "tags": [
+    "border",
+    "beam",
+    "glow",
+    "wrapper",
+    "svg"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import OrbitBeamFrame from \"@/components/ui/orbit-beam-frame\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-beam-frame.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "color",
+          "description": "Beam colour; any CSS colour or a theme variable such as \"var(--primary)\".",
+          "type": "string",
+          "default": "\"var(--primary)\""
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one lap.",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "width",
+          "description": "Border thickness in px.",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "radius",
+          "description": "Corner radius in px, matched by the inner surface.",
+          "type": "number",
+          "default": "20"
+        },
+        {
+          "name": "length",
+          "description": "Share of the edge the beam covers, 0 to 1.",
+          "type": "number",
+          "default": "0.18"
+        },
+        {
+          "name": "beams",
+          "description": "Beams spaced evenly around the edge.",
+          "type": "1 | 2 | 3",
+          "default": "1"
+        },
+        {
+          "name": "paused",
+          "description": "Pause the beam (it also stops for reduced motion).",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "innerClassName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6f4533c1b1ae",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 77
+}

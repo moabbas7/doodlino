@@ -1,0 +1,79 @@
+{
+  "slug": "paper-theatre-parallax",
+  "name": "Paper Theatre Parallax",
+  "description": "Sheets of cut paper stand one behind the other and move by their distance, so a flat drawing becomes a stage.",
+  "category": "Scroll Animations",
+  "categorySlug": "scroll-animations",
+  "tags": [
+    "parallax",
+    "scroll",
+    "paper",
+    "depth",
+    "illustration"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import PaperTheatreParallax from \"@/components/ui/paper-theatre-parallax\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/paper-theatre-parallax.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "layers",
+          "description": "From back to front. Each one has art and depth.",
+          "type": "TheatreLayer[]",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "frame",
+          "description": "Colour of the frame around the stage.",
+          "type": "string",
+          "default": "\"#a63a2b\""
+        },
+        {
+          "name": "travel",
+          "description": "How far the front layer travels, in pixels.",
+          "type": "number",
+          "default": "46"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "fb30689bd1e0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 77
+}

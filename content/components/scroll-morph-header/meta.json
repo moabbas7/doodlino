@@ -1,0 +1,79 @@
+{
+  "slug": "scroll-morph-header",
+  "name": "Scroll Morph Header",
+  "description": "A full-width header that morphs into a floating frosted pill on scroll, with a slide-down mobile drawer that closes on Escape.",
+  "category": "Navigation",
+  "categorySlug": "navigation",
+  "tags": [
+    "header",
+    "navbar",
+    "scroll",
+    "sticky"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ScrollMorphHeader from \"@/components/ui/scroll-morph-header\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/scroll-morph-header.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Built in"
+        },
+        {
+          "name": "links",
+          "description": "Each one has label and href.",
+          "type": "HeaderLink[]",
+          "default": "Built in"
+        },
+        {
+          "name": "cta",
+          "description": "It has label and href.",
+          "type": "HeaderLink",
+          "default": "{ label: \"Get started\", href: \"#start\" }"
+        },
+        {
+          "name": "threshold",
+          "description": "Scroll distance in px before the bar turns into a floating pill.",
+          "type": "number",
+          "default": "24"
+        },
+        {
+          "name": "scrollRef",
+          "description": "Element that scrolls; defaults to the window. Useful inside a preview frame.",
+          "type": "RefObject<HTMLElement | null>",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "54eea27e4892",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 175
+}

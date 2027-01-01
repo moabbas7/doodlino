@@ -1,0 +1,86 @@
+{
+  "slug": "spotlight-collab-roster",
+  "name": "Spotlight Collab Roster",
+  "description": "A minimal \"Let's work together\" section whose giant headline rolls into a bold call to action on hover. Free React code.",
+  "category": "Team",
+  "categorySlug": "team",
+  "tags": [
+    "team",
+    "cta",
+    "hover",
+    "portfolio",
+    "agency"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SpotlightCollabRoster from \"@/components/ui/spotlight-collab-roster\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spotlight-collab-roster.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Available for new projects\""
+        },
+        {
+          "name": "headline",
+          "description": "First line of the big call to action.",
+          "type": "string",
+          "default": "\"Let's work\""
+        },
+        {
+          "name": "hoverHeadline",
+          "description": "Second line, revealed with the hover effect.",
+          "type": "string",
+          "default": "\"together\""
+        },
+        {
+          "name": "ctaHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#contact\""
+        },
+        {
+          "name": "availability",
+          "description": "",
+          "type": "string",
+          "default": "\"Booking from March, two slots left\""
+        },
+        {
+          "name": "members",
+          "description": "Each one has name, role and photo, and optionally socials.",
+          "type": "RosterMember[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1c25932d2a5b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 183
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "auth-card",
+  "name": "Auth Card",
+  "description": "A sign-in / sign-up card that morphs between modes, with passkey and magic-link buttons and inline errors. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Sign In",
+  "categorySlug": "sign-in",
+  "tags": [
+    "login",
+    "auth",
+    "form"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import AuthCard from \"@/components/ui/auth-card\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/auth-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "ReactNode",
+          "default": "\"Acme\""
+        },
+        {
+          "name": "defaultMode",
+          "description": "",
+          "type": "\"sign-in\" | \"sign-up\"",
+          "default": "\"sign-in\""
+        },
+        {
+          "name": "onSubmit",
+          "description": "Return a string to show it as an error.",
+          "type": "(mode: Mode, values: AuthValues) => Promise<string | void> | string | void",
+          "default": "None"
+        },
+        {
+          "name": "onProvider",
+          "description": "",
+          "type": "(provider: \"passkey\" | \"email-link\") => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "44328e881e4e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 151
+}

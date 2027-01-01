@@ -1,0 +1,70 @@
+{
+  "slug": "rotating-words",
+  "name": "Rotating Words",
+  "description": "A headline whose middle word rotates through a list with a blur-and-slide transition and a gradient fill. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "headline",
+    "rotate",
+    "words"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import RotatingWords from \"@/components/ui/rotating-words\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/rotating-words.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "before",
+          "description": "",
+          "type": "string",
+          "default": "\"Build\""
+        },
+        {
+          "name": "words",
+          "description": "",
+          "type": "string[]",
+          "default": "[\"faster\", \"cleaner\", \"bolder\", \"together\"]"
+        },
+        {
+          "name": "after",
+          "description": "",
+          "type": "string",
+          "default": "\"interfaces.\""
+        },
+        {
+          "name": "interval",
+          "description": "Milliseconds each word stays.",
+          "type": "number",
+          "default": "2200"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b904f8bfdbbe",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 52
+}

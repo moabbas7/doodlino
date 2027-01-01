@@ -1,0 +1,74 @@
+{
+  "slug": "offscreen-drift-gallery",
+  "name": "Offscreen Drift Gallery",
+  "description": "A full-width image carousel that bleeds off the right edge of the page, with snap scrolling, arrow controls and a keyboard-friendly lightbox. Free React code.",
+  "category": "Galleries",
+  "categorySlug": "galleries",
+  "tags": [
+    "gallery",
+    "carousel",
+    "lightbox",
+    "portfolio",
+    "images"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import OffscreenDriftGallery from \"@/components/ui/offscreen-drift-gallery\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/offscreen-drift-gallery.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Field notes\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Places that slowed us down\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "images",
+          "description": "Each one has src, alt and title, and optionally caption.",
+          "type": "DriftGalleryImage[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8da340eb2a78",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 224
+}

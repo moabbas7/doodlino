@@ -1,0 +1,67 @@
+{
+  "slug": "lift-media-card-grid",
+  "name": "Lift Media Card Grid",
+  "description": "Content cards that lift on hover while their image zooms, with a tag, title, author details and a bookmark toggle, in a responsive grid. Free React code.",
+  "category": "Cards",
+  "categorySlug": "cards",
+  "tags": [
+    "card",
+    "grid",
+    "media",
+    "blog",
+    "hover"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import LiftMediaCardGrid from \"@/components/ui/lift-media-card-grid\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/lift-media-card-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"From the journal\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "items",
+          "description": "Each one has title, and optionally description, href, media, tag, meta, actionLabel, bookmarkable, defaultBookmarked, onBookmarkChange, children and className.",
+          "type": "LiftMediaCardProps[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "376c32099f11",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 185
+}

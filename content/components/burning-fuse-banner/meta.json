@@ -1,0 +1,98 @@
+{
+  "slug": "burning-fuse-banner",
+  "name": "Burning Fuse Banner",
+  "description": "A banner on a fuse: a spark burns around the edge to show the time left, and waits while you point at it. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "notification",
+    "banner",
+    "undo",
+    "timer",
+    "countdown"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import BurningFuseBanner from \"@/components/ui/burning-fuse-banner\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/burning-fuse-banner.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "",
+          "type": "boolean",
+          "default": "Required"
+        },
+        {
+          "name": "onClose",
+          "description": "",
+          "type": "() => void",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "tone",
+          "description": "",
+          "type": "\"info\" | \"success\" | \"error\"",
+          "default": "None"
+        },
+        {
+          "name": "action",
+          "description": "A button that is worth hurrying for, such as \"Undo\".",
+          "type": "{ label: string; onClick: () => void }",
+          "default": "None"
+        },
+        {
+          "name": "seconds",
+          "description": "Seconds until the fuse has burned down. 0 keeps the banner.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "icon",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "40c2329d5197",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 107
+}

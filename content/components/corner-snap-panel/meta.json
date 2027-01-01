@@ -1,0 +1,90 @@
+{
+  "slug": "corner-snap-panel",
+  "name": "Corner Snap Panel",
+  "description": "A small floating window you can throw: it lands in the corner it was heading for and folds up to a bar. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Widgets",
+  "categorySlug": "widgets",
+  "tags": [
+    "draggable",
+    "snap",
+    "timer"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CornerSnapPanel from \"@/components/ui/corner-snap-panel\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/corner-snap-panel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "summary",
+          "description": "Shown next to the title while the panel is folded up.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "defaultCorner",
+          "description": "",
+          "type": "\"top-left\" | \"top-right\" | \"bottom-left\" | \"bottom-right\"",
+          "default": "\"bottom-right\""
+        },
+        {
+          "name": "defaultFolded",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "inset",
+          "description": "Distance from the edges, in pixels.",
+          "type": "number",
+          "default": "16"
+        },
+        {
+          "name": "onCornerChange",
+          "description": "",
+          "type": "(corner: PanelCorner) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5eb8b2ab0b33",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 114
+}

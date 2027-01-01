@@ -1,0 +1,79 @@
+{
+  "slug": "centered-faq",
+  "name": "Centered FAQ",
+  "description": "A centred FAQ with smooth height animation, a plus that turns into a close mark and proper accordion semantics.",
+  "category": "Accordions",
+  "categorySlug": "accordions",
+  "tags": [
+    "faq",
+    "accordion",
+    "questions",
+    "support"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CenteredFaq from \"@/components/ui/centered-faq\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/centered-faq.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Frequently asked questions\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "items",
+          "description": "Each one has question and answer.",
+          "type": "FaqItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "multiple",
+          "description": "Allow several answers open at once.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "contact",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "dd8cffb354d1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 127
+}

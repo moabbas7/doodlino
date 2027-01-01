@@ -1,0 +1,72 @@
+{
+  "slug": "swatch-studio-picker",
+  "name": "Swatch Studio Picker",
+  "description": "A colour picker with a saturation and brightness field, hue rail, hex field, saved swatches and eyedropper that shows live contrast. Free React code.",
+  "category": "Editors",
+  "categorySlug": "editors",
+  "tags": [
+    "colour",
+    "hex",
+    "editor",
+    "accessibility"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SwatchStudioPicker from \"@/components/ui/swatch-studio-picker\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/swatch-studio-picker.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "Hex colour, e.g. \"#6366f1\".",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(hex: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "swatches",
+          "description": "Saved colours shown as swatches.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Colour\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "acb26da4041c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 179
+}

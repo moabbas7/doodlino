@@ -1,0 +1,65 @@
+{
+  "slug": "theme-reveal-toggle",
+  "name": "Theme Reveal Toggle",
+  "description": "A light/dark switch that reveals the new theme with a circle growing out of the button, using the View Transitions API with a spring icon swap. Free React code.",
+  "category": "Toggles",
+  "categorySlug": "toggles",
+  "tags": [
+    "theme",
+    "toggle"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ThemeRevealToggle from \"@/components/ui/theme-reveal-toggle\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/theme-reveal-toggle.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "theme",
+          "description": "Controlled theme. Leave out to let the toggle read and set the `dark` class on <html>.",
+          "type": "\"light\" | \"dark\"",
+          "default": "None"
+        },
+        {
+          "name": "onThemeChange",
+          "description": "Called with the new theme, inside the transition, so the page can re-render before the snapshot.",
+          "type": "(theme: Theme) => void",
+          "default": "None"
+        },
+        {
+          "name": "duration",
+          "description": "Length of the circular reveal in milliseconds.",
+          "type": "number",
+          "default": "650"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "328f7097ad75",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 105
+}

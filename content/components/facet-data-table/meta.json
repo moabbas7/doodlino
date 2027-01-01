@@ -1,0 +1,78 @@
+{
+  "slug": "facet-data-table",
+  "name": "Facet Data Table",
+  "description": "A typed data table with search, sortable headers, one-click facet chips per column and pagination. Free React code.",
+  "category": "Tables",
+  "categorySlug": "tables",
+  "tags": [
+    "table",
+    "sorting",
+    "filtering",
+    "pagination"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import FacetDataTable from \"@/components/ui/facet-data-table\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/facet-data-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "data",
+          "description": "",
+          "type": "T[]",
+          "default": "Required"
+        },
+        {
+          "name": "columns",
+          "description": "Each one has key and header, and optionally cell, sortable, align, facet and hideOnMobile.",
+          "type": "FacetColumn<T>[]",
+          "default": "Required"
+        },
+        {
+          "name": "pageSize",
+          "description": "",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "searchKeys",
+          "description": "Columns the search box looks through; defaults to all.",
+          "type": "(keyof T & string)[]",
+          "default": "None"
+        },
+        {
+          "name": "caption",
+          "description": "",
+          "type": "string",
+          "default": "\"Records\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f94e71225647",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 160
+}

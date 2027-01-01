@@ -1,0 +1,84 @@
+{
+  "slug": "inline-alert",
+  "name": "Inline Alert",
+  "description": "Info, success, warning and error alerts with an accent bar, an optional action and a smooth dismiss. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Alerts",
+  "categorySlug": "alerts",
+  "tags": [
+    "alert",
+    "callout",
+    "banner",
+    "message"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import InlineAlert from \"@/components/ui/inline-alert\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/inline-alert.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"info\" | \"success\" | \"warning\" | \"error\"",
+          "default": "\"info\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "action",
+          "description": "",
+          "type": "{ label: string; onClick: () => void }",
+          "default": "None"
+        },
+        {
+          "name": "dismissible",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onDismiss",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d074b75a0d46",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 79
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "recipient-chip-field",
+  "name": "Recipient Chip Field",
+  "description": "The To field of a mail app: search contacts, paste a whole list at once, and see which address has a typo. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "email",
+    "chips",
+    "autocomplete",
+    "tags",
+    "contacts"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import RecipientChipField from \"@/components/ui/recipient-chip-field\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/recipient-chip-field.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "contacts",
+          "description": "Each one has name and email, and optionally avatar.",
+          "type": "Contact[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "onChange",
+          "description": "Called with every address in the field, wrong ones included.",
+          "type": "(emails: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Name or email\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c274ff757eea",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 225
+}

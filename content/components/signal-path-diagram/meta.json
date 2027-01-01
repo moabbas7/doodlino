@@ -1,0 +1,80 @@
+{
+  "slug": "signal-path-diagram",
+  "name": "Signal Path Diagram",
+  "description": "Shows how things flow through a product: signals run along the lines, light up the middle and split to whoever listens.",
+  "category": "SVG Animations",
+  "categorySlug": "svg-animations",
+  "tags": [
+    "beam",
+    "diagram",
+    "integrations",
+    "automation",
+    "svg"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SignalPathDiagram from \"@/components/ui/signal-path-diagram\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/signal-path-diagram.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "sources",
+          "description": "Where signals start. Press one to send it. Each one has id, label, icon and color.",
+          "type": "SignalNode[]",
+          "default": "Required"
+        },
+        {
+          "name": "hub",
+          "description": "",
+          "type": "{ label: string; icon: ReactNode }",
+          "default": "Required"
+        },
+        {
+          "name": "outputs",
+          "description": "Where they end up. Each one has id, label, icon and color.",
+          "type": "SignalNode[]",
+          "default": "Required"
+        },
+        {
+          "name": "routes",
+          "description": "Which outputs a source reaches; all of them when left out.",
+          "type": "Record<string, string[]>",
+          "default": "{}"
+        },
+        {
+          "name": "every",
+          "description": "Milliseconds between two signals that start by themselves. 0 turns that off.",
+          "type": "number",
+          "default": "1700"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "512fe7a6d0ef",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 166
+}

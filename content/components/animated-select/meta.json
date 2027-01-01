@@ -1,0 +1,78 @@
+{
+  "slug": "animated-select",
+  "name": "Animated Select",
+  "description": "A custom select with icons and descriptions, a scale-in list and full keyboard support. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Selects",
+  "categorySlug": "selects",
+  "tags": [
+    "select",
+    "dropdown",
+    "listbox",
+    "combobox"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import AnimatedSelect from \"@/components/ui/animated-select\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/animated-select.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "options",
+          "description": "Each one has value and label, and optionally description and icon.",
+          "type": "SelectOption[]",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string | null",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Select…\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6cdb3f96d1a4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 131
+}

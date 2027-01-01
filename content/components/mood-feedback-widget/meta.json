@@ -1,0 +1,68 @@
+{
+  "slug": "mood-feedback-widget",
+  "name": "Mood Feedback Widget",
+  "description": "A compact feedback widget: pick one of five faces, add an optional note and send. Free React code.",
+  "category": "Widgets",
+  "categorySlug": "widgets",
+  "tags": [
+    "feedback",
+    "survey",
+    "emoji",
+    "rating",
+    "widget"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import MoodFeedbackWidget from \"@/components/ui/mood-feedback-widget\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/mood-feedback-widget.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"How was your experience?\""
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Tell us more (optional)\""
+        },
+        {
+          "name": "onSubmit",
+          "description": "Receives the feedback; resolve when saved, throw to show an error.",
+          "type": "(payload: FeedbackPayload) => Promise<void> | void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "63cb76fa2be4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 114
+}

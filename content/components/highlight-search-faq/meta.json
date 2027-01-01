@@ -1,0 +1,68 @@
+{
+  "slug": "highlight-search-faq",
+  "name": "Highlight Search FAQ",
+  "description": "Questions and answers with a search that reads the answers too. Found words light up and the best answer opens by itself.",
+  "category": "FAQs",
+  "categorySlug": "faqs",
+  "tags": [
+    "faq",
+    "search",
+    "highlight",
+    "accordion",
+    "help"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import HighlightSearchFaq from \"@/components/ui/highlight-search-faq\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/highlight-search-faq.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "items",
+          "description": "Each one has question, answer and topic.",
+          "type": "FaqEntry[]",
+          "default": "Required"
+        },
+        {
+          "name": "contact",
+          "description": "Where people go when nothing fits.",
+          "type": "{ label: string; href: string }",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "fe78fee7fa27",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 145
+}

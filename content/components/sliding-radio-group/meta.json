@@ -1,0 +1,92 @@
+{
+  "slug": "sliding-radio-group",
+  "name": "Sliding Radio Group",
+  "description": "Native radio buttons with a highlight and dot that slide to the chosen option, in list or card layout, with arrow-key support.",
+  "category": "Radio Groups",
+  "categorySlug": "radio-groups",
+  "tags": [
+    "radio",
+    "form",
+    "options",
+    "select",
+    "plan"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SlidingRadioGroup from \"@/components/ui/sliding-radio-group\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sliding-radio-group.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "legend",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "options",
+          "description": "Each one has value and label, and optionally description, icon and disabled.",
+          "type": "RadioOption[]",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(value: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "variant",
+          "description": "\"list\" = rows with a radio dot; \"cards\" = selectable tiles.",
+          "type": "\"list\" | \"cards\"",
+          "default": "\"list\""
+        },
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "036253c81a51",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 113
+}

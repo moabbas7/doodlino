@@ -1,0 +1,122 @@
+{
+  "slug": "consent-gated-waitlist",
+  "name": "Consent Gated Waitlist",
+  "description": "A waitlist sign-up card with email validation that asks people to accept the terms before joining, with an expandable plain-language summary. Free React code.",
+  "category": "Newsletter",
+  "categorySlug": "newsletter",
+  "tags": [
+    "newsletter",
+    "waitlist",
+    "form",
+    "terms",
+    "consent"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ConsentGatedWaitlist from \"@/components/ui/consent-gated-waitlist\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/consent-gated-waitlist.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "badge",
+          "description": "",
+          "type": "string",
+          "default": "\"Private beta\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Join the Lumen waitlist\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"you@company.com\""
+        },
+        {
+          "name": "buttonLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Join waitlist\""
+        },
+        {
+          "name": "consentLabel",
+          "description": "Short label next to the agreement checkbox.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "terms",
+          "description": "Key points of the terms, shown in the expandable summary.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "termsHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#terms\""
+        },
+        {
+          "name": "privacyHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#privacy\""
+        },
+        {
+          "name": "successTitle",
+          "description": "",
+          "type": "string",
+          "default": "\"You're on the list\""
+        },
+        {
+          "name": "successText",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Called with the email once it is valid and the terms are accepted. Throw to show an error.",
+          "type": "(email: string) => void | Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "7ab93153b50c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 280
+}

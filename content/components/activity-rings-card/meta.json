@@ -1,0 +1,87 @@
+{
+  "slug": "activity-rings-card",
+  "name": "Activity Rings Card",
+  "description": "A fitness tracking card with three animated progress rings, adjustable daily goals and a seven-day bar strip you can step through. Free React code.",
+  "category": "Industry Blocks",
+  "categorySlug": "industry-blocks",
+  "tags": [
+    "fitness",
+    "activity",
+    "rings",
+    "health",
+    "card",
+    "goals"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ActivityRingsCard from \"@/components/ui/activity-rings-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/activity-rings-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Activity\""
+        },
+        {
+          "name": "subtitle",
+          "description": "Shown under the title, e.g. today's date.",
+          "type": "string",
+          "default": "\"Today\""
+        },
+        {
+          "name": "metrics",
+          "description": "Each one has id, label, unit, value, goal and step, and optionally color.",
+          "type": "ActivityMetric[]",
+          "default": "Built in"
+        },
+        {
+          "name": "week",
+          "description": "Each one has day and progress.",
+          "type": "ActivityDay[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultDay",
+          "description": "Index into week that is selected at first.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "onGoalChange",
+          "description": "",
+          "type": "(metricId: string, goal: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "edb67de07cc2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 246
+}

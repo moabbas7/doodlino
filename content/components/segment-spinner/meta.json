@@ -1,0 +1,84 @@
+{
+  "slug": "segment-spinner",
+  "name": "Segment Spinner",
+  "description": "A segmented spinner whose bars fade round the circle, or fill one by one to show progress when you pass a value.",
+  "category": "Loaders",
+  "categorySlug": "loaders",
+  "tags": [
+    "spinner",
+    "loader",
+    "progress",
+    "loading"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import SegmentSpinner from \"@/components/ui/segment-spinner\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/segment-spinner.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "size",
+          "description": "Pixel size of the whole spinner.",
+          "type": "number",
+          "default": "24"
+        },
+        {
+          "name": "segments",
+          "description": "Number of segments around the circle.",
+          "type": "number",
+          "default": "12"
+        },
+        {
+          "name": "color",
+          "description": "Any CSS colour; defaults to the current text colour.",
+          "type": "string",
+          "default": "\"currentColor\""
+        },
+        {
+          "name": "value",
+          "description": "0–100. When set, segments fill up to show progress instead of spinning.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "speed",
+          "description": "Seconds for one full turn.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Loading\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1c89c2bcb516",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 74
+}

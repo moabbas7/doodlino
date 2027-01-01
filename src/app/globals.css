@@ -1,0 +1,203 @@
+/* Only look for class names in ./src. (content/ and public/ hold the components' own code, which has its own stylesheets.) */
+@import "tailwindcss" source("..");
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-mona), "Mona Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+  --color-bg: var(--bg);
+  --color-ink: var(--ink);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-stage: var(--stage);
+  --color-soft: var(--soft);
+  --color-line: var(--line);
+  --color-main: var(--main);
+  --color-main-ink: #0d0d0d;
+  --color-pink: var(--pink);
+  --color-rose: var(--rose);
+  --color-mustard: var(--mustard);
+  --shadow-raised: 0 0 0 1px var(--line);
+}
+
+/* The colours, set once. Flat only: no gradients, no glows. Orange is for big things, pink sits beside it, rose and mustard are small touches. */
+:root {
+  --bg: #ece8e4;
+  --panel: #dfdad3;   /* the floating menu, soft buttons */
+  --raised: #f7f5f1;  /* cards and inputs */
+  --line: #d0cac1;
+  --ink: #0d0d0d;
+  --soft: #575249;
+  --main: #e43d12;
+  --pink: #ffa2b6;
+  --rose: #d6536d;
+  --mustard: #efb11d;
+  --beige: #ebe9e1;
+  --stage: #f1f1f3;   /* behind previews: the components' own stage colour, left as it is */
+  --doodle-eye: #ffffff; /* Doodlino's eye whites; the scribble itself is currentColor */
+  color-scheme: light;
+}
+.dark {
+  --bg: #161310;
+  --panel: #221d18;
+  --raised: #2c261f;
+  --line: #3a332b;
+  --ink: #ece8e4;
+  --soft: #aba598;
+  --main: #ff5a2e;
+  --stage: #1a1a1c;
+  --doodle-eye: #161310;
+  color-scheme: dark;
+}
+
+@layer base {
+  html { height: 100%; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body { background: var(--bg); color: var(--ink); font-family: var(--font-sans); -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; overflow-x: clip; }
+  * { border-color: var(--line); }
+  :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: var(--main); color: #0d0d0d; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+}
+
+@layer components {
+  .type-title { color: var(--main); font-weight: 640; letter-spacing: -0.036em; line-height: 1.05; }
+  .type-head { font-weight: 620; letter-spacing: -0.03em; line-height: 1.15; }
+  /* A count sits in a doodled ring beside its name. */
+  .count { position: relative; display: inline-grid; place-items: center; vertical-align: middle; margin-left: 0.5em; min-width: 2.1em; height: 1.55em; padding: 0 0.5em; font-size: max(0.6875rem, 0.42em); line-height: 1; font-weight: 650; letter-spacing: 0; color: var(--ink); font-variant-numeric: tabular-nums; white-space: nowrap; top: -0.06em; }
+  .count svg { position: absolute; inset: -0.2em -0.1em; width: calc(100% + 0.2em); height: calc(100% + 0.4em); overflow: visible; pointer-events: none; }
+  .count path { fill: none; stroke: var(--main); stroke-width: 2.4; stroke-linecap: round; stroke-dasharray: 1; stroke-dashoffset: 0; }
+  .count-draw path { animation: ring-draw 800ms 250ms cubic-bezier(0.6, 0, 0.3, 1) both; }
+  a:hover > .count path, a:hover .count-redraw path, button:hover .count path { animation: ring-draw 520ms cubic-bezier(0.6, 0, 0.3, 1) both; }
+  .on-ink .count { color: inherit; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; height: 2.75rem; padding: 0 1.125rem; border-radius: 9999px; font-weight: 600; font-size: 0.9375rem; white-space: nowrap; transition: background-color 150ms, color 150ms, transform 150ms; }
+  .btn:active { transform: scale(0.98); }
+  .btn-main { background: var(--ink); color: var(--bg); }
+  .btn-main:hover { background: color-mix(in oklab, var(--ink) 86%, var(--bg)); }
+  .btn-soft { background: var(--panel); color: var(--ink); }
+  .btn-soft:hover { background: color-mix(in oklab, var(--panel) 90%, var(--ink)); }
+  .btn-plain { color: var(--ink); }
+  .btn-plain:hover { background: var(--panel); }
+  .chip { display: inline-flex; align-items: center; height: 2.25rem; padding: 0 1rem; border-radius: 9999px; background: var(--panel); font-weight: 550; font-size: 0.9375rem; white-space: nowrap; }
+  .on-main { background: var(--main); color: #0d0d0d; --doodle-eye: #ffffff; }
+  .skeleton { background: var(--panel); border-radius: 14px; }
+  .prose-doodle :where(p) { color: var(--soft); line-height: 1.7; }
+  .prose-doodle :where(code):not(pre code) { font-family: var(--font-mono); font-size: 0.85em; background: var(--panel); padding: 0.15em 0.4em; border-radius: 6px; color: var(--ink); }
+}
+
+/* Highlighted code from the build (two themes carried as CSS variables). */
+.shiki, .shiki span { color: var(--shiki-light); }
+.dark .shiki, .dark .shiki span { color: var(--shiki-dark); }
+.shiki { background: transparent !important; font-family: var(--font-mono); font-size: 13px; line-height: 1.6; tab-size: 2; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+/* Parts far below the first screen: the browser lays them out when they come near, and remembers their size so nothing jumps. */
+.later { content-visibility: auto; contain-intrinsic-size: auto 640px; }
+
+/* ---------- Motion. Hand-drawn, flat. All of it stops for reduced motion (rule above) and while the tab is hidden. ---------- */
+html[data-away] *, html[data-away] *::before, html[data-away] *::after { animation-play-state: paused !important; }
+
+@keyframes ring-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes page-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.page-in { animation: page-in 220ms ease-out both; }
+
+/* Home headline */
+.hero { container-type: inline-size; position: relative; }
+.hero-line1 { position: relative; display: block; white-space: nowrap; color: var(--main); font-weight: 900; padding-left: 3.9cqw; font-size: 17.9cqw; line-height: 0.85; letter-spacing: -0.06em; text-align: left; }
+/* The letters drop in only when the page says go (see the small script beside the headline): the whole line is done within 1 second. */
+.hero-letter { display: inline-block; white-space: pre; }
+.hero-f { transform-origin: 40% 90%; transform: rotate(-7deg); }
+html.hero-wait .hero-letter, html.hero-wait .hero-line2 { opacity: 0; }
+html.hero-go .hero-letter { animation: letter-drop 500ms cubic-bezier(0.3, 1.55, 0.5, 1) both; animation-delay: calc(var(--i) * 35ms); }
+html.hero-go .hero-f { animation-name: letter-drop-f; }
+html.hero-go .hero-line2 { animation: page-in 400ms 450ms ease-out both; }
+@keyframes letter-drop { from { opacity: 0; transform: translateY(-0.55em) rotate(-5deg); } 60% { opacity: 1; } to { opacity: 1; transform: none; } }
+@keyframes letter-drop-f { from { opacity: 0; transform: translateY(-0.55em) rotate(-16deg); } 60% { opacity: 1; } to { opacity: 1; transform: rotate(-7deg); } }
+.hero-line2 { display: block; margin-top: 3.2cqw; color: var(--ink); font-weight: 720; font-size: 6.4cqw; line-height: 1; letter-spacing: -0.04em; white-space: nowrap; }
+.hero-taste { position: relative; display: inline-block; }
+.hero-taste svg { position: absolute; left: -4%; bottom: -0.2em; width: 108%; height: 0.3em; overflow: visible; }
+.hero-taste path { fill: none; stroke: var(--main); stroke-width: 7; stroke-linecap: round; stroke-dasharray: 1; animation: ring-draw 520ms 2300ms ease-out both; }
+.hero-scribble { position: absolute; z-index: 1; left: 59.5cqw; bottom: 0.9cqw; width: 35.8cqw; height: 11.3cqw; overflow: visible; pointer-events: none; }
+.hero-scribble path { fill: none; stroke: var(--pink); stroke-width: 12; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; animation: ring-draw 760ms 1750ms cubic-bezier(0.5, 0, 0.4, 1) both; }
+.hero-doodle { position: absolute; z-index: 2; left: 68.4cqw; bottom: -2cqw; width: 11cqw; height: 11cqw; color: var(--ink); animation: doodle-walk 1000ms 700ms cubic-bezier(0.3, 0.7, 0.4, 1) both; }
+.hero-doodle-bob { position: absolute; inset: 0; animation: doodle-step 250ms 700ms ease-in-out 4 both; }
+.hero-doodle-breathe { position: absolute; inset: 0; transform-origin: 50% 92%; animation: doodle-breathe 3800ms 2200ms ease-in-out infinite; }
+.hero-doodle-breathe > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hero-crayon { transform-box: view-box; transform-origin: 14px 50px; animation: crayon-rub 250ms 1750ms ease-in-out 3 both; }
+@keyframes doodle-walk { from { transform: translateX(36cqw); } to { transform: none; } }
+@keyframes doodle-step { 0%, 100% { transform: none; } 50% { transform: translateY(-0.7cqw) rotate(3deg); } }
+@keyframes doodle-breathe { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.035, 0.975); } }
+@keyframes crayon-rub { 0%, 100% { transform: none; } 50% { transform: rotate(-9deg) translate(-3px, 2px); } }
+@media (max-width: 639px) {
+  .hero-doodle { left: auto; right: 0; bottom: auto; top: calc(100% - 3cqw); width: 20cqw; height: 20cqw; }
+  .hero-line2 { padding-right: 22cqw; }
+}
+
+/* Menu */
+.nav-label { display: inline-grid; transition: font-weight 160ms ease-out; }
+.nav-label::after { content: attr(data-text); height: 0; visibility: hidden; overflow: hidden; font-weight: 760; pointer-events: none; user-select: none; }
+a:hover > .nav-label, a:hover .nav-label { font-weight: 760; }
+/* The marker: Doodlino's face peeks up from behind an unseen edge, left of the page name, with a 6px gap before it (names start 20px in). It sits in its own small window, so it never covers or moves the names. */
+.nav-peek { position: absolute; left: -11px; top: 0; width: 25px; height: 25px; overflow: hidden; pointer-events: none; }
+.nav-peek-face { display: block; translate: 0 108%; rotate: -6deg; transition: translate 180ms cubic-bezier(0.5, 0, 0.8, 0.4); }
+.nav-peek.is-up .nav-peek-face { translate: 0 14%; transition: translate 340ms cubic-bezier(0.3, 1.5, 0.5, 1); }
+.face-blink { transform-box: fill-box; transform-origin: center; animation: face-blink 4200ms 1200ms infinite; }
+@keyframes face-blink { 0%, 94%, 100% { transform: none; } 97% { transform: scaleY(0.1); } }
+
+/* Buy me a coffee: the steam wiggles under the mouse. */
+.coffee-steam { transform-box: fill-box; transform-origin: 50% 100%; }
+.coffee-link:hover .coffee-steam, .coffee-link:focus-visible .coffee-steam { animation: steam-wiggle 900ms ease-in-out infinite; }
+.coffee-link:hover .coffee-steam-2, .coffee-link:focus-visible .coffee-steam-2 { animation-delay: -450ms; }
+.coffee-link:hover { font-weight: 700; }
+@keyframes steam-wiggle { 0%, 100% { transform: none; } 30% { transform: translate(0.7px, -0.8px) skewX(-14deg); } 70% { transform: translate(-0.7px, -1.4px) skewX(14deg); } }
+
+/* Cards rise in as they come into view, and lift a little under the mouse. */
+.rise-ready > * { opacity: 0; transform: translateY(16px); }
+.rise-ready > .is-in { opacity: 1; transform: none; transition: opacity 420ms ease-out, transform 480ms cubic-bezier(0.2, 0.8, 0.3, 1); transition-delay: var(--rise-delay, 0ms); }
+.rise-ready > .was-in { transition: none; }
+.card-pic { transition: transform 200ms cubic-bezier(0.2, 0.8, 0.3, 1); }
+article:hover > .card-pic { transform: translateY(-4px); }
+
+/* Tabs: the pill slides between Preview and Code. */
+.tab-pill { position: absolute; top: 0; bottom: 0; left: 0; border-radius: 9999px; background: var(--raised); box-shadow: var(--shadow-raised); transition: transform 260ms cubic-bezier(0.3, 1.2, 0.5, 1), width 260ms cubic-bezier(0.3, 1.2, 0.5, 1); pointer-events: none; }
+
+/* Copy: the tick draws itself in. */
+.tick-draw path { stroke-dasharray: 1; animation: ring-draw 320ms ease-out both; }
+
+/* Spotlight: paper folder tabs. The open tab joins the folder; its card slides up like paper out of it. */
+/* The row of tabs stops short of the folder's round corners, so the open tab always meets a straight edge and covers the folder's line there. */
+.folder-tabs { display: flex; align-items: flex-end; gap: 4px; padding: 8px 0 0; margin: 0 26px -2px; overflow-x: auto; overflow-y: hidden; overscroll-behavior-x: contain; scrollbar-width: none; }
+.folder-tabs::-webkit-scrollbar { display: none; }
+/* Tabs differ in height only and all stand on the folder's top edge, so the row has nothing to scroll up or down and the open tab cannot drift off the folder. */
+.folder-tab { position: relative; z-index: 0; flex: none; height: 34px; padding: 0 18px 2px; border: 2px solid var(--ink); border-bottom: 0; border-radius: 14px 14px 0 0; background: var(--tab); color: #0d0d0d; font-weight: 650; font-size: 0.9375rem; letter-spacing: -0.015em; white-space: nowrap; transition: height 200ms cubic-bezier(0.3, 1.4, 0.5, 1); }
+.folder-tab:hover { height: 38px; }
+.folder-tab[aria-selected="true"] { z-index: 2; height: 46px; font-weight: 760; }
+.folder-tab:focus-visible { outline-offset: -5px; outline-color: #0d0d0d; }
+.folder-body { position: relative; z-index: 1; overflow: hidden; border: 2px solid var(--ink); border-radius: 26px; background: var(--tab); padding: 10px; transition: background-color 260ms ease-out; touch-action: pan-y; }
+.folder-card { border-radius: 18px; background: var(--raised); box-shadow: 0 0 0 2px var(--ink); }
+.folder-card.is-moved { animation: paper-up 460ms cubic-bezier(0.2, 0.9, 0.3, 1.12) both; }
+@keyframes paper-up { from { transform: translateY(72%) rotate(-1.2deg); } to { transform: none; } }
+@keyframes paper-fade { from { opacity: 0; } to { opacity: 1; } }
+@media (min-width: 640px) { .folder-body { padding: 14px; } .folder-tab { padding: 0 22px 2px; } }
+
+/* Reduce Motion: the new moving parts turn into simple fades. (These come after, and are more exact than, the general rule above.) */
+@media (prefers-reduced-motion: reduce) {
+  .nav-peek .nav-peek-face { translate: 0 14%; opacity: 0; transition: opacity 200ms ease !important; }
+  .nav-peek.is-up .nav-peek-face { opacity: 1; }
+  .nav-peek .face-blink, .coffee-link .coffee-steam { animation: none !important; }
+  .coffee-steam { transition: opacity 200ms ease !important; }
+  .coffee-link:hover .coffee-steam, .coffee-link:focus-visible .coffee-steam { opacity: 0.45; }
+  .folder-tab { transition: none !important; }
+  .folder-tab:hover { height: 34px; }
+  .folder-tab[aria-selected="true"]:hover { height: 46px; }
+  .folder-card.is-moved { animation: paper-fade 220ms ease both !important; animation-duration: 220ms !important; }
+}
+
+/* Theme switch: the new colour spreads from the button. */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+::view-transition-new(root) { animation: theme-spread 520ms cubic-bezier(0.4, 0, 0.2, 1) both; }
+@keyframes theme-spread { from { clip-path: circle(0 at var(--spread-x, 90%) var(--spread-y, 5%)); } to { clip-path: circle(150vmax at var(--spread-x, 90%) var(--spread-y, 5%)); } }

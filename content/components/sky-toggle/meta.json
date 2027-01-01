@@ -1,0 +1,34 @@
+{
+  "slug": "sky-toggle",
+  "name": "Sky Toggle",
+  "description": "A day/night theme switch where the sun sets into a starry sky with drifting clouds. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Toggles",
+  "categorySlug": "toggles",
+  "tags": [
+    "toggle",
+    "theme",
+    "switch"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "styled-components"
+  ],
+  "importLine": "import Switch from \"@/components/ui/sky-toggle\";",
+  "install": "npm i styled-components",
+  "files": [
+    {
+      "path": "components/ui/sky-toggle.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [],
+  "credits": [],
+  "sourceHash": "92efb19c3129",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 235
+}

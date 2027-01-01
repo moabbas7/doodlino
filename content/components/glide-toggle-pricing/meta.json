@@ -1,0 +1,92 @@
+{
+  "slug": "glide-toggle-pricing",
+  "name": "Glide Toggle Pricing",
+  "description": "A three-plan pricing table with a gliding monthly/yearly switch, rolling prices and a recommended plan with a glowing border. Free React code.",
+  "category": "Pricing",
+  "categorySlug": "pricing",
+  "tags": [
+    "pricing",
+    "plans",
+    "toggle",
+    "tooltip",
+    "saas"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlideTogglePricing from \"@/components/ui/glide-toggle-pricing\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/glide-toggle-pricing.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Pricing\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Plans that scale with your product\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "plans",
+          "description": "Each one has name, description, monthly, yearly, features and cta, and optionally highlighted.",
+          "type": "GlidePlan[]",
+          "default": "Built in"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "defaultBilling",
+          "description": "",
+          "type": "\"monthly\" | \"yearly\"",
+          "default": "\"monthly\""
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(plan: GlidePlan, billing: Billing) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "dc82888f99a5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 295
+}

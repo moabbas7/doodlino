@@ -1,0 +1,58 @@
+{
+  "slug": "context-menu",
+  "name": "Context Menu",
+  "description": "A right-click menu with icons, shortcuts, separators, a danger item and arrow-key navigation. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Menus",
+  "categorySlug": "menus",
+  "tags": [
+    "menu",
+    "actions"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ContextMenu from \"@/components/ui/context-menu\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/context-menu.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "actions",
+          "description": "Use `null` for a separator.",
+          "type": "(MenuAction | null)[]",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8a4870d0ac42",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 119
+}

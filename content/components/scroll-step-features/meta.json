@@ -1,0 +1,67 @@
+{
+  "slug": "scroll-step-features",
+  "name": "Scroll Step Features",
+  "description": "A feature section where each step lights up as it reaches the middle of the screen and swaps the picture in a sticky panel beside it. Free React code.",
+  "category": "Features",
+  "categorySlug": "features",
+  "tags": [
+    "features",
+    "steps",
+    "scroll",
+    "sticky"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ScrollStepFeatures from \"@/components/ui/scroll-step-features\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/scroll-step-features.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "features",
+          "description": "Each one has icon, title, description and visual.",
+          "type": "StepFeature[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f893b8a231eb",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 83
+}

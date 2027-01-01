@@ -1,0 +1,91 @@
+{
+  "slug": "smash-burger-hero",
+  "name": "Smash Burger Hero",
+  "description": "A late-night restaurant hero: menu pills crossfade full-bleed food photos under a stacked headline, with a spinning badge and pickup button. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "restaurant",
+    "food",
+    "photo",
+    "menu"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SmashBurgerHero from \"@/components/ui/smash-burger-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/smash-burger-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Ember & Bun\""
+        },
+        {
+          "name": "lines",
+          "description": "Two lines; the second is set in the accent colour.",
+          "type": "[string, string]",
+          "default": "[\"Smashed\", \"to order.\"]"
+        },
+        {
+          "name": "hours",
+          "description": "",
+          "type": "string",
+          "default": "\"Open now · until 2 AM\""
+        },
+        {
+          "name": "address",
+          "description": "",
+          "type": "string",
+          "default": "\"214 Mercer St\""
+        },
+        {
+          "name": "badge",
+          "description": "Text that runs around the spinning badge.",
+          "type": "string",
+          "default": "\"Never frozen • Ground every morning • \""
+        },
+        {
+          "name": "items",
+          "description": "Each one has name, description, price, kcal and image.",
+          "type": "BurgerItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onOrder",
+          "description": "",
+          "type": "(item: BurgerItem) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5b7898bd701d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 181
+}

@@ -1,0 +1,104 @@
+{
+  "slug": "story-highlights-about",
+  "name": "Story Highlights About",
+  "description": "An about section with a layered photo collage, the company story, four highlight cards and key stats. Free React code.",
+  "category": "About",
+  "categorySlug": "about",
+  "tags": [
+    "about",
+    "company",
+    "story",
+    "highlights",
+    "animation"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StoryHighlightsAbout from \"@/components/ui/story-highlights-about\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/story-highlights-about.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"About Fieldnote Studio\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "story",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "{ src: string; alt: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "secondaryImage",
+          "description": "",
+          "type": "{ src: string; alt: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "badge",
+          "description": "It has value and label.",
+          "type": "AboutStat",
+          "default": "{ value: \"10+\", label: \"years of craft\" }"
+        },
+        {
+          "name": "highlights",
+          "description": "Each one has title and description, and optionally icon.",
+          "type": "AboutHighlight[]",
+          "default": "Built in"
+        },
+        {
+          "name": "stats",
+          "description": "Each one has value and label.",
+          "type": "AboutStat[]",
+          "default": "Built in"
+        },
+        {
+          "name": "cta",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "{ label: \"Meet the team\", href: \"#team\" }"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5b345377ee8d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 163
+}

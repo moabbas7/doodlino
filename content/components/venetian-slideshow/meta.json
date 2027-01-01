@@ -1,0 +1,68 @@
+{
+  "slug": "venetian-slideshow",
+  "name": "Venetian Slideshow",
+  "description": "A slideshow behind vertical blinds. The picture is cut into blades that turn one after the other to show the next.",
+  "category": "Image Effects",
+  "categorySlug": "image-effects",
+  "tags": [
+    "slideshow",
+    "carousel",
+    "3d",
+    "transition",
+    "images"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import VenetianSlideshow from \"@/components/ui/venetian-slideshow\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/venetian-slideshow.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "slides",
+          "description": "Each one has src, alt and title, and optionally caption.",
+          "type": "VenetianSlide[]",
+          "default": "Required"
+        },
+        {
+          "name": "blades",
+          "description": "How many blades the picture is cut into.",
+          "type": "number",
+          "default": "9"
+        },
+        {
+          "name": "interval",
+          "description": "Milliseconds a picture stays. 0 turns the automatic change off.",
+          "type": "number",
+          "default": "5200"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5c8f2b5f8005",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 119
+}

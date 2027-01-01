@@ -1,0 +1,117 @@
+{
+  "slug": "snap-point-sheet-drawer",
+  "name": "Snap Point Sheet Drawer",
+  "description": "A drawer that slides in from any edge, with snap points and drag-to-dismiss on bottom sheets. Free React code.",
+  "category": "Drawers",
+  "categorySlug": "drawers",
+  "tags": [
+    "drawer",
+    "sheet",
+    "bottom-sheet",
+    "snap-points",
+    "modal",
+    "drag"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SnapPointSheetDrawer from \"@/components/ui/snap-point-sheet-drawer\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/snap-point-sheet-drawer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "Controlled open state. Leave undefined to let the drawer manage itself.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "side",
+          "description": "Edge the drawer slides in from.",
+          "type": "\"bottom\" | \"top\" | \"left\" | \"right\"",
+          "default": "\"bottom\""
+        },
+        {
+          "name": "snapPoints",
+          "description": "Bottom sheets only: visible heights as fractions of the viewport, e.g. [0.4, 0.9].",
+          "type": "number[]",
+          "default": "[0.5, 0.9]"
+        },
+        {
+          "name": "defaultSnap",
+          "description": "Index into snapPoints the sheet opens at.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Track your order\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "footer",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "triggerLabel",
+          "description": "Label of the built-in trigger button. Pass null to render no trigger (e.g. when you control `open`).",
+          "type": "string | null",
+          "default": "\"Open drawer\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "89bcbc99ccc3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 414
+}

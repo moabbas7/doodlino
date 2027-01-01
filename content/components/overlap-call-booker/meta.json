@@ -1,0 +1,78 @@
+{
+  "slug": "overlap-call-booker",
+  "name": "Overlap Call Booker",
+  "description": "Book a call across time zones: two working days on one track, and a slot that always tells both clocks. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Date Pickers",
+  "categorySlug": "date-pickers",
+  "tags": [
+    "booking",
+    "calendar",
+    "slider",
+    "meeting"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import OverlapCallBooker from \"@/components/ui/overlap-call-booker\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/overlap-call-booker.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "you",
+          "description": "It has name, place, timeZone, photo and works.",
+          "type": "CallPerson",
+          "default": "Required"
+        },
+        {
+          "name": "them",
+          "description": "It has name, place, timeZone, photo and works.",
+          "type": "CallPerson",
+          "default": "Required"
+        },
+        {
+          "name": "days",
+          "description": "Days to choose from as \"2027-03-15\", read on your calendar.",
+          "type": "string[]",
+          "default": "Required"
+        },
+        {
+          "name": "minutes",
+          "description": "",
+          "type": "number",
+          "default": "30"
+        },
+        {
+          "name": "onBook",
+          "description": "",
+          "type": "(time: CallTime) => Promise<void> | void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "516f9015c7f4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 182
+}

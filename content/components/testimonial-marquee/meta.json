@@ -1,0 +1,59 @@
+{
+  "slug": "testimonial-marquee",
+  "name": "Testimonial Marquee",
+  "description": "Two rows of testimonial cards drifting in opposite directions, pausing on hover, with faded edges. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Testimonials",
+  "categorySlug": "testimonials",
+  "tags": [
+    "testimonials",
+    "marquee",
+    "reviews"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import TestimonialMarquee from \"@/components/ui/testimonial-marquee\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/testimonial-marquee.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "testimonials",
+          "description": "Each one has name, role and quote.",
+          "type": "Testimonial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one full loop.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "df87cc78b623",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 100
+}

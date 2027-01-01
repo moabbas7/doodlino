@@ -1,0 +1,80 @@
+{
+  "slug": "soft-stack-accordion",
+  "name": "Soft Stack Accordion",
+  "description": "A stack of rounded accordion cards with single or multiple open modes, smooth height animation and arrow-key navigation between headers. Free React code.",
+  "category": "Accordions",
+  "categorySlug": "accordions",
+  "tags": [
+    "accordion",
+    "faq",
+    "disclosure",
+    "collapsible",
+    "keyboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SoftStackAccordion from \"@/components/ui/soft-stack-accordion\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/soft-stack-accordion.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has id, title and content, and optionally subtitle and icon.",
+          "type": "SoftStackAccordionItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "type",
+          "description": "\"single\" keeps one panel open, \"multiple\" lets any number stay open.",
+          "type": "\"single\" | \"multiple\"",
+          "default": "\"single\""
+        },
+        {
+          "name": "defaultValue",
+          "description": "Ids open on first render.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "collapsible",
+          "description": "In single mode, allow closing the open panel.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(open: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "41e58abefeb9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 182
+}

@@ -1,0 +1,97 @@
+{
+  "slug": "particle-shape-hero",
+  "name": "Particle Shape Hero",
+  "description": "A dark AI hero with 2,200 canvas particles that morph between a sphere, torus, helix and cube and tilt with the pointer.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "particles",
+    "3d",
+    "canvas",
+    "ai"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ParticleShapeHero from \"@/components/ui/particle-shape-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/particle-shape-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Nova\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Spatial AI, version 2\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"A model that thinks in three dimensions.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "ctaLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Request access\""
+        },
+        {
+          "name": "onCta",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "accent",
+          "description": "Colour for every ninth particle and the call to action.",
+          "type": "string",
+          "default": "\"#a3ff3c\""
+        },
+        {
+          "name": "interval",
+          "description": "Milliseconds before morphing to the next shape.",
+          "type": "number",
+          "default": "4500"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "facdd98ae4a8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 262
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "edge-fade-marquee",
+  "name": "Edge Fade Marquee",
+  "description": "A seamless loop for text, logos, cards, images or video, in any of four directions. Free React code.",
+  "category": "Marquees",
+  "categorySlug": "marquees",
+  "tags": [
+    "marquee",
+    "loop",
+    "ticker",
+    "logos",
+    "scroll"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import EdgeFadeMarquee from \"@/components/ui/edge-fade-marquee\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/edge-fade-marquee.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one full loop.",
+          "type": "number",
+          "default": "30"
+        },
+        {
+          "name": "direction",
+          "description": "",
+          "type": "\"left\" | \"right\" | \"up\" | \"down\"",
+          "default": "\"left\""
+        },
+        {
+          "name": "pauseOnHover",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "fade",
+          "description": "Width of the faded edges, in px.",
+          "type": "number",
+          "default": "64"
+        },
+        {
+          "name": "gap",
+          "description": "Space between items, in px.",
+          "type": "number",
+          "default": "16"
+        },
+        {
+          "name": "label",
+          "description": "Accessible name for the strip.",
+          "type": "string",
+          "default": "\"Scrolling content\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "08af6a0fd388",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 60
+}

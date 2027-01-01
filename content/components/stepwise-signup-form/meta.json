@@ -1,0 +1,56 @@
+{
+  "slug": "stepwise-signup-form",
+  "name": "Stepwise Signup Form",
+  "description": "A three-step signup form for account, company and plan, with a progress rail and sliding steps. Free React code.",
+  "category": "Forms",
+  "categorySlug": "forms",
+  "tags": [
+    "form",
+    "multistep",
+    "signup",
+    "validation",
+    "wizard"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StepwiseSignupForm from \"@/components/ui/stepwise-signup-form\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/stepwise-signup-form.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "onSubmit",
+          "description": "",
+          "type": "(values: SignupValues) => Promise<void> | void",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8ed366b23b5b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 207
+}

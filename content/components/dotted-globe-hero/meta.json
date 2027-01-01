@@ -1,0 +1,85 @@
+{
+  "slug": "dotted-globe-hero",
+  "name": "Dotted Globe Hero",
+  "description": "An infrastructure hero with a draggable dotted globe and glowing data arcs between regions. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "globe",
+    "canvas",
+    "saas",
+    "network"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import DottedGlobeHero from \"@/components/ui/dotted-globe-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dotted-globe-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Meridian\""
+        },
+        {
+          "name": "badge",
+          "description": "",
+          "type": "string",
+          "default": "\"Edge network · 42 regions\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Ship once. Run everywhere.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "stats",
+          "description": "",
+          "type": "{ value: string; label: string }[]",
+          "default": "Built in"
+        },
+        {
+          "name": "color",
+          "description": "Dot and arc colour.",
+          "type": "string",
+          "default": "\"#7dd3fc\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "23b09edbfe93",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 265
+}

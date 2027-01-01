@@ -1,0 +1,86 @@
+{
+  "slug": "pull-down-pricing-card",
+  "name": "Pull Down Pricing Card",
+  "description": "One pricing card you pull down like a blind. Every notch brings more features into view, and the price goes along.",
+  "category": "Pricing",
+  "categorySlug": "pricing",
+  "tags": [
+    "pricing",
+    "drag",
+    "slider",
+    "plan",
+    "features"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PullDownPricingCard from \"@/components/ui/pull-down-pricing-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pull-down-pricing-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "steps",
+          "description": "Each one has name, price and adds.",
+          "type": "PullDownStep[]",
+          "default": "Required"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "per",
+          "description": "After the price, such as \"a month\".",
+          "type": "string",
+          "default": "\"a month\""
+        },
+        {
+          "name": "defaultStep",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "action",
+          "description": "Gets the chosen step.",
+          "type": "(step: PullDownStep) => ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "color",
+          "description": "Colour of the blind.",
+          "type": "string",
+          "default": "\"#2f5d50\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "588918aa84ce",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 165
+}

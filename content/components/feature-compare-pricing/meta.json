@@ -1,0 +1,74 @@
+{
+  "slug": "feature-compare-pricing",
+  "name": "Feature Compare Pricing",
+  "description": "Plan columns over a full feature table with a sliding monthly and yearly switch, prices that count to their new value. Free React code.",
+  "category": "Pricing",
+  "categorySlug": "pricing",
+  "tags": [
+    "pricing",
+    "table",
+    "compare",
+    "plans",
+    "toggle"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FeatureComparePricing from \"@/components/ui/feature-compare-pricing\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/feature-compare-pricing.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "plans",
+          "description": "Each one has name, description, monthly, yearly and cta, and optionally featured.",
+          "type": "ComparePlan[]",
+          "default": "Required"
+        },
+        {
+          "name": "groups",
+          "description": "Each one has title and features.",
+          "type": "CompareGroup[]",
+          "default": "Required"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "yearlyNote",
+          "description": "Label for the yearly saving, e.g. \"Save 20%\".",
+          "type": "string",
+          "default": "\"Save 20%\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d18354de5ed0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

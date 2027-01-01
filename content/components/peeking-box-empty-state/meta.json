@@ -1,0 +1,72 @@
+{
+  "slug": "peeking-box-empty-state",
+  "name": "Peeking Box Empty State",
+  "description": "An empty state with somebody living in the box: the eyes follow your pointer, blink, and duck when you come too close.",
+  "category": "Empty States",
+  "categorySlug": "empty-states",
+  "tags": [
+    "eyes",
+    "mascot",
+    "pointer",
+    "illustration"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import PeekingBoxEmptyState from \"@/components/ui/peeking-box-empty-state\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/peeking-box-empty-state.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "Buttons or links under the text.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "color",
+          "description": "Colour of the box; its shades are mixed from it.",
+          "type": "string",
+          "default": "\"#d8a768\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ed956dd12a37",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 118
+}

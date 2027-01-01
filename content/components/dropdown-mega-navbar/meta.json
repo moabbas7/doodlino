@@ -1,0 +1,79 @@
+{
+  "slug": "dropdown-mega-navbar",
+  "name": "Dropdown Mega Navbar",
+  "description": "A sticky navbar that blurs on scroll, with described dropdown menus on desktop and a slide-in sheet with accordions on mobile.",
+  "category": "Navigation",
+  "categorySlug": "navigation",
+  "tags": [
+    "navbar",
+    "menu",
+    "dropdown",
+    "header"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DropdownMegaNavbar from \"@/components/ui/dropdown-mega-navbar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dropdown-mega-navbar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "logo",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "items",
+          "description": "Each one has label, and optionally href and children.",
+          "type": "NavItem[]",
+          "default": "Required"
+        },
+        {
+          "name": "cta",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "None"
+        },
+        {
+          "name": "secondary",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "None"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Label of a dropdown to show open on first render.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "433669e300c2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 258
+}

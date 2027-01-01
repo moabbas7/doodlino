@@ -1,0 +1,48 @@
+{
+  "slug": "magnetic-button",
+  "name": "Magnetic Button",
+  "description": "A button that leans toward the cursor, its label following a little further, and springs back when you leave.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "magnetic",
+    "cursor",
+    "spring"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import MagneticButton from \"@/components/ui/magnetic-button\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/magnetic-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "strength",
+          "description": "How far it follows the cursor, 0–1.",
+          "type": "number",
+          "default": "0.35"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9b06e139af2a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 57
+}

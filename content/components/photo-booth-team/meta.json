@@ -1,0 +1,66 @@
+{
+  "slug": "photo-booth-team",
+  "name": "Photo Booth Team",
+  "description": "The team as strips from a photo booth: point at one and it runs through its frames to what the person has to say.",
+  "category": "Team",
+  "categorySlug": "team",
+  "tags": [
+    "team",
+    "photos",
+    "about",
+    "hover"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import PhotoBoothTeam from \"@/components/ui/photo-booth-team\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/photo-booth-team.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "members",
+          "description": "Each one has name, role, photo and line, and optionally href.",
+          "type": "BoothMember[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ee64784b3054",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 88
+}

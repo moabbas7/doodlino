@@ -1,0 +1,91 @@
+{
+  "slug": "ripple-ring-shader",
+  "name": "Ripple Ring Shader",
+  "description": "A full-screen WebGL shader of colour-split rings that ripple outward from the centre, with props for speed, line width, wobble and tint. Free React code.",
+  "category": "Shaders",
+  "categorySlug": "shaders",
+  "tags": [
+    "shader",
+    "webgl",
+    "ripple",
+    "background",
+    "hero"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "WebGL",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import RippleRingShader from \"@/components/ui/ripple-ring-shader\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/ripple-ring-shader.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "speed",
+          "description": "Animation speed multiplier.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "lineWidth",
+          "description": "Thickness of each ring of light.",
+          "type": "number",
+          "default": "0.0035"
+        },
+        {
+          "name": "spread",
+          "description": "How far apart the red, green and blue rings drift (chromatic split).",
+          "type": "number",
+          "default": "0.012"
+        },
+        {
+          "name": "wobble",
+          "description": "Amount of angular wobble on the rings.",
+          "type": "number",
+          "default": "0.04"
+        },
+        {
+          "name": "intensity",
+          "description": "Overall brightness.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "tint",
+          "description": "RGB tint, each channel 0 to 1.",
+          "type": "[number, number, number]",
+          "default": "[1, 1, 1]"
+        },
+        {
+          "name": "children",
+          "description": "Content shown centred over the shader.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "30ebf8c70bbe",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 212
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "travel-dashboard",
+  "name": "Travel Agency Dashboard",
+  "description": "A soft violet travel-agency workspace with 13 working sections: KPI dashboard, bookings, WhatsApp inbox with AI replies, invoices and more. Free React code.",
+  "category": "Dashboards",
+  "categorySlug": "dashboards",
+  "tags": [
+    "dashboard",
+    "analytics",
+    "charts",
+    "travel",
+    "admin",
+    "crm"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import { TravelDashboard } from \"@/components/ui/travel-dashboard\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/travel-dashboard.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "agencyName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "ownerName",
+          "description": "",
+          "type": "string",
+          "default": "\"Safwan\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8049b59301a7",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 1671
+}

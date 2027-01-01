@@ -1,0 +1,86 @@
+{
+  "slug": "tokenized-code-panel",
+  "name": "Tokenized Code Panel",
+  "description": "A code panel with built-in syntax colouring, file tabs and a language label. Free React code.",
+  "category": "Code Blocks",
+  "categorySlug": "code-blocks",
+  "tags": [
+    "code",
+    "syntax-highlighting",
+    "copy",
+    "tabs",
+    "developer"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TokenizedCodePanel from \"@/components/ui/tokenized-code-panel\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/tokenized-code-panel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "files",
+          "description": "One or more files. Several files show as tabs. Each one has filename, language and code.",
+          "type": "CodeFile[]",
+          "default": "Built in"
+        },
+        {
+          "name": "showLineNumbers",
+          "description": "Show the line-number gutter.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "highlightLines",
+          "description": "1-based line numbers to highlight in the first file.",
+          "type": "number[]",
+          "default": "None"
+        },
+        {
+          "name": "wrap",
+          "description": "Start with soft-wrapping on.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "maxHeight",
+          "description": "Max height of the scroll area in px.",
+          "type": "number",
+          "default": "420"
+        },
+        {
+          "name": "onCopy",
+          "description": "",
+          "type": "(code: string, file: CodeFile) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "02bc6d0b1827",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 347
+}

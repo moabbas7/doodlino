@@ -1,0 +1,104 @@
+{
+  "slug": "auto-grow-prompt-box",
+  "name": "Auto Grow Prompt Box",
+  "description": "A rounded chat prompt box whose textarea grows as you type, with Enter to send and Shift+Enter for a new line. Free React code.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "chat",
+    "prompt",
+    "ai",
+    "textarea",
+    "input"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import AutoGrowPromptBox from \"@/components/ui/auto-grow-prompt-box\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/auto-grow-prompt-box.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Ask anything\""
+        },
+        {
+          "name": "models",
+          "description": "Each one has id and name, and optionally hint.",
+          "type": "PromptModel[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultModel",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onSend",
+          "description": "Called with the message when the user presses Enter or the send button.",
+          "type": "(payload: PromptPayload) => void",
+          "default": "None"
+        },
+        {
+          "name": "streaming",
+          "description": "While true the send button turns into a stop button.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onStop",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "maxHeight",
+          "description": "Max height in px before the textarea scrolls.",
+          "type": "number",
+          "default": "220"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "footnote",
+          "description": "Small print below the box.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "71453fac2dae",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 341
+}

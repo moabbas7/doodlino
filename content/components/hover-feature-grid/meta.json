@@ -1,0 +1,66 @@
+{
+  "slug": "hover-feature-grid",
+  "name": "Hover Feature Grid",
+  "description": "An eight-cell feature grid on hairline borders where the hovered cell fills in, an accent bar grows and the title slides over. Pure CSS. Free React code.",
+  "category": "Features",
+  "categorySlug": "features",
+  "tags": [
+    "features",
+    "grid",
+    "hover",
+    "landing"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import HoverFeatureGrid from \"@/components/ui/hover-feature-grid\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/hover-feature-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Why teams switch\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "features",
+          "description": "Each one has title, description and icon.",
+          "type": "Feature[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c61b8d4124c4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 85
+}

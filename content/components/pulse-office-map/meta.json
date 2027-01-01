@@ -1,0 +1,68 @@
+{
+  "slug": "pulse-office-map",
+  "name": "Pulse Office Map",
+  "description": "A dotted world map drawn in SVG, with glowing arcs that travel from headquarters to every office. Free React code.",
+  "category": "Maps",
+  "categorySlug": "maps",
+  "tags": [
+    "map",
+    "world",
+    "locations",
+    "svg",
+    "offices"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PulseOfficeMap from \"@/components/ui/pulse-office-map\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pulse-office-map.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Connect with teams and clients worldwide\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "locations",
+          "description": "Each one has id, city, country, lon and lat, and optionally people, timezone and hub.",
+          "type": "MapLocation[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "59d8b6066ba0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 271
+}

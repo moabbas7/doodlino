@@ -1,0 +1,105 @@
+{
+  "slug": "mac-os-dock",
+  "name": "macOS Dock",
+  "description": "A macOS-style dock with smooth magnification, bounce on click and running indicators. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Navigation",
+  "categorySlug": "navigation",
+  "tags": [
+    "dock",
+    "macos",
+    "magnify",
+    "menu"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import MacOSDock from \"@/components/ui/mac-os-dock\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/mac-os-dock.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "apps",
+          "description": "Each one has id, name and icon.",
+          "type": "DockApp[]",
+          "default": "Required"
+        },
+        {
+          "name": "onAppClick",
+          "description": "",
+          "type": "(appId: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "openApps",
+          "description": "",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "''"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "be5209f2bb90",
+  "fixes": [
+    {
+      "file": "demo.tsx",
+      "why": "run: the 9 dock icon files (/dock/*.svg) are not in the source, so the demo now draws simple stand-in icons inline"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/files.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/calculator.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/terminal.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/mail.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/notes.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/browser.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/photos.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/music.svg replaced by the inline stand-in"
+    },
+    {
+      "file": "demo.tsx",
+      "why": "run: icon /dock/calendar.svg replaced by the inline stand-in"
+    }
+  ],
+  "fixesKey": "c61e086ee7",
+  "lines": 323
+}

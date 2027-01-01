@@ -1,0 +1,73 @@
+{
+  "slug": "destination-switcher-hero",
+  "name": "Destination Switcher Hero",
+  "description": "A travel hero that cycles destinations: full-bleed photo crossfades, a giant place name and thumbnail cards with a timer that pauses on hover. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "travel",
+    "photo",
+    "slider",
+    "autoplay"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import DestinationSwitcherHero from \"@/components/ui/destination-switcher-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/destination-switcher-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Altitude\""
+        },
+        {
+          "name": "destinations",
+          "description": "Each one has name, region, tagline, days, price and image.",
+          "type": "Destination[]",
+          "default": "Built in"
+        },
+        {
+          "name": "interval",
+          "description": "Milliseconds each destination stays up.",
+          "type": "number",
+          "default": "6500"
+        },
+        {
+          "name": "onPlan",
+          "description": "",
+          "type": "(destination: Destination) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0846644c771e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 184
+}

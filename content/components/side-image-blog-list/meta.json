@@ -1,0 +1,67 @@
+{
+  "slug": "side-image-blog-list",
+  "name": "Side Image Blog List",
+  "description": "Blog posts as wide rows with the title, excerpt, tag, date and author on the left and a large picture on the right. Free React code.",
+  "category": "Blog",
+  "categorySlug": "blog",
+  "tags": [
+    "blog",
+    "posts",
+    "articles",
+    "list",
+    "cards"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SideImageBlogList from \"@/components/ui/side-image-blog-list\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/side-image-blog-list.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"From the blog\""
+        },
+        {
+          "name": "intro",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "posts",
+          "description": "Each one has title, excerpt, image, imageAlt, date, author and href, and optionally tag.",
+          "type": "BlogPost[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0de052a1354c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 58
+}

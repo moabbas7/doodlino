@@ -1,0 +1,91 @@
+{
+  "slug": "two-level-sidebar",
+  "name": "Two Level Sidebar",
+  "description": "A slim rail of icons beside a panel with the pages of the chosen area. The panel folds away, and lies over the page on phones.",
+  "category": "Sidebars",
+  "categorySlug": "sidebars",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "rail",
+    "responsive"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TwoLevelSidebar from \"@/components/ui/two-level-sidebar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/two-level-sidebar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "sections",
+          "description": "Each one has id, label, icon and groups, and optionally alert and footer.",
+          "type": "SidebarSection[]",
+          "default": "Required"
+        },
+        {
+          "name": "logo",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "account",
+          "description": "At the foot of the rail, for example the account picture.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "defaultSection",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultLink",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onNavigate",
+          "description": "",
+          "type": "(section: string, link: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "18f571281e31",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 154
+}

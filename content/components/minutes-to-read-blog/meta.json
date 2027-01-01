@@ -1,0 +1,72 @@
+{
+  "slug": "minutes-to-read-blog",
+  "name": "Minutes To Read Blog",
+  "description": "Slide to the minutes you have, and the blog lays out the articles that fill exactly that time. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Blog",
+  "categorySlug": "blog",
+  "tags": [
+    "blog",
+    "articles",
+    "slider",
+    "cards"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import MinutesToReadBlog from \"@/components/ui/minutes-to-read-blog\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/minutes-to-read-blog.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "posts",
+          "description": "Best first: when two choices fill the time equally well, the earlier posts win. Each one has title, excerpt, image, imageAlt, href, minutes, author and date.",
+          "type": "TimedPost[]",
+          "default": "Required"
+        },
+        {
+          "name": "question",
+          "description": "Asks for the time, before and after the number.",
+          "type": "[string, string]",
+          "default": "[\"I have\", \"to read\"]"
+        },
+        {
+          "name": "defaultMinutes",
+          "description": "",
+          "type": "number",
+          "default": "12"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "30"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ade4dc878f60",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 102
+}

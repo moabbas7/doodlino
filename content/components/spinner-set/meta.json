@@ -1,0 +1,64 @@
+{
+  "slug": "spinner-set",
+  "name": "Spinner Set",
+  "description": "Five tiny loaders (ring, dots, bars, orbit, pulse) that inherit the text colour and announce themselves to screen readers.",
+  "category": "Loaders",
+  "categorySlug": "loaders",
+  "tags": [
+    "spinner",
+    "loader",
+    "loading",
+    "progress"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import Spinner from \"@/components/ui/spinner-set\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/spinner-set.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"ring\" | \"dots\" | \"bars\" | \"orbit\" | \"pulse\"",
+          "default": "\"ring\""
+        },
+        {
+          "name": "size",
+          "description": "Size in pixels.",
+          "type": "number",
+          "default": "32"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Loading\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f52aa3509288",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 72
+}

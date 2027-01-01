@@ -1,0 +1,98 @@
+{
+  "slug": "checkpoint-progress-stepper",
+  "name": "Checkpoint Progress Stepper",
+  "description": "A controlled multi-step progress indicator with numbered checkpoints, an animated rail and back/next controls. Free React code.",
+  "category": "Paginations",
+  "categorySlug": "paginations",
+  "tags": [
+    "stepper",
+    "steps",
+    "wizard",
+    "progress",
+    "onboarding"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CheckpointProgressStepper from \"@/components/ui/checkpoint-progress-stepper\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/checkpoint-progress-stepper.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "steps",
+          "description": "Each one has title, and optionally description and content.",
+          "type": "StepperStep[]",
+          "default": "Built in"
+        },
+        {
+          "name": "current",
+          "description": "Controlled active step (0-based). Leave undefined to let the component manage it.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "defaultCurrent",
+          "description": "Starting step when uncontrolled.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(step: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "linear",
+          "description": "When true, users can only jump back to steps they have already reached.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "label",
+          "description": "Accessible name of the nav landmark.",
+          "type": "string",
+          "default": "\"Setup progress\""
+        },
+        {
+          "name": "finishLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Finish\""
+        },
+        {
+          "name": "onFinish",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d1984c3e2400",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 234
+}

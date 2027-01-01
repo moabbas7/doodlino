@@ -1,0 +1,98 @@
+{
+  "slug": "roadmap-gantt-timeline",
+  "name": "Roadmap Gantt Timeline",
+  "description": "A product roadmap dashboard with summary cards and a Gantt chart of grouped tasks, status-coloured progress bars, a today line. Free React code.",
+  "category": "Dashboards",
+  "categorySlug": "dashboards",
+  "tags": [
+    "gantt",
+    "roadmap",
+    "timeline",
+    "dashboard",
+    "project"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import RoadmapGanttTimeline from \"@/components/ui/roadmap-gantt-timeline\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/roadmap-gantt-timeline.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Q1–Q2 Product Roadmap\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "rangeStart",
+          "description": "First and last day shown, ISO dates.",
+          "type": "string",
+          "default": "\"2026-01-01\""
+        },
+        {
+          "name": "rangeEnd",
+          "description": "",
+          "type": "string",
+          "default": "\"2026-06-30\""
+        },
+        {
+          "name": "today",
+          "description": "Date the \"today\" marker sits on. Pass it in so server and client render the same.",
+          "type": "string",
+          "default": "\"2026-03-18\""
+        },
+        {
+          "name": "tasks",
+          "description": "Each one has id, name, group, start, end, status, owner and progress.",
+          "type": "GanttTask[]",
+          "default": "Built in"
+        },
+        {
+          "name": "stats",
+          "description": "Each one has label, value, hint and icon.",
+          "type": "GanttStat[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultZoom",
+          "description": "",
+          "type": "\"weeks\" | \"months\"",
+          "default": "\"months\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "693f35c79996",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 354
+}

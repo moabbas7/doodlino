@@ -1,0 +1,71 @@
+{
+  "slug": "feature-bento-grid",
+  "name": "Feature Bento Grid",
+  "description": "A bento grid of feature cards with small live visuals: pulsing bars, a typing terminal, a radar shield and stacked layers.",
+  "category": "Features",
+  "categorySlug": "features",
+  "tags": [
+    "features",
+    "bento",
+    "grid",
+    "marketing"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import FeatureBentoGrid from \"@/components/ui/feature-bento-grid\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/feature-bento-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Features\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Everything you need to ship faster\""
+        },
+        {
+          "name": "features",
+          "description": "Each one has title, description and icon, and optionally visual and className.",
+          "type": "BentoFeature[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3380c8e7b750",
+  "fixes": [
+    {
+      "file": "components/ui/feature-bento-grid.tsx",
+      "why": "brand: the typed command named the source site (and is not a real command)"
+    }
+  ],
+  "fixesKey": "c9000dc4b6",
+  "lines": 140
+}

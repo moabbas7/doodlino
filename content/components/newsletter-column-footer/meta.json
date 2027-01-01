@@ -1,0 +1,104 @@
+{
+  "slug": "newsletter-column-footer",
+  "name": "Newsletter Column Footer",
+  "description": "A site footer with a brand slot, a newsletter signup card with validation, loading and success states, configurable link columns with badges. Free React code.",
+  "category": "Footers",
+  "categorySlug": "footers",
+  "tags": [
+    "footer",
+    "newsletter",
+    "links",
+    "social",
+    "signup"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import NewsletterColumnFooter from \"@/components/ui/newsletter-column-footer\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/newsletter-column-footer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "Logo or wordmark slot.",
+          "type": "ReactNode",
+          "default": "Built in"
+        },
+        {
+          "name": "tagline",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "columns",
+          "description": "Each one has title and links.",
+          "type": "FooterColumn[]",
+          "default": "Built in"
+        },
+        {
+          "name": "socials",
+          "description": "Each one has label, href and icon.",
+          "type": "FooterSocial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "newsletterTitle",
+          "description": "",
+          "type": "string",
+          "default": "\"Get the monthly digest\""
+        },
+        {
+          "name": "newsletterText",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubscribe",
+          "description": "Return a promise to show a loading state; reject to show an error.",
+          "type": "(email: string) => void | Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "copyright",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "legalLinks",
+          "description": "Each one has label and href, and optionally badge.",
+          "type": "FooterLink[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ee4755bb27f2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 274
+}

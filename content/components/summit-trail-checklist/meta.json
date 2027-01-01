@@ -1,0 +1,80 @@
+{
+  "slug": "summit-trail-checklist",
+  "name": "Summit Trail Checklist",
+  "description": "Getting started as a walk up a mountain: every finished task moves the pin along the trail, and the flag goes up at the top.",
+  "category": "App Pages",
+  "categorySlug": "app-pages",
+  "tags": [
+    "onboarding",
+    "checklist",
+    "progress",
+    "illustration",
+    "setup"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SummitTrailChecklist from \"@/components/ui/summit-trail-checklist\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/summit-trail-checklist.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "tasks",
+          "description": "Each one has id, title, text and action.",
+          "type": "TrailTask[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultDone",
+          "description": "",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "finish",
+          "description": "Said once the flag is up.",
+          "type": "string",
+          "default": "\"You made it to the top.\""
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(done: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "18ce3bc76a2f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 167
+}

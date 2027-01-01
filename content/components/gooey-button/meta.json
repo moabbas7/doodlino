@@ -1,0 +1,33 @@
+{
+  "slug": "gooey-button",
+  "name": "Gooey Spread Button",
+  "description": "A button that fills with rising drops on hover, melting together through an SVG goo filter. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "gooey",
+    "svg",
+    "hover"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import GooeyButton from \"@/components/ui/gooey-button\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/gooey-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [],
+  "credits": [],
+  "sourceHash": "02b795621cda",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 42
+}

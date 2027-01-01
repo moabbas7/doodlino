@@ -1,0 +1,86 @@
+{
+  "slug": "gradient-glow-faq",
+  "name": "Gradient Glow FAQ",
+  "description": "A two-column FAQ with a gradient headline and numbered accordion cards that light up with a gradient border as they expand. Free React code.",
+  "category": "FAQs",
+  "categorySlug": "faqs",
+  "tags": [
+    "faq",
+    "accordion",
+    "gradient",
+    "support",
+    "section"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GradientGlowFaq from \"@/components/ui/gradient-glow-faq\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/gradient-glow-faq.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Support\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Questions, answered\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "items",
+          "description": "Each one has question and answer.",
+          "type": "GradientFaqItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Index opened on first render, or null for all closed.",
+          "type": "number | null",
+          "default": "0"
+        },
+        {
+          "name": "contact",
+          "description": "Optional help card under the list. Pass null to hide it.",
+          "type": "{ title: string; text: string; label: string; href: string } | null",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8832e437991c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 211
+}

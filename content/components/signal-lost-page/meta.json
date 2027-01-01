@@ -1,0 +1,92 @@
+{
+  "slug": "signal-lost-page",
+  "name": "Signal Lost Page",
+  "description": "A full-page 404 with a satellite orbiting a small planet while its signal flickers out, a twinkling starfield, clear copy. Free React code.",
+  "category": "Error Pages",
+  "categorySlug": "error-pages",
+  "tags": [
+    "404",
+    "error",
+    "not-found",
+    "page",
+    "illustration"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SignalLostPage from \"@/components/ui/signal-lost-page\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/signal-lost-page.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "code",
+          "description": "",
+          "type": "string",
+          "default": "\"404\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"We lost the signal to this page\""
+        },
+        {
+          "name": "message",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "homeHref",
+          "description": "",
+          "type": "string",
+          "default": "\"/\""
+        },
+        {
+          "name": "homeLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Go home\""
+        },
+        {
+          "name": "showBack",
+          "description": "Show a \"Go back\" button that calls history.back().",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "links",
+          "description": "Helpful places to go next. Each one has label, description and href.",
+          "type": "SignalLostLink[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "fe17ea64077b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 200
+}

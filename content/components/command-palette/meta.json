@@ -1,0 +1,73 @@
+{
+  "slug": "command-palette",
+  "name": "Command Palette",
+  "description": "A ⌘K command palette with grouped results, live filtering, arrow-key selection and Enter to run. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Command Palettes",
+  "categorySlug": "command-palettes",
+  "tags": [
+    "command",
+    "palette",
+    "search",
+    "cmdk",
+    "keyboard"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import CommandPalette from \"@/components/ui/command-palette\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/command-palette.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "",
+          "type": "boolean",
+          "default": "Required"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "Required"
+        },
+        {
+          "name": "commands",
+          "description": "Each one has id, label and group, and optionally icon, shortcut, keywords and onRun.",
+          "type": "CommandItem[]",
+          "default": "Required"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Type a command or search…\""
+        },
+        {
+          "name": "hotkey",
+          "description": "Toggle with ⌘K / Ctrl+K.",
+          "type": "boolean",
+          "default": "true"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "158fcfab33ca",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 156
+}

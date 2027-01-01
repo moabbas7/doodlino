@@ -1,0 +1,167 @@
+{
+  "slug": "contribution-skyline",
+  "name": "Contribution Skyline",
+  "description": "A GitHub-style contribution graph that rises into an animated 3D skyline of bars, with hover read-outs for every day.",
+  "category": "Effects",
+  "categorySlug": "effects",
+  "tags": [
+    "github",
+    "chart",
+    "3d",
+    "contributions",
+    "animation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import ContributionSkyline from \"@/components/ui/contribution-skyline\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/contribution-skyline.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "data",
+          "description": "One entry per day, `YYYY-MM-DD`. Repeated dates add up. Omit for a generated sample year. Each one has date and count.",
+          "type": "ContributionDay[]",
+          "default": "None"
+        },
+        {
+          "name": "endDate",
+          "description": "Last day shown. Defaults to the latest date in `data`, or today.",
+          "type": "string | Date",
+          "default": "None"
+        },
+        {
+          "name": "view",
+          "description": "Controlled view.",
+          "type": "\"2d\" | \"3d\"",
+          "default": "None"
+        },
+        {
+          "name": "defaultView",
+          "description": "Uncontrolled starting view. The 3D view rises out of the flat one when it first scrolls into sight.",
+          "type": "\"2d\" | \"3d\"",
+          "default": "\"3d\""
+        },
+        {
+          "name": "onViewChange",
+          "description": "",
+          "type": "(view: View) => void",
+          "default": "None"
+        },
+        {
+          "name": "palette",
+          "description": "A preset, four colours, or `{ light, dark }` sets of four.",
+          "type": "PaletteName | string[] | { light: string[]; dark: string[] }",
+          "default": "\"github\""
+        },
+        {
+          "name": "title",
+          "description": "Heading. Defaults to \"{total} contributions in the last year\".",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "unit",
+          "description": "Singular noun for a unit of activity.",
+          "type": "string",
+          "default": "\"contribution\""
+        },
+        {
+          "name": "unitPlural",
+          "description": "Plural noun. Defaults to `unit + \"s\"`.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "heightScale",
+          "description": "Multiplies bar heights in 3D.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "duration",
+          "description": "Morph length, ms.",
+          "type": "number",
+          "default": "1300"
+        },
+        {
+          "name": "weekStart",
+          "description": "0 puts Sunday on the top row, 1 puts Monday there.",
+          "type": "0 | 1",
+          "default": "0"
+        },
+        {
+          "name": "orbit",
+          "description": "Drag to orbit in 3D.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showStats",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showLegend",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showToggle",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "footer",
+          "description": "Replaces the hint under the chart. `null` renders none.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "locale",
+          "description": "",
+          "type": "string",
+          "default": "\"en-US\""
+        },
+        {
+          "name": "seed",
+          "description": "Seed for the generated sample year.",
+          "type": "number",
+          "default": "7"
+        },
+        {
+          "name": "onCellClick",
+          "description": "",
+          "type": "(day: ContributionDay) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "088d9e6520bb",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 1392
+}

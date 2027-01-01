@@ -1,0 +1,74 @@
+{
+  "slug": "patch-bay-integrations",
+  "name": "Patch Bay Integrations",
+  "description": "Integrations you plug in by hand: drag a cable into its socket, or use the switch, and light starts to run along it.",
+  "category": "Integrations",
+  "categorySlug": "integrations",
+  "tags": [
+    "integrations",
+    "cables",
+    "drag",
+    "switch",
+    "svg"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PatchBayIntegrations from \"@/components/ui/patch-bay-integrations\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/patch-bay-integrations.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "apps",
+          "description": "Each one has id, name, icon, color and gives, and optionally on.",
+          "type": "PatchApp[]",
+          "default": "Required"
+        },
+        {
+          "name": "sockets",
+          "description": "Order of the sockets from top to bottom, by app id. Another order than the apps makes the cables cross.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "panel",
+          "description": "Name on the panel the cables go into.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(connected: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1b9a904bc5f5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 175
+}

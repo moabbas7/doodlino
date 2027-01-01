@@ -1,0 +1,91 @@
+{
+  "slug": "kinetic-marquee-hero",
+  "name": "Kinetic Marquee Hero",
+  "description": "A fashion drop hero: giant marquee rows that speed up and lean as you scroll, around a product card that swaps photos per colourway. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "fashion",
+    "marquee",
+    "ecommerce",
+    "photo"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import KineticMarqueeHero from \"@/components/ui/kinetic-marquee-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/kinetic-marquee-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"KOLD\""
+        },
+        {
+          "name": "rows",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "product",
+          "description": "",
+          "type": "string",
+          "default": "\"Shell 01 Puffer\""
+        },
+        {
+          "name": "price",
+          "description": "",
+          "type": "string",
+          "default": "\"€240\""
+        },
+        {
+          "name": "colorways",
+          "description": "Each one has name, swatch and image.",
+          "type": "Colorway[]",
+          "default": "Required"
+        },
+        {
+          "name": "sizes",
+          "description": "",
+          "type": "string[]",
+          "default": "[\"XS\", \"S\", \"M\", \"L\", \"XL\"]"
+        },
+        {
+          "name": "onAdd",
+          "description": "",
+          "type": "(choice: { colorway: string; size: string }) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "57268f571533",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 184
+}

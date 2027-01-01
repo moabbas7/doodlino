@@ -1,0 +1,61 @@
+{
+  "slug": "photo-stack-testimonials",
+  "name": "Photo Stack Testimonials",
+  "description": "A tilted stack of portrait photos that shuffles to the front while the quote fades in word by word, with arrows, keys and autoplay. Free React code.",
+  "category": "Testimonials",
+  "categorySlug": "testimonials",
+  "tags": [
+    "testimonials",
+    "carousel",
+    "quotes",
+    "photos"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PhotoStackTestimonials from \"@/components/ui/photo-stack-testimonials\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/photo-stack-testimonials.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "testimonials",
+          "description": "Each one has quote, name, role and src.",
+          "type": "Testimonial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "autoplay",
+          "description": "Milliseconds between slides; 0 turns autoplay off.",
+          "type": "number",
+          "default": "6000"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9321e6970964",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 170
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "baggage-claim-404",
+  "name": "Baggage Claim 404",
+  "description": "A 404 at the baggage claim: the lost page never came, and every bag going round carries a tag that leads somewhere.",
+  "category": "Error Pages",
+  "categorySlug": "error-pages",
+  "tags": [
+    "404",
+    "travel",
+    "illustration"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import BaggageClaim404 from \"@/components/ui/baggage-claim-404\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/baggage-claim-404.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "links",
+          "description": "The bags on the belt. Their tags are the links. Each one has label, href and color, and optionally kind.",
+          "type": "BaggageLink[]",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"This page missed its flight\""
+        },
+        {
+          "name": "message",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "home",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "{ label: \"Back to home\", href: \"/\" }"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds one bag needs for the whole belt.",
+          "type": "number",
+          "default": "26"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b2e26677fe20",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 133
+}

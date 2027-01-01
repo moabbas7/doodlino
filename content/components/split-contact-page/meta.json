@@ -1,0 +1,74 @@
+{
+  "slug": "split-contact-page",
+  "name": "Split Contact Page",
+  "description": "A contact page with email, phone, office and social links on one side and a validated message form on the other, with inline errors. Free React code.",
+  "category": "Contact",
+  "categorySlug": "contact",
+  "tags": [
+    "contact",
+    "form",
+    "page",
+    "validation",
+    "support"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SplitContactPage from \"@/components/ui/split-contact-page\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/split-contact-page.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Get in touch\""
+        },
+        {
+          "name": "intro",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "details",
+          "description": "It has email, and optionally phone, office, hours and socials.",
+          "type": "ContactDetails",
+          "default": "Required"
+        },
+        {
+          "name": "onSubmit",
+          "description": "",
+          "type": "(msg: ContactMessage) => Promise<void> | void",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a33ab6b4c3dd",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 141
+}

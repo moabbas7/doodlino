@@ -1,0 +1,62 @@
+{
+  "slug": "cursor-preview-projects",
+  "name": "Cursor Preview Projects",
+  "description": "A minimal list of portfolio projects where hovering a row floats its picture beside the pointer on a spring, and the other rows fade back. Free React code.",
+  "category": "Cursor Effects",
+  "categorySlug": "cursor-effects",
+  "tags": [
+    "portfolio",
+    "cursor",
+    "hover",
+    "projects",
+    "list"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CursorPreviewProjects from \"@/components/ui/cursor-preview-projects\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/cursor-preview-projects.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Selected work\""
+        },
+        {
+          "name": "projects",
+          "description": "Each one has title, client, year, href, image and imageAlt.",
+          "type": "ShowcaseProject[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "07aa3547fe0f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 105
+}

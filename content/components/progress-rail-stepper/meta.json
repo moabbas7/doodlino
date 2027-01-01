@@ -1,0 +1,92 @@
+{
+  "slug": "progress-rail-stepper",
+  "name": "Progress Rail Stepper",
+  "description": "A step-by-step progress indicator with numbered stops on a rail that fills as you advance. Free React code.",
+  "category": "Paginations",
+  "categorySlug": "paginations",
+  "tags": [
+    "stepper",
+    "steps",
+    "progress",
+    "wizard",
+    "navigation"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ProgressRailStepper from \"@/components/ui/progress-rail-stepper\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/progress-rail-stepper.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "steps",
+          "description": "Each one has title, and optionally description.",
+          "type": "StepperStep[]",
+          "default": "Built in"
+        },
+        {
+          "name": "current",
+          "description": "Controlled zero-based index of the active step.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "defaultCurrent",
+          "description": "Starting step when uncontrolled.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(index: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "allowSkip",
+          "description": "Let people jump ahead to steps they have not reached yet.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "showControls",
+          "description": "Show the Back / Continue controls under the rail.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Setup progress\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "df87e8d8c0f5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 164
+}

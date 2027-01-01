@@ -1,0 +1,71 @@
+{
+  "slug": "pricing-toggle-table",
+  "name": "Pricing Toggle Table",
+  "description": "Three pricing tiers with a monthly/yearly switch, animated prices, the saving shown on the toggle and a full feature checklist. Free React code.",
+  "category": "Pricing",
+  "categorySlug": "pricing",
+  "tags": [
+    "pricing",
+    "plans",
+    "saas"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import PricingToggleTable from \"@/components/ui/pricing-toggle-table\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pricing-toggle-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tiers",
+          "description": "Each one has name, description, monthly, yearly, features and cta, and optionally highlighted.",
+          "type": "PricingTier[]",
+          "default": "Required"
+        },
+        {
+          "name": "allFeatures",
+          "description": "Every feature, in display order; each tier lists the ones it includes.",
+          "type": "string[]",
+          "default": "Required"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(tier: string, billing: \"monthly\" | \"yearly\") => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e1f9ac6837b3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 120
+}

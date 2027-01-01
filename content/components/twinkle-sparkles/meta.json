@@ -1,0 +1,77 @@
+{
+  "slug": "twinkle-sparkles",
+  "name": "Twinkle Sparkles",
+  "description": "A canvas of drifting, twinkling four-point sparkles that fills its parent. Free React code.",
+  "category": "Particles",
+  "categorySlug": "particles",
+  "tags": [
+    "particles",
+    "sparkles",
+    "canvas",
+    "celebration",
+    "background"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import TwinkleSparkles from \"@/components/ui/twinkle-sparkles\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/twinkle-sparkles.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "count",
+          "description": "Resting particles that drift and twinkle.",
+          "type": "number",
+          "default": "70"
+        },
+        {
+          "name": "colors",
+          "description": "Any CSS colours; theme variables like \"var(--chart-2)\" work.",
+          "type": "string[]",
+          "default": "[\"var(--foreground)\"]"
+        },
+        {
+          "name": "speed",
+          "description": "1 is calm, 2 is lively.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "size",
+          "description": "Largest particle radius in px.",
+          "type": "number",
+          "default": "2.2"
+        },
+        {
+          "name": "burstOnClick",
+          "description": "Burst on click/tap inside the area.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "dddceb8154fa",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 165
+}

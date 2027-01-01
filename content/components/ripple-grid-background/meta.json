@@ -1,0 +1,64 @@
+{
+  "slug": "ripple-grid-background",
+  "name": "Ripple Grid Background",
+  "description": "A grid of tiles that sends a ripple out from wherever you click, with a soft automatic ripple every few seconds and a hover glow per tile. Free React code.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "grid",
+    "ripple",
+    "interactive"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import RippleGridBackground from \"@/components/ui/ripple-grid-background\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/ripple-grid-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "cell",
+          "description": "Cell size in pixels.",
+          "type": "number",
+          "default": "44"
+        },
+        {
+          "name": "autoEvery",
+          "description": "Seconds between automatic ripples; 0 turns them off.",
+          "type": "number",
+          "default": "4"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "56793aa04ec9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 79
+}

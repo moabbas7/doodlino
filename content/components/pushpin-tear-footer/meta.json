@@ -1,0 +1,239 @@
+{
+  "slug": "pushpin-tear-footer",
+  "name": "Pushpin Tear Footer",
+  "description": "A paper-poster footer pinned to the page that tears and swings when you pull it. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Footers",
+  "categorySlug": "footers",
+  "tags": [
+    "footer",
+    "paper",
+    "physics",
+    "creative"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import PushpinTearFooter from \"@/components/ui/pushpin-tear-footer\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/pushpin-tear-footer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "The wordmark printed on the paper.",
+          "type": "string",
+          "default": "\"kedhar.\""
+        },
+        {
+          "name": "name",
+          "description": "The full name in gradient over the wordmark.",
+          "type": "string",
+          "default": "\"kedhareswer\""
+        },
+        {
+          "name": "logo",
+          "description": "Replaces the KS monogram at the top.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "logoHref",
+          "description": "",
+          "type": "string",
+          "default": "\"https://example.com\""
+        },
+        {
+          "name": "socials",
+          "description": "Each one has icon and label, and optionally href.",
+          "type": "IconLink[]",
+          "default": "Built in"
+        },
+        {
+          "name": "email",
+          "description": "Copied by the envelope button; also the default \"talk.\" link.",
+          "type": "string",
+          "default": "\"hello@example.com\""
+        },
+        {
+          "name": "newsletter",
+          "description": "",
+          "type": "{ label: string; placeholder?: string } | null",
+          "default": "Built in"
+        },
+        {
+          "name": "status",
+          "description": "One line about availability, under the newsletter.",
+          "type": "{ label: string; href?: string } | null",
+          "default": "{ label: \"open for collaborations\" }"
+        },
+        {
+          "name": "mark",
+          "description": "Small mark left of the newsletter.",
+          "type": "string",
+          "default": "\"2026\""
+        },
+        {
+          "name": "timeZone",
+          "description": "IANA zone for the live clock right of the newsletter.",
+          "type": "string",
+          "default": "\"Asia/Kolkata\""
+        },
+        {
+          "name": "timeLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"IST\""
+        },
+        {
+          "name": "columns",
+          "description": "Each one has title and links, and optionally cta.",
+          "type": "FooterColumn[]",
+          "default": "Built in"
+        },
+        {
+          "name": "chat",
+          "description": "",
+          "type": "TearLink | null",
+          "default": "{ label: \"say hi\" }"
+        },
+        {
+          "name": "sideLinks",
+          "description": "Two links either side of the wordmark. Each one has icon and label, and optionally href.",
+          "type": "IconLink[]",
+          "default": "Built in"
+        },
+        {
+          "name": "copyright",
+          "description": "",
+          "type": "string",
+          "default": "\"© 2026\""
+        },
+        {
+          "name": "credit",
+          "description": "",
+          "type": "string",
+          "default": "\"designed & built by hand\""
+        },
+        {
+          "name": "handle",
+          "description": "It has label, and optionally href.",
+          "type": "TearLink",
+          "default": "{ label: \"@yourname\", href: HOME }"
+        },
+        {
+          "name": "sheet",
+          "description": "",
+          "type": "string",
+          "default": "\"#1a7ff0\""
+        },
+        {
+          "name": "paper",
+          "description": "",
+          "type": "string",
+          "default": "\"#f3f3f1\""
+        },
+        {
+          "name": "sheetInk",
+          "description": "",
+          "type": "string",
+          "default": "\"#ffffff\""
+        },
+        {
+          "name": "paperInk",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "seed",
+          "description": "",
+          "type": "number",
+          "default": "7"
+        },
+        {
+          "name": "height",
+          "description": "",
+          "type": "number | string",
+          "default": "\"100svh\""
+        },
+        {
+          "name": "fontSans",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubscribe",
+          "description": "",
+          "type": "(email: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "onRepin",
+          "description": "",
+          "type": "(seed: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f614b0346369",
+  "fixes": [
+    {
+      "file": "components/ui/pushpin-tear-footer.tsx",
+      "why": "brand: default link pointed at the source site"
+    },
+    {
+      "file": "components/ui/pushpin-tear-footer.tsx",
+      "why": "brand: default link label"
+    },
+    {
+      "file": "components/ui/pushpin-tear-footer.tsx",
+      "why": "brand: default mark text"
+    },
+    {
+      "file": "components/ui/pushpin-tear-footer.tsx",
+      "why": "brand: default copyright text"
+    },
+    {
+      "file": "components/ui/pushpin-tear-footer.tsx",
+      "why": "brand: default handle"
+    },
+    {
+      "file": "(page details)",
+      "why": "brand: default link pointed at the source site"
+    },
+    {
+      "file": "(page details)",
+      "why": "brand: default mark text"
+    },
+    {
+      "file": "(page details)",
+      "why": "brand: default copyright text"
+    },
+    {
+      "file": "(page details)",
+      "why": "brand: default handle"
+    }
+  ],
+  "fixesKey": "28541c120a",
+  "lines": 1054
+}

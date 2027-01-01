@@ -1,0 +1,73 @@
+{
+  "slug": "ai-chat-panel",
+  "name": "AI Chat Panel",
+  "description": "A chat panel with suggestion chips, a thinking indicator, word-by-word replies, stop and copy. Plug in any AI API.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "ai",
+    "chat",
+    "assistant",
+    "messages",
+    "streaming"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import AiChatPanel from \"@/components/ui/ai-chat-panel\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/ai-chat-panel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Assistant\""
+        },
+        {
+          "name": "suggestions",
+          "description": "",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "respond",
+          "description": "",
+          "type": "(history: ChatMessage[]) => Promise<string>",
+          "default": "Required"
+        },
+        {
+          "name": "initialMessages",
+          "description": "Each one has id, role and content.",
+          "type": "ChatMessage[]",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6d3951cb741f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 185
+}

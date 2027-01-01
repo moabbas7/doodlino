@@ -1,0 +1,56 @@
+{
+  "slug": "message-action-bar",
+  "name": "Message Action Bar",
+  "description": "The row of small icon buttons under a chat message: copy, thumbs up and down, read aloud, regenerate and share. Free React code.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "chat",
+    "ai",
+    "actions",
+    "toolbar",
+    "feedback"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import MessageActionBar from \"@/components/ui/message-action-bar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/message-action-bar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "actions",
+          "description": "Each one has id, label and icon, and optionally done, toggle and onAction.",
+          "type": "MessageAction[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "83c1dffcdb98",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 103
+}

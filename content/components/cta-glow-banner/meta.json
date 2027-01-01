@@ -1,0 +1,84 @@
+{
+  "slug": "cta-glow-banner",
+  "name": "CTA Glow Banner",
+  "description": "A dark call-to-action banner whose glow follows the cursor over a faded grid, with primary and secondary pill buttons.",
+  "category": "CTAs",
+  "categorySlug": "ctas",
+  "tags": [
+    "cta",
+    "banner",
+    "glow",
+    "marketing"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import CtaGlowBanner from \"@/components/ui/cta-glow-banner\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/cta-glow-banner.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Ready to build something people remember?\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "primaryLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Get started\""
+        },
+        {
+          "name": "secondaryLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Talk to sales\""
+        },
+        {
+          "name": "onPrimary",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "onSecondary",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "307cd0618856",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 79
+}

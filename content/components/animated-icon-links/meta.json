@@ -1,0 +1,116 @@
+{
+  "slug": "animated-icon-links",
+  "name": "Animated Icon Links",
+  "description": "Icon links in three styles: inline text links with an underline and nudging arrow, pill links with counts, and square icon-only buttons. Free React code.",
+  "category": "Links & Icons",
+  "categorySlug": "links-and-icons",
+  "tags": [
+    "links",
+    "icons",
+    "inline",
+    "hover",
+    "navigation"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import AnimatedIconLinks, { IconLink } from \"@/components/ui/animated-icon-links\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/animated-icon-links.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "AnimatedIconLinks",
+      "rows": [
+        {
+          "name": "links",
+          "description": "",
+          "type": "Omit<IconLinkProps, \"variant\">[]",
+          "default": "Built in"
+        },
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"inline\" | \"pill\" | \"icon\"",
+          "default": "\"pill\""
+        },
+        {
+          "name": "label",
+          "description": "Accessible name for the link group.",
+          "type": "string",
+          "default": "\"Project links\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "IconLink",
+      "rows": [
+        {
+          "name": "href",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "icon",
+          "description": "",
+          "type": "LucideIcon",
+          "default": "ArrowUpRight"
+        },
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"inline\" | \"pill\" | \"icon\"",
+          "default": "\"inline\""
+        },
+        {
+          "name": "external",
+          "description": "Opens in a new tab with rel=\"noopener noreferrer\".",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "meta",
+          "description": "Shown after the label for pills, e.g. a count.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "25766a50663d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 140
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "drill-down-menu",
+  "name": "Drill Down Menu",
+  "description": "A menu whose submenus slide in inside the same panel, which grows and shrinks to fit each level. Works on phones and with arrow keys. Free React code.",
+  "category": "Menus",
+  "categorySlug": "menus",
+  "tags": [
+    "menu",
+    "dropdown",
+    "submenu",
+    "account",
+    "keyboard"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DrillDownMenu from \"@/components/ui/drill-down-menu\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/drill-down-menu.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "trigger",
+          "description": "What the button shows.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "Name of the menu for screen readers.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "items",
+          "description": "Each one has label, and optionally icon, hint, checked, danger, children and onSelect.",
+          "type": "DrillItem[]",
+          "default": "Required"
+        },
+        {
+          "name": "align",
+          "description": "",
+          "type": "\"left\" | \"right\"",
+          "default": "\"left\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6d59549b4213",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 183
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "floating-label-input",
+  "name": "Floating Label Input",
+  "description": "A text field whose label floats up on focus, with hint and error states and a show/hide toggle for passwords.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "input",
+    "password"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import FloatingLabelInput from \"@/components/ui/floating-label-input\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/floating-label-input.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "hint",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "error",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9da95625d905",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 71
+}

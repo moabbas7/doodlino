@@ -1,0 +1,80 @@
+{
+  "slug": "folding-paper-map",
+  "name": "Folding Paper Map",
+  "description": "A town map on real folds: the cover swings open, the sheet unfolds hinge by hinge, and pins tell about each place.",
+  "category": "Maps",
+  "categorySlug": "maps",
+  "tags": [
+    "map",
+    "3d",
+    "fold",
+    "pins",
+    "travel"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FoldingPaperMap from \"@/components/ui/folding-paper-map\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/folding-paper-map.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "map",
+          "description": "The drawing, twice as wide as high. It may use the colours of `looks` as CSS variables.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "places",
+          "description": "Each one has name, note, x and y.",
+          "type": "MapPlace[]",
+          "default": "Required"
+        },
+        {
+          "name": "cover",
+          "description": "",
+          "type": "{ title: string; text: string }",
+          "default": "Required"
+        },
+        {
+          "name": "looks",
+          "description": "Colour sets to switch between, as CSS variables.",
+          "type": "{ name: string; colors: Record<`--${string}`, string> }[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8751df2a3ead",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 139
+}

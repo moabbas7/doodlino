@@ -1,0 +1,71 @@
+{
+  "slug": "json-path-explorer",
+  "name": "JSON Path Explorer",
+  "description": "A JSON viewer made for finding things: search names and values, and copy the path of any line with one press.",
+  "category": "Developer Tools",
+  "categorySlug": "developer-tools",
+  "tags": [
+    "json",
+    "search",
+    "api"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import JsonPathExplorer from \"@/components/ui/json-path-explorer\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/json-path-explorer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "data",
+          "description": "",
+          "type": "string | number | boolean | null | JsonValue[] | { [key: string]: JsonValue | undefined }",
+          "default": "Required"
+        },
+        {
+          "name": "root",
+          "description": "What the path starts with: \"order\" gives order.items[0].price.",
+          "type": "string",
+          "default": "\"data\""
+        },
+        {
+          "name": "depth",
+          "description": "How many levels are open at the start.",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "onCopy",
+          "description": "",
+          "type": "(path: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "75e909f4e44b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 161
+}

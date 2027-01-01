@@ -1,0 +1,86 @@
+{
+  "slug": "quick-action-search-bar",
+  "name": "Quick Action Search Bar",
+  "description": "A launcher-style search bar that opens a list of actions with icons and hints. Free React code.",
+  "category": "Command Palettes",
+  "categorySlug": "command-palettes",
+  "tags": [
+    "search",
+    "command",
+    "launcher",
+    "keyboard",
+    "combobox"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import QuickActionSearchBar from \"@/components/ui/quick-action-search-bar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/quick-action-search-bar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "actions",
+          "description": "Each one has id and label, and optionally description, icon, hint and keywords.",
+          "type": "SearchAction[]",
+          "default": "Built in"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"What's up?\""
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Search actions\""
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(action: SearchAction) => void",
+          "default": "None"
+        },
+        {
+          "name": "hotkey",
+          "description": "Listen for ⌘K / Ctrl+K anywhere on the page to focus the bar.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Keep the results open from the start (handy for previews).",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "45b2dacff918",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 247
+}

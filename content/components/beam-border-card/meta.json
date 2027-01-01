@@ -1,0 +1,66 @@
+{
+  "slug": "beam-border-card",
+  "name": "Beam Border Card",
+  "description": "A card with a beam of light that runs around its border. Wrap any content to highlight it. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Borders",
+  "categorySlug": "borders",
+  "tags": [
+    "border",
+    "beam",
+    "card",
+    "highlight"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import BeamBorderCard from \"@/components/ui/beam-border-card\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/beam-border-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one turn of the beam.",
+          "type": "number",
+          "default": "4"
+        },
+        {
+          "name": "colors",
+          "description": "Comma-separated colours for the beam.",
+          "type": "string",
+          "default": "\"#6366f1, #22d3ee, #a855f7\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4095a7ee39d8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 38
+}

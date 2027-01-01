@@ -1,0 +1,76 @@
+{
+  "slug": "dashed-empty-state",
+  "name": "Dashed Empty State",
+  "description": "An empty state in a dashed frame with a fanned icon stack, a title, a line of help and up to two actions as links or buttons. Free React code.",
+  "category": "Empty States",
+  "categorySlug": "empty-states",
+  "tags": [
+    "placeholder",
+    "onboarding"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import DashedEmptyState from \"@/components/ui/dashed-empty-state\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dashed-empty-state.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "icon",
+          "description": "",
+          "type": "ComponentType<SVGProps<SVGSVGElement>>",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "action",
+          "description": "It has label, and optionally href and onClick.",
+          "type": "EmptyAction",
+          "default": "None"
+        },
+        {
+          "name": "secondary",
+          "description": "It has label, and optionally href and onClick.",
+          "type": "EmptyAction",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "47c1ec121cfe",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 50
+}

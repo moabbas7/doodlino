@@ -1,0 +1,103 @@
+{
+  "slug": "drift-particle-field",
+  "name": "Drift Particle Field",
+  "description": "A canvas background of softly drifting, twinkling particles that ease away from the pointer. Fire bursts with a prop, a ref method or a click. Free React code.",
+  "category": "Particles",
+  "categorySlug": "particles",
+  "tags": [
+    "particles",
+    "canvas",
+    "background",
+    "burst",
+    "interactive"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import DriftParticleField from \"@/components/ui/drift-particle-field\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/drift-particle-field.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "count",
+          "description": "Number of drifting particles.",
+          "type": "number",
+          "default": "120"
+        },
+        {
+          "name": "colors",
+          "description": "CSS colours. Leave empty to use the theme foreground colour.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "speed",
+          "description": "0.5 = calm, 1 = normal, 2 = fast.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "size",
+          "description": "Base particle size in px.",
+          "type": "number",
+          "default": "1.6"
+        },
+        {
+          "name": "repel",
+          "description": "How strongly particles ease away from the pointer (0 to turn off).",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "trigger",
+          "description": "Change this value to trigger a burst from the centre.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "burstOnClick",
+          "description": "Burst on click anywhere in the field.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "ref",
+          "description": "",
+          "type": "Ref<DriftParticleFieldHandle>",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "edf5e65ee4c3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 268
+}

@@ -1,0 +1,80 @@
+{
+  "slug": "glass-command-chat",
+  "name": "Glass Command Chat",
+  "description": "A frosted chat panel over drifting colour. Type a slash to open the command list, pick with arrow keys, send with Enter. Free React code.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "ai",
+    "chat",
+    "glass",
+    "commands",
+    "prompt"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlassCommandChat from \"@/components/ui/glass-command-chat\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/glass-command-chat.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "greeting",
+          "description": "",
+          "type": "string",
+          "default": "\"How can I help today?\""
+        },
+        {
+          "name": "hint",
+          "description": "",
+          "type": "string",
+          "default": "\"Type / for commands\""
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Ask anything…\""
+        },
+        {
+          "name": "commands",
+          "description": "Each one has id, label and description, and optionally icon.",
+          "type": "ChatCommand[]",
+          "default": "Required"
+        },
+        {
+          "name": "onSend",
+          "description": "Answers a message; may return a promise. Without it, the chat echoes a short note.",
+          "type": "(text: string) => string | Promise<string>",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e77e9af1001e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 229
+}

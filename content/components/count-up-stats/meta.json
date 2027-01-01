@@ -1,0 +1,58 @@
+{
+  "slug": "count-up-stats",
+  "name": "Count-Up Stats",
+  "description": "A stat strip whose numbers count up with an ease-out when scrolled into view. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Stats",
+  "categorySlug": "stats",
+  "tags": [
+    "stats",
+    "numbers",
+    "counter",
+    "metrics"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import CountUpStats from \"@/components/ui/count-up-stats\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/count-up-stats.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "stats",
+          "description": "Each one has value and label, and optionally prefix, suffix and decimals.",
+          "type": "Stat[]",
+          "default": "Built in"
+        },
+        {
+          "name": "duration",
+          "description": "Milliseconds for each number to reach its value.",
+          "type": "number",
+          "default": "1800"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "afb7ddbc2bf4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 91
+}

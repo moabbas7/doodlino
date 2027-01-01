@@ -1,0 +1,64 @@
+{
+  "slug": "file-tree",
+  "name": "File Tree",
+  "description": "A collapsible file explorer with folder animation, file-type icons and selection. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "File Trees",
+  "categorySlug": "file-trees",
+  "tags": [
+    "explorer",
+    "folders"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import FileTree from \"@/components/ui/file-tree\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/file-tree.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "data",
+          "description": "Each one has name, and optionally children.",
+          "type": "TreeNode[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Folder paths open at start, like \"src\" or \"src/components\".",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(path: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9fb04da92a2f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 119
+}

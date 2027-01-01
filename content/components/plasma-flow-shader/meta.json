@@ -1,0 +1,82 @@
+{
+  "slug": "plasma-flow-shader",
+  "name": "Plasma Flow Shader",
+  "description": "A real-time GLSL plasma of domain-warped noise rendered with Three.js behind your content. Free React code.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "shader",
+    "glsl",
+    "three",
+    "plasma",
+    "hero"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "WebGL",
+  "dependencies": [
+    "three",
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PlasmaFlowShader from \"@/components/ui/plasma-flow-shader\";",
+  "install": "npm i three motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/plasma-flow-shader.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "colors",
+          "description": "Three colours blended by the shader: deep base, mid tone, highlight.",
+          "type": "[string, string, string]",
+          "default": "[\"#070a1f\", \"#5b3df5\", \"#2ee6d6\"]"
+        },
+        {
+          "name": "speed",
+          "description": "0.5 = calm, 1 = normal, 2 = fast.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "intensity",
+          "description": "Strength of the bright highlight streaks, 0 to 1.5.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "grain",
+          "description": "Fine film grain on top, 0 to 0.15.",
+          "type": "number",
+          "default": "0.05"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8b4b28b9bd65",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 235
+}

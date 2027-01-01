@@ -1,0 +1,128 @@
+{
+  "slug": "glide-toggle-switch",
+  "name": "Glide Toggle Switch",
+  "description": "An accessible on/off switch whose thumb glides on a spring and stretches when pressed. Free React code.",
+  "category": "Checkboxes",
+  "categorySlug": "checkboxes",
+  "tags": [
+    "switch",
+    "toggle",
+    "settings",
+    "form",
+    "accessible"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlideToggleSwitch from \"@/components/ui/glide-toggle-switch\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/glide-toggle-switch.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "checked",
+          "description": "Controlled state.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "defaultChecked",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": "(checked: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "label",
+          "description": "Visible label, linked to the switch.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "description",
+          "description": "Helper text under the label, read as the switch description.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "showIcons",
+          "description": "Show a check / cross inside the thumb.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "labelPosition",
+          "description": "Put the label on the left and the switch on the right (settings-row layout).",
+          "type": "\"left\" | \"right\"",
+          "default": "\"left\""
+        },
+        {
+          "name": "name",
+          "description": "Name for native form submission; posts \"on\" when checked.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "\"on\""
+        },
+        {
+          "name": "id",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "aria-label",
+          "description": "Accessible name when there is no visible label.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9ec781ea5afc",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 143
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "cookie-preference-sheet",
+  "name": "Cookie Preference Sheet",
+  "description": "A cookie banner that slides up in the corner without blocking the page, with accept, decline and a settings view. Free React code.",
+  "category": "Alerts",
+  "categorySlug": "alerts",
+  "tags": [
+    "cookie",
+    "consent",
+    "banner",
+    "privacy",
+    "gdpr"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CookiePreferenceSheet from \"@/components/ui/cookie-preference-sheet\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/cookie-preference-sheet.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"We value your privacy\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "policyHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#cookie-policy\""
+        },
+        {
+          "name": "categories",
+          "description": "Each one has id, label and description, and optionally required and defaultEnabled.",
+          "type": "CookieCategory[]",
+          "default": "Built in"
+        },
+        {
+          "name": "storageKey",
+          "description": "",
+          "type": "string",
+          "default": "\"cookie-consent\""
+        },
+        {
+          "name": "inline",
+          "description": "Position inside the nearest positioned parent instead of the viewport.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "showReopenButton",
+          "description": "Show a small button to reopen the settings after a choice is saved.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onAccept",
+          "description": "",
+          "type": "(prefs: CookiePreferences) => void",
+          "default": "None"
+        },
+        {
+          "name": "onDecline",
+          "description": "",
+          "type": "(prefs: CookiePreferences) => void",
+          "default": "None"
+        },
+        {
+          "name": "onCustomize",
+          "description": "",
+          "type": "(prefs: CookiePreferences) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "79414120bfb5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 313
+}

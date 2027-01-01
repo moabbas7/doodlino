@@ -1,0 +1,128 @@
+{
+  "slug": "split-panel-sign-in",
+  "name": "Split Panel Sign In",
+  "description": "A two-column sign in page with a photo and customer quote beside a validated email and password form. Free React code.",
+  "category": "Sign In",
+  "categorySlug": "sign-in",
+  "tags": [
+    "sign-in",
+    "login",
+    "auth",
+    "form",
+    "validation"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SplitPanelSignIn from \"@/components/ui/split-panel-sign-in\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/split-panel-sign-in.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Lumen\""
+        },
+        {
+          "name": "heading",
+          "description": "",
+          "type": "string",
+          "default": "\"Welcome back\""
+        },
+        {
+          "name": "subheading",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Called with valid values. Throw or reject to show an error message.",
+          "type": "(values: SignInValues) => void | Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "onSocial",
+          "description": "",
+          "type": "(providerId: string) => void | Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "onForgotPassword",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "onSignUp",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "providers",
+          "description": "Each one has id, label and mark.",
+          "type": "SocialProvider[]",
+          "default": "Built in"
+        },
+        {
+          "name": "error",
+          "description": "External error message, e.g. from your auth service.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "loading",
+          "description": "Forces the loading state from outside.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "minPasswordLength",
+          "description": "Minimum password length checked before submit.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "quote",
+          "description": "",
+          "type": "{ text: string; name: string; role: string; avatar: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "cfe37e4a0097",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 338
+}

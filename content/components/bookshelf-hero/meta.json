@@ -1,0 +1,79 @@
+{
+  "slug": "bookshelf-hero",
+  "name": "Bookshelf Hero",
+  "description": "A library hero with a shelf of styled spines you can search, lift and open into a cover card. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "books",
+    "education",
+    "search",
+    "library"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import BookshelfHero from \"@/components/ui/bookshelf-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/bookshelf-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "books",
+          "description": "Each one has title, author, color, height, width and blurb, and optionally ink and pattern.",
+          "type": "ShelfBook[]",
+          "default": "Required"
+        },
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Margins\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"One shelf for every curious mind.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "onBorrow",
+          "description": "",
+          "type": "(book: ShelfBook) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0e75ec5dd7aa",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 149
+}

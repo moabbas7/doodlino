@@ -1,0 +1,65 @@
+{
+  "slug": "status-badge",
+  "name": "Status Badge",
+  "description": "Status chips with a coloured dot that pulses for live states: online, busy, away, offline, info and new. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Badges",
+  "categorySlug": "badges",
+  "tags": [
+    "badge",
+    "status",
+    "chip",
+    "pill",
+    "presence"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import StatusBadge from \"@/components/ui/status-badge\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/status-badge.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "status",
+          "description": "",
+          "type": "\"online\" | \"busy\" | \"away\" | \"offline\" | \"info\" | \"new\"",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "606bde1c4678",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 44
+}

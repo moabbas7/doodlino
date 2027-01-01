@@ -1,0 +1,86 @@
+{
+  "slug": "command-action-menu",
+  "name": "Command Action Menu",
+  "description": "A dropdown menu opened from a button, with labels, icons, shortcuts, checkbox and radio items. Free React code.",
+  "category": "Menus",
+  "categorySlug": "menus",
+  "tags": [
+    "dropdown",
+    "menu",
+    "actions",
+    "keyboard",
+    "popover"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CommandActionMenu from \"@/components/ui/command-action-menu\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/command-action-menu.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "trigger",
+          "description": "Text or node shown in the trigger button.",
+          "type": "ReactNode",
+          "default": "\"Options\""
+        },
+        {
+          "name": "entries",
+          "description": "",
+          "type": "MenuEntry[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onAction",
+          "description": "Fired when an action item is chosen.",
+          "type": "(id: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "onEntriesChange",
+          "description": "Fired when a checkbox or radio item changes.",
+          "type": "(entries: MenuEntry[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "align",
+          "description": "",
+          "type": "\"start\" | \"end\"",
+          "default": "\"start\""
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Start with the menu open (without moving focus), e.g. for previews.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8474102ab09b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 270
+}

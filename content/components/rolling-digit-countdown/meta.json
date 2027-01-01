@@ -1,0 +1,73 @@
+{
+  "slug": "rolling-digit-countdown",
+  "name": "Rolling Digit Countdown",
+  "description": "A countdown to a date and time whose digits roll as they change. It recomputes from the clock each second so it never drifts. Free React code.",
+  "category": "Clocks",
+  "categorySlug": "clocks",
+  "tags": [
+    "countdown",
+    "timer",
+    "clock",
+    "launch",
+    "digits"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import RollingDigitCountdown from \"@/components/ui/rolling-digit-countdown\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/rolling-digit-countdown.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "target",
+          "description": "When the countdown ends: a Date or an ISO string with its time zone, e.g. \"2027-01-01T00:00:00+05:00\".",
+          "type": "Date | string",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "Label read by screen readers and shown above, e.g. \"Launch in\".",
+          "type": "string",
+          "default": "\"Starts in\""
+        },
+        {
+          "name": "doneText",
+          "description": "Shown when the time is up.",
+          "type": "string",
+          "default": "\"It's live\""
+        },
+        {
+          "name": "onComplete",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d55a471d95e9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 90
+}

@@ -1,0 +1,103 @@
+{
+  "slug": "inline-chip-tag-input",
+  "name": "Inline Chip Tag Input",
+  "description": "A text field that turns entries into removable chips inside the input. Add with Enter, comma or paste, remove with Backspace. Free React code.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "input",
+    "tags",
+    "chips",
+    "form",
+    "keyboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import InlineChipTagInput from \"@/components/ui/inline-chip-tag-input\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/inline-chip-tag-input.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "Controlled list of tags. Leave undefined to let the component manage its own state.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "Starting tags when uncontrolled.",
+          "type": "string[]",
+          "default": "[\"design\", \"react\", \"typescript\"]"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(tags: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Topics\""
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Add a topic…\""
+        },
+        {
+          "name": "hint",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "max",
+          "description": "Maximum number of tags allowed.",
+          "type": "number",
+          "default": "10"
+        },
+        {
+          "name": "suggestions",
+          "description": "Optional suggestions shown below the field as quick-add chips.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5e5b7413cb72",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 208
+}

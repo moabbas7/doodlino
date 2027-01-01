@@ -1,0 +1,84 @@
+{
+  "slug": "keycap-button",
+  "name": "Keycap Button",
+  "description": "A button that is a key: it has travel, stays down while you hold it, and the real key on your keyboard presses it too.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "3d",
+    "loading",
+    "keycap"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import KeycapButton from \"@/components/ui/keycap-button\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/keycap-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "shortcut",
+          "description": "The key that presses it from anywhere on the page: \"n\", \"Enter\", \"mod+s\". `mod` is Cmd or Ctrl.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "tone",
+          "description": "",
+          "type": "\"plain\" | \"dark\" | \"accent\"",
+          "default": "\"plain\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "accent",
+          "description": "Colour of the accent tone.",
+          "type": "string",
+          "default": "\"#e5532d\""
+        },
+        {
+          "name": "loading",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "icon",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "ref",
+          "description": "",
+          "type": "Ref<HTMLButtonElement>",
+          "default": "None"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3452c04b415b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 100
+}

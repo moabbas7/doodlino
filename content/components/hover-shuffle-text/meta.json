@@ -1,0 +1,83 @@
+{
+  "slug": "hover-shuffle-text",
+  "name": "Hover Shuffle Text",
+  "description": "Text whose letters flicker through random glyphs right where the pointer passes, so a wave follows the cursor across the word. Free React code.",
+  "category": "Cursor Effects",
+  "categorySlug": "cursor-effects",
+  "tags": [
+    "text",
+    "hover",
+    "glitch",
+    "cursor",
+    "typography"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import HoverShuffleText from \"@/components/ui/hover-shuffle-text\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/hover-shuffle-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "as",
+          "description": "Element to render, e.g. \"h2\", \"span\" or \"a\".",
+          "type": "ElementType",
+          "default": "\"span\""
+        },
+        {
+          "name": "href",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "glyphs",
+          "description": "Glyphs a letter flickers through before it settles.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "frames",
+          "description": "How many frames each letter shuffles for.",
+          "type": "number",
+          "default": "9"
+        },
+        {
+          "name": "spread",
+          "description": "Letters on each side of the pointed one that also flicker.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3a886c2c61b5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 95
+}

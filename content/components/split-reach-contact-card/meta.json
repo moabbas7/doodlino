@@ -1,0 +1,80 @@
+{
+  "slug": "split-reach-contact-card",
+  "name": "Split Reach Contact Card",
+  "description": "A two-panel contact card with email, phone, address and hours on a bold side panel and a validated name, email and message form on the other. Free React code.",
+  "category": "Contact",
+  "categorySlug": "contact",
+  "tags": [
+    "contact",
+    "form",
+    "validation",
+    "card",
+    "support"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SplitReachContactCard from \"@/components/ui/split-reach-contact-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/split-reach-contact-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Let's talk about your project\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "details",
+          "description": "Each one has icon, label and value, and optionally href.",
+          "type": "ContactDetail[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Called with valid values. Throw or reject to show the error state.",
+          "type": "(values: ContactValues) => void | Promise<void>",
+          "default": "Built in"
+        },
+        {
+          "name": "submitLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Send message\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "7f6c99f73b36",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 303
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "calm-landing-page",
+  "name": "Calm Landing Page",
+  "description": "A quiet landing page assembled from header, hero, practices, quote and footer sections, all driven by one config object. Free React code.",
+  "category": "Pages",
+  "categorySlug": "pages",
+  "tags": [
+    "wellness",
+    "hero",
+    "calm",
+    "template"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import CalmLandingPage from \"@/components/ui/calm-landing-page\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/calm-landing-page.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "config",
+          "description": "It has brand, nav, hero, practices, quote and footer.",
+          "type": "CalmLandingConfig",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "be19ac3a57e0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 117
+}

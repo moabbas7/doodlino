@@ -1,0 +1,84 @@
+{
+  "slug": "toggle-switch-glass",
+  "name": "Glass Toggle Switch",
+  "description": "Frosted-glass toggle switches with a liquid knob that stretches as it slides. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Toggles",
+  "categorySlug": "toggles",
+  "tags": [
+    "toggle",
+    "switch",
+    "glass",
+    "ios"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ToggleSwitch from \"@/components/ui/toggle-switch-glass\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/toggle-switch-glass.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "isActive",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(isActive: boolean) => void",
+          "default": "Built in"
+        },
+        {
+          "name": "darkMode",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "glassEffect",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "colorTheme",
+          "description": "",
+          "type": "\"default\" | \"success\" | \"warning\" | \"danger\" | \"purple\" | \"cyan\"",
+          "default": "\"default\""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "47164912f01c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 434
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "morph-search",
+  "name": "Morph Search",
+  "description": "A round search button that springs open into a full field with live suggestions, match highlighting and arrow-key navigation.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "search",
+    "input",
+    "morph",
+    "combobox"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import MorphSearch from \"@/components/ui/morph-search\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/morph-search.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "suggestions",
+          "description": "Things to suggest while typing.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Search components…\""
+        },
+        {
+          "name": "onSearch",
+          "description": "",
+          "type": "(query: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b3f229925c71",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 181
+}

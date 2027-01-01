@@ -1,0 +1,72 @@
+{
+  "slug": "neon-tube-sign",
+  "name": "Neon Tube Sign",
+  "description": "A neon sign with letters bent from one tube, warming up one by one with a flicker. Press it to switch it off.",
+  "category": "Effects",
+  "categorySlug": "effects",
+  "tags": [
+    "neon",
+    "sign",
+    "glow",
+    "svg"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import NeonTubeSign from \"@/components/ui/neon-tube-sign\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/neon-tube-sign.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "lines",
+          "description": "Each one has text, and optionally color and scale.",
+          "type": "NeonLine[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultOn",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "tired",
+          "description": "Letters that never got repaired, as \"line-letter\": \"0-3\" is the fourth letter of the first line.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "onToggle",
+          "description": "",
+          "type": "(on: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4532954cc52d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 106
+}

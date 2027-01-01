@@ -1,0 +1,99 @@
+{
+  "slug": "blur-sticky-navbar",
+  "name": "Blur Sticky Navbar",
+  "description": "A sticky site header that turns frosted once you scroll, with a gliding hover pill, a product dropdown panel and a mobile menu. Free React code.",
+  "category": "Navigation",
+  "categorySlug": "navigation",
+  "tags": [
+    "navbar",
+    "header",
+    "navigation",
+    "sticky",
+    "dropdown",
+    "mobile-menu"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import BlurStickyNavbar from \"@/components/ui/blur-sticky-navbar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/blur-sticky-navbar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "logo",
+          "description": "Logo or wordmark slot.",
+          "type": "ReactNode",
+          "default": "Built in"
+        },
+        {
+          "name": "links",
+          "description": "Each one has label, and optionally href and items.",
+          "type": "NavItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "activeLabel",
+          "description": "Label of the link that is the current page.",
+          "type": "string",
+          "default": "\"Pricing\""
+        },
+        {
+          "name": "ctaLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Start free\""
+        },
+        {
+          "name": "ctaHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#\""
+        },
+        {
+          "name": "secondaryLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Sign in\""
+        },
+        {
+          "name": "secondaryHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#\""
+        },
+        {
+          "name": "blurAfter",
+          "description": "Pixels scrolled before the bar turns frosted.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "eae971ff2592",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 384
+}

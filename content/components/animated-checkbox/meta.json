@@ -1,0 +1,76 @@
+{
+  "slug": "animated-checkbox",
+  "name": "Animated Checkbox",
+  "description": "A checkbox whose tick draws itself and whose label strikes through, made for to-do lists. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Checkboxes",
+  "categorySlug": "checkboxes",
+  "tags": [
+    "checkbox",
+    "todo",
+    "check",
+    "list"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import AnimatedCheckbox from \"@/components/ui/animated-checkbox\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/animated-checkbox.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "checked",
+          "description": "",
+          "type": "boolean",
+          "default": "Required"
+        },
+        {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": "(checked: boolean) => void",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "strike",
+          "description": "Strike the label through when checked, like a to-do.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6f8e4d753800",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 66
+}

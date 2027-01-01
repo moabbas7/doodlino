@@ -1,0 +1,66 @@
+{
+  "slug": "snap-carousel",
+  "name": "Snap Carousel",
+  "description": "A scroll-snap carousel with arrow buttons, swipe, keyboard control and dots that track the slide in view. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Carousels",
+  "categorySlug": "carousels",
+  "tags": [
+    "carousel",
+    "slider",
+    "swipe",
+    "gallery"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SnapCarousel from \"@/components/ui/snap-carousel\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/snap-carousel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Carousel\""
+        },
+        {
+          "name": "slideClassName",
+          "description": "Width classes for each slide.",
+          "type": "string",
+          "default": "\"w-[85%] sm:w-[48%] lg:w-[32%]\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e755e767a5c3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 104
+}

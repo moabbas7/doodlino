@@ -1,0 +1,67 @@
+{
+  "slug": "flow-shader-background",
+  "name": "Flow Shader Background",
+  "description": "A WebGL background of slowly folding colour behind any content, with three colours and speed as props and a CSS gradient as fallback. Free React code.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "shader",
+    "webgl",
+    "background",
+    "gradient",
+    "animated"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "WebGL",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import FlowShaderBackground from \"@/components/ui/flow-shader-background\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/flow-shader-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "colors",
+          "description": "Three hex colours blended by the flow.",
+          "type": "[string, string, string]",
+          "default": "[\"#0f172a\", \"#6366f1\", \"#f472b6\"]"
+        },
+        {
+          "name": "speed",
+          "description": "1 is the default pace.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "acb46fddc924",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 100
+}

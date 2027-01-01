@@ -1,0 +1,67 @@
+{
+  "slug": "particle-agent",
+  "name": "Particle Agent",
+  "description": "A WebGL bust made of ~100k particles that shows what an AI agent is doing: listening, thinking, research, speaking, error, asleep and more. Free React code.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "ai",
+    "agent",
+    "particles",
+    "webgl",
+    "voice",
+    "status",
+    "avatar"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "WebGL",
+  "dependencies": [],
+  "importLine": "import { PARTICLE_AGENT_STATES, ParticleAgent } from \"@/components/ui/particle-agent\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/particle-agent.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "state",
+          "description": "What the agent is doing. Changes cross-fade. Default \"idle\".",
+          "type": "ParticleAgentState",
+          "default": "\"idle\""
+        },
+        {
+          "name": "level",
+          "description": "Loudness 0..1 for the \"voice\" state, e.g. from a microphone. Leave it out and the voice state plays a made-up voice instead.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "followCursor",
+          "description": "Turn the head toward the cursor while idle. Default true.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Size and place it with this, e.g. \"h-[600px] w-full\" or \"absolute inset-0\". The figure fills about 80% of its height.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6a010824ad16",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 1763
+}

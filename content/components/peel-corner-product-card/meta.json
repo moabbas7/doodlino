@@ -1,0 +1,91 @@
+{
+  "slug": "peel-corner-product-card",
+  "name": "Peel Corner Product Card",
+  "description": "A product card that is a sticker. Drag its corner and the photo peels away from the price and details underneath.",
+  "category": "E-commerce",
+  "categorySlug": "e-commerce",
+  "tags": [
+    "product",
+    "card",
+    "peel",
+    "drag",
+    "shop"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import PeelCornerProductCard from \"@/components/ui/peel-corner-product-card\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/peel-corner-product-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "image",
+          "description": "",
+          "type": "{ src: string; alt: string }",
+          "default": "Required"
+        },
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "tagline",
+          "description": "Short line under the name.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "price",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "specs",
+          "description": "What is printed under the sticker.",
+          "type": "{ label: string; value: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "action",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "color",
+          "description": "Colour under the sticker.",
+          "type": "string",
+          "default": "\"#f4c84a\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "334cd6e933d9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 160
+}

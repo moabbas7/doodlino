@@ -1,0 +1,86 @@
+{
+  "slug": "pulse-line-chart",
+  "name": "Pulse Line Chart",
+  "description": "A responsive SVG line chart with smooth drawn-in lines, soft area fills and a crosshair tooltip. Free React code.",
+  "category": "Charts",
+  "categorySlug": "charts",
+  "tags": [
+    "chart",
+    "line-chart",
+    "analytics",
+    "svg",
+    "tooltip"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PulseLineChart from \"@/components/ui/pulse-line-chart\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pulse-line-chart.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Website traffic\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "\"January to December 2025\""
+        },
+        {
+          "name": "data",
+          "description": "",
+          "type": "LinePoint[]",
+          "default": "Built in"
+        },
+        {
+          "name": "series",
+          "description": "Each one has key, label and color.",
+          "type": "LineSeries[]",
+          "default": "Built in"
+        },
+        {
+          "name": "format",
+          "description": "Formats values on the axis and in the tooltip.",
+          "type": "(value: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "height",
+          "description": "",
+          "type": "number",
+          "default": "300"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f31bad071f2e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 298
+}

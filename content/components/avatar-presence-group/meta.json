@@ -1,0 +1,60 @@
+{
+  "slug": "avatar-presence-group",
+  "name": "Avatar Presence Group",
+  "description": "An overlapping avatar stack that fans out on hover, lifts the avatar you point at and shows its name, role and live presence. Free React code.",
+  "category": "Avatars",
+  "categorySlug": "avatars",
+  "tags": [
+    "avatars",
+    "presence",
+    "team",
+    "tooltip"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import AvatarPresenceGroup from \"@/components/ui/avatar-presence-group\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/avatar-presence-group.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "people",
+          "description": "Each one has name, role, image and status.",
+          "type": "Person[]",
+          "default": "Built in"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2ca029f5c931",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 105
+}

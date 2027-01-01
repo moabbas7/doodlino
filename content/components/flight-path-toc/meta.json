@@ -1,0 +1,115 @@
+{
+  "slug": "flight-path-toc",
+  "name": "Flight Path TOC",
+  "description": "A table of contents where a plane flies along a dotted path as you scroll the article. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Navigation",
+  "categorySlug": "navigation",
+  "tags": [
+    "toc",
+    "scroll",
+    "plane",
+    "navigation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "framer-motion",
+    "lucide-react"
+  ],
+  "importLine": "import { FlightPathToc } from \"@/components/ui/flight-path-toc\";",
+  "install": "npm i framer-motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/flight-path-toc.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Ordered list of table-of-contents headings. Each one has id and label, and optionally depth and href.",
+          "type": "TocItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "activeId",
+          "description": "Controlled active heading id.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultActiveId",
+          "description": "Initial active heading id in uncontrolled mode.",
+          "type": "string",
+          "default": "'prerequisites'"
+        },
+        {
+          "name": "onSelect",
+          "description": "Callback fired when a heading is selected.",
+          "type": "(id: string, item: TocItem) => void",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "Heading title displayed above the flight path.",
+          "type": "string",
+          "default": "'On This Page'"
+        },
+        {
+          "name": "showHeader",
+          "description": "Show the header icon and title.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showProgress",
+          "description": "Show the compact section index counter (e.g. 02/08) in the header.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showContrail",
+          "description": "Show the luminous fading contrail with soft glow behind the airplane.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showActiveHighlight",
+          "description": "Show a subtle gliding surface highlight behind the active heading.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "rotateAlongPath",
+          "description": "Turn the airplane nose smoothly into the direction of travel and keep it pointed up or down.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "enableScrollSpy",
+          "description": "Automatically track document headings with matching DOM ids on scroll.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "theme",
+          "description": "Color theme override ('auto' follows Tailwind dark class).",
+          "type": "'auto' | 'light' | 'dark'",
+          "default": "'auto'"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b0a5284ce970",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 1062
+}

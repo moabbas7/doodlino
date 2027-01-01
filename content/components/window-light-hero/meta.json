@@ -1,0 +1,85 @@
+{
+  "slug": "window-light-hero",
+  "name": "Window Light Hero",
+  "description": "A quiet hero lit by a window: light falls on the wall, leaves move in it, and the sun follows the pointer a little.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "light",
+    "shadow",
+    "ambient",
+    "pointer"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import WindowLightHero from \"@/components/ui/window-light-hero\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/window-light-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "actions",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "note",
+          "description": "Small line at the foot of the wall.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "day",
+          "description": "The wall and the light on it, by day and in dark mode.",
+          "type": "{ wall: string; light: string; ink: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "night",
+          "description": "",
+          "type": "{ wall: string; light: string; ink: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6ff679a163e8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 96
+}

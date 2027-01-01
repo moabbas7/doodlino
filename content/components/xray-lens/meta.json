@@ -1,0 +1,84 @@
+{
+  "slug": "xray-lens",
+  "name": "X-ray Lens",
+  "description": "A lens that follows the pointer and looks through a finished design into its blueprint. Press to look closer.",
+  "category": "Cursor Effects",
+  "categorySlug": "cursor-effects",
+  "tags": [
+    "cursor",
+    "lens",
+    "reveal",
+    "hover"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import XrayLens from \"@/components/ui/xray-lens\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/xray-lens.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What everybody sees.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "inside",
+          "description": "The same thing at the same size, seen through the lens.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "radius",
+          "description": "Radius of the lens in pixels.",
+          "type": "number",
+          "default": "92"
+        },
+        {
+          "name": "ring",
+          "description": "Colour of the ring.",
+          "type": "string",
+          "default": "\"#2f6fed\""
+        },
+        {
+          "name": "rest",
+          "description": "Where the lens rests, as a share of width and height.",
+          "type": "[x: number, y: number]",
+          "default": "[0.68, 0.42]"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"X-ray lens. Use the arrow keys to move it.\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9f92b17ec84c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 94
+}

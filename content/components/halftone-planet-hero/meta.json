@@ -1,0 +1,97 @@
+{
+  "slug": "halftone-planet-hero",
+  "name": "Halftone Planet Hero",
+  "description": "An editorial studio hero: a ringed planet rendered as a halftone dot screen with real geometry and shadows. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "halftone",
+    "canvas",
+    "agency",
+    "editorial"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import HalftonePlanetHero from \"@/components/ui/halftone-planet-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/halftone-planet-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Ostrava\""
+        },
+        {
+          "name": "title",
+          "description": "Headline, one entry per line.",
+          "type": "string[]",
+          "default": "[\"Ideas that\", \"hold their\", \"shape.\"]"
+        },
+        {
+          "name": "meta",
+          "description": "",
+          "type": "string",
+          "default": "\"Strategy & design · Prague / Lisbon\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "services",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "aside",
+          "description": "",
+          "type": "string",
+          "default": "\"Reason over noise.\""
+        },
+        {
+          "name": "palettes",
+          "description": "Each one has name, paper and ink.",
+          "type": "HalftonePalette[]",
+          "default": "Built in"
+        },
+        {
+          "name": "step",
+          "description": "Spacing of the dot grid in pixels.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4cc46ab11105",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 279
+}

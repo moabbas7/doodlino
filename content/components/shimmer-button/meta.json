@@ -1,0 +1,54 @@
+{
+  "slug": "shimmer-button",
+  "name": "Shimmer Button",
+  "description": "A dark pill button with a light sweep that runs across it and a soft glow on hover. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "shimmer",
+    "shine",
+    "cta"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ShimmerButton from \"@/components/ui/shimmer-button\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/shimmer-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "shimmerColor",
+          "description": "",
+          "type": "string",
+          "default": "\"rgba(255,255,255,.55)\""
+        },
+        {
+          "name": "duration",
+          "description": "Seconds between sweeps.",
+          "type": "number",
+          "default": "2.6"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b472d9519aa6",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 43
+}

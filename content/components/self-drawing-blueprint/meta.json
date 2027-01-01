@@ -1,0 +1,78 @@
+{
+  "slug": "self-drawing-blueprint",
+  "name": "Self Drawing Blueprint",
+  "description": "A technical drawing that draws itself part after part, with measures at the end. Point at a part to pick it out.",
+  "category": "SVG Animations",
+  "categorySlug": "svg-animations",
+  "tags": [
+    "svg",
+    "blueprint",
+    "bicycle"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SelfDrawingBlueprint from \"@/components/ui/self-drawing-blueprint\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/self-drawing-blueprint.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "viewBox",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "parts",
+          "description": "Each one has name and paths, and optionally note.",
+          "type": "BlueprintPart[]",
+          "default": "Required"
+        },
+        {
+          "name": "measures",
+          "description": "Each one has from, to and text.",
+          "type": "BlueprintMeasure[]",
+          "default": "None"
+        },
+        {
+          "name": "pace",
+          "description": "Seconds for one part.",
+          "type": "number",
+          "default": "0.9"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e30853d864e7",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 109
+}

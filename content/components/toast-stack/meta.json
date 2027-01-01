@@ -1,0 +1,60 @@
+{
+  "slug": "toast-stack",
+  "name": "Toast Stack",
+  "description": "A toast system with a hook: toasts stack neatly, fan out on hover, auto-dismiss and slide away. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "toast",
+    "notification",
+    "snackbar",
+    "stack"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ToastProvider, { useToast } from \"@/components/ui/toast-stack\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/toast-stack.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "duration",
+          "description": "",
+          "type": "number",
+          "default": "4000"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "4"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0af051b77f7a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 102
+}

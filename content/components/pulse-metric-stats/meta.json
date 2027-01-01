@@ -1,0 +1,68 @@
+{
+  "slug": "pulse-metric-stats",
+  "name": "Pulse Metric Stats",
+  "description": "A responsive grid of metric cards that count up when scrolled into view, with trend badges and small sparklines.",
+  "category": "Stats",
+  "categorySlug": "stats",
+  "tags": [
+    "stats",
+    "metrics",
+    "kpi",
+    "sparkline",
+    "dashboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PulseMetricStats from \"@/components/ui/pulse-metric-stats\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pulse-metric-stats.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Business at a glance\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "stats",
+          "description": "Each one has value and label, and optionally prefix, suffix, decimals, trend, trendLabel, series and invertTrend.",
+          "type": "StatItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "06634a3e0ddb",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 155
+}

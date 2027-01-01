@@ -1,0 +1,54 @@
+{
+  "slug": "glass-button",
+  "name": "Liquid Glass Button",
+  "description": "Apple-style liquid glass buttons with real refraction, specular edges and a soft press. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "glass",
+    "liquid",
+    "ios"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "class-variance-authority"
+  ],
+  "importLine": "import { GlassButton } from \"@/components/ui/glass-button\";",
+  "install": "npm i class-variance-authority",
+  "files": [
+    {
+      "path": "components/ui/glass-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "contentClassName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"default\" | \"sm\" | \"lg\" | \"icon\"",
+          "default": "\"default\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "21591bf509f4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 288
+}

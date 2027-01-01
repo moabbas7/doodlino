@@ -1,0 +1,104 @@
+{
+  "slug": "dropzone-image-uploader",
+  "name": "Dropzone Image Uploader",
+  "description": "A drag-and-drop image uploader built on a reusable useImageUpload hook, with type and size checks, thumbnails, live progress bars. Free React code.",
+  "category": "File Uploads",
+  "categorySlug": "file-uploads",
+  "tags": [
+    "upload",
+    "dropzone",
+    "images",
+    "hook",
+    "progress"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DropzoneImageUploader from \"@/components/ui/dropzone-image-uploader\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dropzone-image-uploader.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Upload product photos\""
+        },
+        {
+          "name": "hint",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "accept",
+          "description": "Accepted MIME types, e.g. \"image/*\" or \"image/png,image/jpeg\".",
+          "type": "string",
+          "default": "\"image/*\""
+        },
+        {
+          "name": "maxSize",
+          "description": "Max file size in bytes.",
+          "type": "number",
+          "default": "5 * 1024 * 1024"
+        },
+        {
+          "name": "maxFiles",
+          "description": "Max number of files kept in the list.",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "simulatedDuration",
+          "description": "How long the simulated upload takes, in ms. Replace with a real uploader via `upload`.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "upload",
+          "description": "Optional real upload. Report progress 0-100 through the callback.",
+          "type": "(file: File, onProgress: (p: number) => void) => Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "initialImages",
+          "description": "Images already uploaded, shown as finished items.",
+          "type": "{ name: string; size: number; url: string }[]",
+          "default": "None"
+        },
+        {
+          "name": "onFilesChange",
+          "description": "",
+          "type": "(files: UploadedImage[]) => void",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "dfdf7a64552e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 406
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "logo-marquee",
+  "name": "Logo Marquee",
+  "description": "An endless strip of customer wordmarks that fade in at the edges and light up on hover. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Logo Clouds",
+  "categorySlug": "logo-clouds",
+  "tags": [
+    "logos",
+    "clients",
+    "marquee"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import LogoMarquee from \"@/components/ui/logo-marquee\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/logo-marquee.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Trusted by teams at\""
+        },
+        {
+          "name": "logos",
+          "description": "Each one has name and icon.",
+          "type": "LogoItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "duration",
+          "description": "",
+          "type": "number",
+          "default": "30"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "387dc73ef15c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 60
+}

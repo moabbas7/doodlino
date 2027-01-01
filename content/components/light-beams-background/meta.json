@@ -1,0 +1,73 @@
+{
+  "slug": "light-beams-background",
+  "name": "Light Beams Background",
+  "description": "Soft, slanted beams of coloured light rising behind your content, drawn on one blurred canvas that pauses off screen.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "beams",
+    "canvas",
+    "hero",
+    "glow"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import LightBeamsBackground from \"@/components/ui/light-beams-background\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/light-beams-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "beams",
+          "description": "Number of beams.",
+          "type": "number",
+          "default": "22"
+        },
+        {
+          "name": "hues",
+          "description": "Beam hues in degrees; picked in turn.",
+          "type": "number[]",
+          "default": "[190, 215, 260, 285]"
+        },
+        {
+          "name": "speed",
+          "description": "0.5 = calm, 1 = normal, 2 = fast.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1f5b4334d3e5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

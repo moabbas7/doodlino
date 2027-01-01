@@ -1,0 +1,73 @@
+{
+  "slug": "prompt-build-hero",
+  "name": "Prompt Build Hero",
+  "description": "An AI product hero: prompts type themselves into the input, then a preview of the requested screen builds block by block.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "ai",
+    "typing",
+    "generator",
+    "saas"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import PromptBuildHero from \"@/components/ui/prompt-build-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/prompt-build-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Sketchpad\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Describe it. Watch it build.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "prompts",
+          "description": "",
+          "type": "{ text: string; kind: Kind }[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d24664c145a0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 215
+}

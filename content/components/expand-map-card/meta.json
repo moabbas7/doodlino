@@ -1,0 +1,56 @@
+{
+  "slug": "expand-map-card",
+  "name": "Expand Map Card",
+  "description": "A location card with a drawn street map and a bobbing pin; click it and it grows into a larger view with the address, hours. Free React code.",
+  "category": "Maps",
+  "categorySlug": "maps",
+  "tags": [
+    "map",
+    "location",
+    "expand",
+    "address",
+    "card"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ExpandMapCard from \"@/components/ui/expand-map-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/expand-map-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "place",
+          "description": "It has name and address, and optionally hours, pin and directionsHref.",
+          "type": "MapPlace",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e1e5cc2d44c2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 133
+}

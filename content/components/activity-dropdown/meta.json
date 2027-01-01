@@ -1,0 +1,35 @@
+{
+  "slug": "activity-dropdown",
+  "name": "Activity Dropdown",
+  "description": "A notification bell that opens an animated activity feed with unread states. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "notifications",
+    "dropdown",
+    "feed",
+    "bell"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import { ActivityDropdown } from \"@/components/ui/activity-dropdown\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/activity-dropdown.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [],
+  "credits": [],
+  "sourceHash": "e3c139e4d1e1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

@@ -1,0 +1,93 @@
+{
+  "slug": "hover-insight-area-chart",
+  "name": "Hover Insight Area Chart",
+  "description": "A theme-aware area chart card drawn in SVG, with 90, 30 and 7 day range tabs and device totals that toggle each series. Free React code.",
+  "category": "Charts",
+  "categorySlug": "charts",
+  "tags": [
+    "chart",
+    "area-chart",
+    "analytics",
+    "tooltip",
+    "svg",
+    "dashboard"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import HoverInsightAreaChart from \"@/components/ui/hover-insight-area-chart\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/hover-insight-area-chart.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Website visitors\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "\"Unique visitors by device, last 90 days\""
+        },
+        {
+          "name": "data",
+          "description": "Each one has label and values.",
+          "type": "ChartDatum[]",
+          "default": "Built in"
+        },
+        {
+          "name": "series",
+          "description": "Each one has key, label and color.",
+          "type": "ChartSeries[]",
+          "default": "Built in"
+        },
+        {
+          "name": "ranges",
+          "description": "Each one has label and points.",
+          "type": "ChartRange[]",
+          "default": "Built in"
+        },
+        {
+          "name": "formatValue",
+          "description": "Format numbers on the axis and in the tooltip.",
+          "type": "(v: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "height",
+          "description": "",
+          "type": "number",
+          "default": "280"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "662eb1d3512c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 549
+}

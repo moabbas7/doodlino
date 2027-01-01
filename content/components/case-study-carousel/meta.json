@@ -1,0 +1,74 @@
+{
+  "slug": "case-study-carousel",
+  "name": "Case Study Carousel",
+  "description": "A snap-scrolling carousel of tall image cards with case study titles, metrics and summaries laid over the photo. Free React code.",
+  "category": "Galleries",
+  "categorySlug": "galleries",
+  "tags": [
+    "gallery",
+    "carousel",
+    "case-study",
+    "portfolio",
+    "lightbox"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CaseStudyCarousel from \"@/components/ui/case-study-carousel\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/case-study-carousel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Case studies\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Work that moved the numbers\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "items",
+          "description": "Each one has src, alt and title, and optionally summary, tag, metric and href.",
+          "type": "CaseStudy[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2d6c5d385f56",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 310
+}

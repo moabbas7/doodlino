@@ -1,0 +1,93 @@
+{
+  "slug": "stepwise-checkout-panel",
+  "name": "Stepwise Checkout Panel",
+  "description": "A three-step checkout for shipping, payment and review, with field validation and sliding step transitions. Free React code.",
+  "category": "E-commerce",
+  "categorySlug": "e-commerce",
+  "tags": [
+    "checkout",
+    "ecommerce",
+    "cart",
+    "stepper",
+    "form",
+    "payment"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StepwiseCheckoutPanel from \"@/components/ui/stepwise-checkout-panel\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/stepwise-checkout-panel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "products",
+          "description": "Each one has id, name, price and image, and optionally variant and quantity.",
+          "type": "CheckoutProduct[]",
+          "default": "Built in"
+        },
+        {
+          "name": "shippingOptions",
+          "description": "Each one has id, label, eta and price.",
+          "type": "ShippingOption[]",
+          "default": "Built in"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"USD\""
+        },
+        {
+          "name": "locale",
+          "description": "",
+          "type": "string",
+          "default": "\"en-US\""
+        },
+        {
+          "name": "taxRate",
+          "description": "Tax rate applied to subtotal + shipping, e.g. 0.08.",
+          "type": "number",
+          "default": "0.08"
+        },
+        {
+          "name": "onQuantityChange",
+          "description": "",
+          "type": "(id: string, quantity: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "onPlaceOrder",
+          "description": "",
+          "type": "(order: CheckoutOrder) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9350db325b9d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 576
+}

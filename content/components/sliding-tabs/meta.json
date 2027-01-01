@@ -1,0 +1,64 @@
+{
+  "slug": "sliding-tabs",
+  "name": "Sliding Tabs",
+  "description": "Segmented tabs with a pill that glides to the active tab, full arrow-key support and a fading panel. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Tabs",
+  "categorySlug": "tabs",
+  "tags": [
+    "tabs",
+    "segmented",
+    "pill",
+    "navigation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import SlidingTabs from \"@/components/ui/sliding-tabs\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/sliding-tabs.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tabs",
+          "description": "Each one has id, label and content.",
+          "type": "TabItem[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(id: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9a7fe818d0df",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 94
+}

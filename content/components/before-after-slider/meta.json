@@ -1,0 +1,77 @@
+{
+  "slug": "before-after-slider",
+  "name": "Before / After Slider",
+  "description": "Drag or use the arrow keys to compare two images or layers with a draggable divider. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Comparisons",
+  "categorySlug": "comparisons",
+  "tags": [
+    "comparison",
+    "slider",
+    "image"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import BeforeAfterSlider from \"@/components/ui/before-after-slider\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/before-after-slider.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "before",
+          "description": "Content shown on the left; defaults to a desaturated copy of `after`.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "after",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "beforeLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Before\""
+        },
+        {
+          "name": "afterLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"After\""
+        },
+        {
+          "name": "initial",
+          "description": "Starting position, 0–100.",
+          "type": "number",
+          "default": "50"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "52c30c3d5b39",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 96
+}

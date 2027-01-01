@@ -1,0 +1,98 @@
+{
+  "slug": "orbit-launch-hero",
+  "name": "Orbit Launch Hero",
+  "description": "A two-column, above-the-fold hero with fluid headline type, primary and secondary calls to action and trust points. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "landing",
+    "cta",
+    "orbit",
+    "saas"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import OrbitLaunchHero from \"@/components/ui/orbit-launch-hero\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-launch-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "badge",
+          "description": "",
+          "type": "string",
+          "default": "\"New: edge functions in 32 regions\""
+        },
+        {
+          "name": "title",
+          "description": "Headline. Wrap a part in the `highlight` prop to tint it.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "highlight",
+          "description": "",
+          "type": "string",
+          "default": "\"one calm control plane\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "primaryCta",
+          "description": "It has label and href.",
+          "type": "HeroCta",
+          "default": "Built in"
+        },
+        {
+          "name": "secondaryCta",
+          "description": "It has label and href.",
+          "type": "HeroCta",
+          "default": "Built in"
+        },
+        {
+          "name": "points",
+          "description": "Small trust points under the buttons.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "visual",
+          "description": "Replace the orbit illustration with your own visual.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8d92337cf9ce",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 155
+}

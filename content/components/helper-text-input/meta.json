@@ -1,0 +1,97 @@
+{
+  "slug": "helper-text-input",
+  "name": "Helper Text Input",
+  "description": "A text field with label, helper or error text, success state, leading icons, attached suffixes, a password reveal and a live character count. Free React code.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "input",
+    "form",
+    "text-field",
+    "validation",
+    "password"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import HelperTextInput from \"@/components/ui/helper-text-input\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/helper-text-input.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "Visible label above the field.",
+          "type": "string",
+          "default": "\"Email address\""
+        },
+        {
+          "name": "helperText",
+          "description": "Quiet hint shown under the field. Replaced by `error` when present.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "error",
+          "description": "Error message. Marks the field invalid and is announced to screen readers.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "success",
+          "description": "Shows a success tick and green border.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "leading",
+          "description": "Icon or text placed inside the field on the left.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "trailing",
+          "description": "Text or element attached to the right edge, e.g. \".com\" or a button.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "showCount",
+          "description": "Shows a live character count when `maxLength` is set.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "containerClassName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "48e226766fe6",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 174
+}

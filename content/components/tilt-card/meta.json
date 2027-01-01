@@ -1,0 +1,65 @@
+{
+  "slug": "tilt-card",
+  "name": "Tilt Card",
+  "description": "A 3D card that tilts toward the cursor with a moving glare. Wrap any content; touch and reduced motion stay flat.",
+  "category": "Cards",
+  "categorySlug": "cards",
+  "tags": [
+    "card",
+    "3d",
+    "tilt",
+    "parallax",
+    "hover"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import TiltCard from \"@/components/ui/tilt-card\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/tilt-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "maxTilt",
+          "description": "Maximum tilt in degrees.",
+          "type": "number",
+          "default": "12"
+        },
+        {
+          "name": "glare",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "53813248f063",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 71
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "otp-input",
+  "name": "OTP Input",
+  "description": "A one-time-code input with auto-advance, paste support, backspace handling and a shake on wrong codes. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "otp",
+    "verification",
+    "code",
+    "pin"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import OtpInput from \"@/components/ui/otp-input\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/otp-input.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "length",
+          "description": "",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "onComplete",
+          "description": "",
+          "type": "(value: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "error",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "140ecde66c85",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 88
+}

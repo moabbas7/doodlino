@@ -1,0 +1,67 @@
+{
+  "slug": "step-progress",
+  "name": "Step Progress",
+  "description": "A horizontal stepper whose connecting lines fill as you advance; finished steps can be clicked to go back. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Steppers",
+  "categorySlug": "steppers",
+  "tags": [
+    "stepper",
+    "steps",
+    "progress",
+    "wizard",
+    "onboarding"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import StepProgress from \"@/components/ui/step-progress\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/step-progress.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "steps",
+          "description": "Each one has title, and optionally description.",
+          "type": "Step[]",
+          "default": "Required"
+        },
+        {
+          "name": "current",
+          "description": "Index of the active step; steps before it count as done.",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "onStepClick",
+          "description": "Lets people jump back to finished steps.",
+          "type": "(index: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "468d2ae76695",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 65
+}

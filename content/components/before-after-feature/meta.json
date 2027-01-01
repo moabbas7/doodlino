@@ -1,0 +1,110 @@
+{
+  "slug": "before-after-feature",
+  "name": "Before After Feature",
+  "description": "A feature block with copy and a checklist beside a before/after image comparison. Free React code.",
+  "category": "Image Effects",
+  "categorySlug": "image-effects",
+  "tags": [
+    "image",
+    "comparison",
+    "before-after",
+    "slider",
+    "feature"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import BeforeAfterFeature from \"@/components/ui/before-after-feature\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/before-after-feature.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Auto grade\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"One click from flat to finished\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "points",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "before",
+          "description": "It has src and alt, and optionally label.",
+          "type": "ComparisonImage",
+          "default": "Built in"
+        },
+        {
+          "name": "after",
+          "description": "It has src and alt, and optionally label.",
+          "type": "ComparisonImage",
+          "default": "Built in"
+        },
+        {
+          "name": "aspectRatio",
+          "description": "Width / height of the image frame, e.g. 4 / 3.",
+          "type": "number",
+          "default": "4 / 3"
+        },
+        {
+          "name": "initial",
+          "description": "Starting position of the divider, 0 to 100.",
+          "type": "number",
+          "default": "50"
+        },
+        {
+          "name": "mode",
+          "description": "\"drag\" moves the divider only while dragging; \"hover\" follows the pointer.",
+          "type": "\"drag\" | \"hover\"",
+          "default": "\"drag\""
+        },
+        {
+          "name": "reverse",
+          "description": "Put the image on the left on wide screens.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f0191db853cd",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 224
+}

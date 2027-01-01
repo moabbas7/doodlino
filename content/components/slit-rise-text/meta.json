@@ -1,0 +1,116 @@
+{
+  "slug": "slit-rise-text",
+  "name": "Slit Rise Text",
+  "description": "Text that rises into place through thin clipped slits, splitting by character, word or line with a springy stagger. Free React code.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "reveal",
+    "stagger",
+    "typography",
+    "scroll"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SlitRiseText from \"@/components/ui/slit-rise-text\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/slit-rise-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "text",
+          "description": "The text to reveal. Use \"\\n\" for line breaks.",
+          "type": "string",
+          "default": "\"Every pixel\\nearns its place\""
+        },
+        {
+          "name": "as",
+          "description": "Element rendered as the wrapper, e.g. \"h1\", \"p\".",
+          "type": "ElementType",
+          "default": "\"p\""
+        },
+        {
+          "name": "splitBy",
+          "description": "Animate each character, each word or each line.",
+          "type": "\"characters\" | \"words\" | \"lines\"",
+          "default": "\"characters\""
+        },
+        {
+          "name": "staggerDuration",
+          "description": "Seconds between pieces.",
+          "type": "number",
+          "default": "0.025"
+        },
+        {
+          "name": "staggerFrom",
+          "description": "Where the stagger starts. A number starts from that index.",
+          "type": "\"first\" | \"last\" | \"center\" | \"random\" | number",
+          "default": "\"first\""
+        },
+        {
+          "name": "reverse",
+          "description": "Slide pieces down from above instead of up from below.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "trigger",
+          "description": "\"inView\" waits until the text scrolls into view; \"mount\" starts right away.",
+          "type": "\"inView\" | \"mount\"",
+          "default": "\"inView\""
+        },
+        {
+          "name": "delay",
+          "description": "Seconds to wait before the first piece moves.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "transition",
+          "description": "Motion transition for each piece.",
+          "type": "Transition",
+          "default": "Built in"
+        },
+        {
+          "name": "onComplete",
+          "description": "Called once the last piece has landed.",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "pieceClassName",
+          "description": "Classes for every animated piece.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5830a61fcea3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 149
+}

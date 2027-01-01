@@ -1,0 +1,103 @@
+{
+  "slug": "tick-mark-slider",
+  "name": "Tick Mark Slider",
+  "description": "A controlled slider with min, max and step, labelled tick marks under the track and a value bubble that pops while you drag or focus it. Free React code.",
+  "category": "Sliders",
+  "categorySlug": "sliders",
+  "tags": [
+    "slider",
+    "range",
+    "input",
+    "form",
+    "keyboard"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import TickMarkSlider from \"@/components/ui/tick-mark-slider\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/tick-mark-slider.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(value: number) => void",
+          "default": "Required"
+        },
+        {
+          "name": "min",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "100"
+        },
+        {
+          "name": "step",
+          "description": "",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "marks",
+          "description": "Values that get a labelled tick under the track.",
+          "type": "number[]",
+          "default": "None"
+        },
+        {
+          "name": "format",
+          "description": "Turns a value into display text, e.g. v => `${v}%`.",
+          "type": "(v: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "07a47f5469d6",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 113
+}

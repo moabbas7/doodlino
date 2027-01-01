@@ -1,0 +1,91 @@
+{
+  "slug": "paged-filter-table",
+  "name": "Paged Filter Table",
+  "description": "A responsive data table with a search box, click-to-sort column headers and page controls. Free React code.",
+  "category": "Tables",
+  "categorySlug": "tables",
+  "tags": [
+    "table",
+    "data",
+    "sorting",
+    "pagination",
+    "filter"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import PagedFilterTable from \"@/components/ui/paged-filter-table\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/paged-filter-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "data",
+          "description": "",
+          "type": "T[]",
+          "default": "None"
+        },
+        {
+          "name": "columns",
+          "description": "Each one has key and header, and optionally sortable, align, render and hideOnMobile.",
+          "type": "TableColumn<T>[]",
+          "default": "None"
+        },
+        {
+          "name": "caption",
+          "description": "",
+          "type": "string",
+          "default": "\"Recent invoices\""
+        },
+        {
+          "name": "pageSize",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "searchPlaceholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Search invoices...\""
+        },
+        {
+          "name": "searchKeys",
+          "description": "Column keys searched by the filter box. Defaults to every column.",
+          "type": "(keyof T & string)[]",
+          "default": "None"
+        },
+        {
+          "name": "getRowId",
+          "description": "",
+          "type": "(row: T, index: number) => string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4c6a4419101a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 280
+}

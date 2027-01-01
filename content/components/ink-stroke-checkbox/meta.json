@@ -1,0 +1,121 @@
+{
+  "slug": "ink-stroke-checkbox",
+  "name": "Ink Stroke Checkbox",
+  "description": "A checkbox whose tick is drawn in with a quick pen stroke, with an indeterminate dash for partly selected groups. Free React code.",
+  "category": "Checkboxes",
+  "categorySlug": "checkboxes",
+  "tags": [
+    "checkbox",
+    "form",
+    "indeterminate",
+    "svg",
+    "toggle"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import InkStrokeCheckbox from \"@/components/ui/ink-stroke-checkbox\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/ink-stroke-checkbox.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "checked",
+          "description": "Controlled state. Use \"indeterminate\" for a partly selected group.",
+          "type": "boolean | \"indeterminate\"",
+          "default": "None"
+        },
+        {
+          "name": "defaultChecked",
+          "description": "",
+          "type": "boolean | \"indeterminate\"",
+          "default": "false"
+        },
+        {
+          "name": "onCheckedChange",
+          "description": "",
+          "type": "(checked: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "required",
+          "description": "",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "name",
+          "description": "Adds a hidden native checkbox so the value is sent with a form.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "\"on\""
+        },
+        {
+          "name": "id",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "variant",
+          "description": "\"card\" wraps the box and label in a bordered, clickable tile.",
+          "type": "\"plain\" | \"card\"",
+          "default": "\"plain\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "012fac7d9537",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 172
+}

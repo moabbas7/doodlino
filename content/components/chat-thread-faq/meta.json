@@ -1,0 +1,79 @@
+{
+  "slug": "chat-thread-faq",
+  "name": "Chat Thread FAQ",
+  "description": "An FAQ that reads like a conversation: each question is a message, and pressing it types the answer back underneath.",
+  "category": "Accordions",
+  "categorySlug": "accordions",
+  "tags": [
+    "faq",
+    "accordion",
+    "chat",
+    "support",
+    "typing"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ChatThreadFaq from \"@/components/ui/chat-thread-faq\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/chat-thread-faq.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "entries",
+          "description": "Each one has question and answer.",
+          "type": "ChatFaqEntry[]",
+          "default": "Required"
+        },
+        {
+          "name": "agent",
+          "description": "Who answers. The picture is optional; without it the first letter is shown.",
+          "type": "{ name: string; role?: string; avatar?: string }",
+          "default": "Required"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Entries that are open from the start, by index.",
+          "type": "number[]",
+          "default": "[0]"
+        },
+        {
+          "name": "typingMs",
+          "description": "How long the typing dots show before an answer, in milliseconds.",
+          "type": "number",
+          "default": "750"
+        },
+        {
+          "name": "accent",
+          "description": "Bubble colour of the visitor's questions.",
+          "type": "string",
+          "default": "\"#4338ca\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6fc16d06b5b2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 146
+}

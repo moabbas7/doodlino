@@ -1,0 +1,134 @@
+{
+  "slug": "value-bubble-slider",
+  "name": "Value Bubble Slider",
+  "description": "A slider with one or two thumbs that shows its value in a floating bubble while you drag, hover or focus. Free React code.",
+  "category": "Sliders",
+  "categorySlug": "sliders",
+  "tags": [
+    "slider",
+    "range",
+    "input",
+    "form",
+    "keyboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ValueBubbleSlider from \"@/components/ui/value-bubble-slider\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/value-bubble-slider.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "Controlled values. One number for a single thumb, two for a range.",
+          "type": "number[]",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "number[]",
+          "default": "[40]"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(value: number[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "onValueCommit",
+          "description": "Fires when the user lets go of a thumb.",
+          "type": "(value: number[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "min",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "100"
+        },
+        {
+          "name": "step",
+          "description": "",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "minStepsBetween",
+          "description": "Smallest gap between two range thumbs.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Volume\""
+        },
+        {
+          "name": "labelAddon",
+          "description": "Shown on the right of the label row, e.g. an icon.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "formatValue",
+          "description": "",
+          "type": "(v: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "marks",
+          "description": "Labelled ticks under the track.",
+          "type": "{ value: number; label?: string }[]",
+          "default": "None"
+        },
+        {
+          "name": "showBubble",
+          "description": "When to show the floating value bubble.",
+          "type": "\"always\" | \"active\" | \"never\"",
+          "default": "\"active\""
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3a617c85e7e0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 216
+}

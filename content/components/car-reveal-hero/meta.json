@@ -1,0 +1,97 @@
+{
+  "slug": "car-reveal-hero",
+  "name": "Car Reveal Hero",
+  "description": "An automotive launch hero on a real studio photo: the lights flicker on, a spec strip sits below, and a finish picker recolours the car. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "automotive",
+    "photo",
+    "cinematic",
+    "launch"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import CarRevealHero from \"@/components/ui/car-reveal-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/car-reveal-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Halden\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"G7 Grand Tourer · Model year 2027\""
+        },
+        {
+          "name": "title",
+          "description": "Two lines; the first is dimmed.",
+          "type": "[string, string]",
+          "default": "[\"Quiet\", \"power.\"]"
+        },
+        {
+          "name": "body",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "finishes",
+          "description": "Each one has name, swatch and filter.",
+          "type": "CarFinish[]",
+          "default": "Built in"
+        },
+        {
+          "name": "specs",
+          "description": "Each one has value, unit and label.",
+          "type": "CarSpec[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onConfigure",
+          "description": "",
+          "type": "(finish: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d520e9439895",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 170
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "pinned-string-steps",
+  "name": "Pinned String Steps",
+  "description": "Steps pinned to a wall and joined by one string that runs from pin to pin. The notes swing when you brush past.",
+  "category": "How It Works",
+  "categorySlug": "how-it-works",
+  "tags": [
+    "steps",
+    "process",
+    "string",
+    "physics",
+    "notes"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import PinnedStringSteps from \"@/components/ui/pinned-string-steps\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/pinned-string-steps.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "steps",
+          "description": "Each one has title and text, and optionally picture and paper.",
+          "type": "PinnedStep[]",
+          "default": "Required"
+        },
+        {
+          "name": "string",
+          "description": "Colour of the string and the pins.",
+          "type": "string",
+          "default": "\"#d3382c\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3648682e1a04",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 94
+}

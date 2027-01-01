@@ -1,0 +1,85 @@
+{
+  "slug": "breakout-about-section",
+  "name": "Breakout About Section",
+  "description": "An About section with a headline and story, a picture collage that breaks out of the grid, a row of stats and a strip of customer marks. Free React code.",
+  "category": "About",
+  "categorySlug": "about",
+  "tags": [
+    "about",
+    "company",
+    "stats",
+    "team",
+    "story"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import BreakoutAboutSection from \"@/components/ui/breakout-about-section\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/breakout-about-section.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "story",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "images",
+          "description": "",
+          "type": "{ src: string; alt: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "stats",
+          "description": "",
+          "type": "{ value: string; label: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "logos",
+          "description": "Customer or partner marks: inline SVG or small images.",
+          "type": "{ name: string; mark: ReactNode }[]",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "32cdd5c116ce",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 57
+}

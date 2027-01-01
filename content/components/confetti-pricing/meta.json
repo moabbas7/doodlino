@@ -1,0 +1,86 @@
+{
+  "slug": "confetti-pricing",
+  "name": "Confetti Pricing",
+  "description": "Three pricing plans with a monthly/yearly switch that throws a burst of confetti, rolling prices and a lifted popular plan.",
+  "category": "Pricing",
+  "categorySlug": "pricing",
+  "tags": [
+    "pricing",
+    "plans",
+    "toggle",
+    "confetti",
+    "saas"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ConfettiPricing from \"@/components/ui/confetti-pricing\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/confetti-pricing.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Simple pricing that grows with you\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "plans",
+          "description": "Each one has name, blurb, monthly, yearly, features and cta, and optionally popular.",
+          "type": "PricingPlan[]",
+          "default": "Built in"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "yearlyNote",
+          "description": "Shown on the yearly side of the switch, e.g. \"Save 20%\".",
+          "type": "string",
+          "default": "\"Save 20%\""
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(plan: PricingPlan, billing: \"monthly\" | \"yearly\") => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "cdb4349ed357",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 220
+}

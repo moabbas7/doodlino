@@ -1,0 +1,86 @@
+{
+  "slug": "cookie-consent-bar",
+  "name": "Cookie Consent Bar",
+  "description": "A slim cookie bar floating at the bottom that never blocks the page. Accept, decline or customize analytics and marketing. Free React code.",
+  "category": "Alerts",
+  "categorySlug": "alerts",
+  "tags": [
+    "cookies",
+    "consent",
+    "privacy",
+    "gdpr",
+    "banner"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CookieConsentBar from \"@/components/ui/cookie-consent-bar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/cookie-consent-bar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "storageKey",
+          "description": "localStorage key for the saved choice.",
+          "type": "string",
+          "default": "\"cookie-choice\""
+        },
+        {
+          "name": "policyHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#\""
+        },
+        {
+          "name": "onAccept",
+          "description": "",
+          "type": "(c: CookieChoice) => void",
+          "default": "None"
+        },
+        {
+          "name": "onDecline",
+          "description": "",
+          "type": "(c: CookieChoice) => void",
+          "default": "None"
+        },
+        {
+          "name": "onCustomize",
+          "description": "",
+          "type": "(c: CookieChoice) => void",
+          "default": "None"
+        },
+        {
+          "name": "forceShow",
+          "description": "Show even if a choice was saved (for demos).",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "159ec96a7d73",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 108
+}

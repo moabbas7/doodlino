@@ -1,0 +1,86 @@
+{
+  "slug": "hover-expand-sidebar",
+  "name": "Hover Expand Sidebar",
+  "description": "An app sidebar that rests as a slim icon rail and springs open with labels, badges and a user card on hover or keyboard focus. Free React code.",
+  "category": "Sidebars",
+  "categorySlug": "sidebars",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "dashboard",
+    "drawer",
+    "responsive"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import HoverExpandSidebar from \"@/components/ui/hover-expand-sidebar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/hover-expand-sidebar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has label, href and icon, and optionally active and badge.",
+          "type": "SidebarNavItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "footerItems",
+          "description": "Each one has label, href and icon, and optionally active and badge.",
+          "type": "SidebarNavItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Northwind\""
+        },
+        {
+          "name": "user",
+          "description": "",
+          "type": "{ name: string; email: string; avatar: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "children",
+          "description": "Page content shown beside the sidebar.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "onNavigate",
+          "description": "",
+          "type": "(item: SidebarNavItem) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "77336f914b5b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 291
+}

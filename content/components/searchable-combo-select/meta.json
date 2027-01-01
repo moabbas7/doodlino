@@ -1,0 +1,122 @@
+{
+  "slug": "searchable-combo-select",
+  "name": "Searchable Combo Select",
+  "description": "A select that opens a popover list with live search, grouped options and highlighted matches. Free React code.",
+  "category": "Selects",
+  "categorySlug": "selects",
+  "tags": [
+    "select",
+    "combobox",
+    "search",
+    "dropdown",
+    "form"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SearchableComboSelect from \"@/components/ui/searchable-combo-select\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/searchable-combo-select.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "options",
+          "description": "Each one has value and label, and optionally hint, group and disabled.",
+          "type": "ComboOption[]",
+          "default": "Built in"
+        },
+        {
+          "name": "value",
+          "description": "Controlled value. Pass with onChange.",
+          "type": "string | null",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "Initial value when uncontrolled.",
+          "type": "string | null",
+          "default": "null"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: string | null, option: ComboOption | null) => void",
+          "default": "None"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Region\""
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Select a region\""
+        },
+        {
+          "name": "searchPlaceholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Search regions…\""
+        },
+        {
+          "name": "emptyText",
+          "description": "",
+          "type": "string",
+          "default": "\"No match found.\""
+        },
+        {
+          "name": "helperText",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "searchable",
+          "description": "Show the search field. Defaults to true when there are more than 6 options.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "clearable",
+          "description": "Show a clear button when a value is picked.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ad1f86eb1c49",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 348
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "preset-date-picker",
+  "name": "Preset Date Picker",
+  "description": "A button that opens a popover with quick picks like Tomorrow or In a week next to a month calendar. Full keyboard support and a minimum date. Free React code.",
+  "category": "Date Pickers",
+  "categorySlug": "date-pickers",
+  "tags": [
+    "date",
+    "picker",
+    "calendar",
+    "presets",
+    "popover"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PresetDatePicker from \"@/components/ui/preset-date-picker\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/preset-date-picker.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "",
+          "type": "Date | null",
+          "default": "None"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(d: Date) => void",
+          "default": "None"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Pick a date\""
+        },
+        {
+          "name": "presets",
+          "description": "Each one has label and days.",
+          "type": "DatePreset[]",
+          "default": "Built in"
+        },
+        {
+          "name": "minDate",
+          "description": "Days before this are disabled.",
+          "type": "Date",
+          "default": "None"
+        },
+        {
+          "name": "locale",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "757614d795a3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 222
+}

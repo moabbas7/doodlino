@@ -1,0 +1,62 @@
+{
+  "slug": "agency-dashboard",
+  "name": "Forest Agency Dashboard",
+  "description": "A forest-green travel-agency workspace where every tab works: bookings, payments, WhatsApp inbox with AI replies, hotels, fleet and approvals. Free React code.",
+  "category": "Dashboards",
+  "categorySlug": "dashboards",
+  "tags": [
+    "dashboard",
+    "analytics",
+    "charts",
+    "table",
+    "travel",
+    "crm"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import { AgencyDashboard } from \"@/components/ui/agency-dashboard\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/agency-dashboard.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "agencyName",
+          "description": "",
+          "type": "string",
+          "default": "\"Atlas Travel\""
+        },
+        {
+          "name": "ownerName",
+          "description": "",
+          "type": "string",
+          "default": "\"Safwan\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "28f57df46819",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 1600
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "flavor-switcher-hero",
+  "name": "Flavor Switcher Hero",
+  "description": "A drinks hero where each flavour swaps the colour, the can, the floating fruit slices and the giant outlined word.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "product",
+    "food",
+    "ecommerce",
+    "carousel"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import FlavorSwitcherHero from \"@/components/ui/flavor-switcher-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/flavor-switcher-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Fizzwell\""
+        },
+        {
+          "name": "flavors",
+          "description": "Each one has name, word, note, price, bg, can and fruit.",
+          "type": "Flavor[]",
+          "default": "Required"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "onAdd",
+          "description": "",
+          "type": "(flavor: Flavor) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "319e0f9ba22f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 180
+}

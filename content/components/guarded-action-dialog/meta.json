@@ -1,0 +1,146 @@
+{
+  "slug": "guarded-action-dialog",
+  "name": "Guarded Action Dialog",
+  "description": "A modal confirm dialog with a spring entrance, stacked card layers and an optional type-to-confirm phrase for risky actions. Free React code.",
+  "category": "Dialogs",
+  "categorySlug": "dialogs",
+  "tags": [
+    "dialog",
+    "modal",
+    "confirm",
+    "destructive",
+    "accessible"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GuardedActionDialog from \"@/components/ui/guarded-action-dialog\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/guarded-action-dialog.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "Controlled open state.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "trigger",
+          "description": "Text or element for the button that opens the dialog. Pass null to hide it.",
+          "type": "ReactNode",
+          "default": "\"Open dialog\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Publish changes?\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Built in"
+        },
+        {
+          "name": "icon",
+          "description": "Icon in the badge next to the title.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "tone",
+          "description": "",
+          "type": "\"default\" | \"destructive\"",
+          "default": "\"default\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "confirmLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Publish\""
+        },
+        {
+          "name": "cancelLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Cancel\""
+        },
+        {
+          "name": "confirmDisabled",
+          "description": "Disable the confirm button, e.g. until a form is valid.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onConfirm",
+          "description": "Called on confirm. Return a promise to show a busy state; the dialog closes when it resolves.",
+          "type": "() => void | Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "confirmPhrase",
+          "description": "When set, the user must type this exact phrase before confirm is enabled.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "dismissible",
+          "description": "Close when the backdrop is clicked.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "faffa03dcbf4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 330
+}

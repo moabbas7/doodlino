@@ -1,0 +1,73 @@
+{
+  "slug": "rotary-dial-features",
+  "name": "Rotary Dial Features",
+  "description": "Features on a dial, like the front of an old radio: turn the knob, it clicks into place and the panel follows.",
+  "category": "Features",
+  "categorySlug": "features",
+  "tags": [
+    "features",
+    "dial",
+    "knob",
+    "tabs",
+    "product"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import RotaryDialFeatures from \"@/components/ui/rotary-dial-features\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/rotary-dial-features.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "Names the dial: \"Listening mode\".",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "features",
+          "description": "Each one has name, title and text, and optionally visual.",
+          "type": "DialFeature[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultIndex",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(index: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c8aeafbaeac1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 143
+}

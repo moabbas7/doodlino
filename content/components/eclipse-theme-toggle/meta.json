@@ -1,0 +1,61 @@
+{
+  "slug": "eclipse-theme-toggle",
+  "name": "Eclipse Theme Toggle",
+  "description": "A light and dark switch drawn as a sun that a sliding shadow turns into a crescent moon. Free React code.",
+  "category": "Toggles",
+  "categorySlug": "toggles",
+  "tags": [
+    "theme",
+    "toggle",
+    "switch",
+    "next-themes"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "next-themes"
+  ],
+  "importLine": "import EclipseThemeToggle from \"@/components/ui/eclipse-theme-toggle\";",
+  "install": "npm i motion next-themes",
+  "files": [
+    {
+      "path": "components/ui/eclipse-theme-toggle.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "size",
+          "description": "Pixel size of the button.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(theme: \"light\" | \"dark\") => void",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8b94a82aea6a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 60
+}

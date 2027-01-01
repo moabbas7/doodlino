@@ -1,0 +1,84 @@
+{
+  "slug": "snowfall-cabin-hero",
+  "name": "Snowfall Cabin Hero",
+  "description": "A winter real-estate hero: a photo of a lit cabin under canvas snow that drifts with the pointer, with a big type lock-up and a listing card. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "snow",
+    "canvas",
+    "photo"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SnowfallCabinHero from \"@/components/ui/snowfall-cabin-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/snowfall-cabin-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Northfold Estates\""
+        },
+        {
+          "name": "word",
+          "description": "Big sans word.",
+          "type": "string",
+          "default": "\"Quiet\""
+        },
+        {
+          "name": "script",
+          "description": "Italic serif word that overlaps it.",
+          "type": "string",
+          "default": "\"ridge\""
+        },
+        {
+          "name": "listing",
+          "description": "It has name, beds, baths, area and price.",
+          "type": "Listing",
+          "default": "Built in"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "onBook",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5293b9beafac",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 158
+}

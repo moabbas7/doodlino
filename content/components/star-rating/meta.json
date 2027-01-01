@@ -1,0 +1,84 @@
+{
+  "slug": "star-rating",
+  "name": "Star Rating",
+  "description": "Hover-preview star rating with a word for each score, keyboard support and a read-only mode. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Ratings",
+  "categorySlug": "ratings",
+  "tags": [
+    "rating",
+    "stars",
+    "review",
+    "feedback"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import StarRating from \"@/components/ui/star-rating\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/star-rating.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "readOnly",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "size",
+          "description": "Star size in pixels.",
+          "type": "number",
+          "default": "28"
+        },
+        {
+          "name": "labels",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f67c5fd5ca22",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 79
+}

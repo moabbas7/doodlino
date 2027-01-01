@@ -1,0 +1,74 @@
+{
+  "slug": "fernly-project-dashboard",
+  "name": "Fernly Project Dashboard",
+  "description": "A green project-management app where all 7 pages work: dashboard with time tracker, task board, calendar, analytics, team and settings. Free React code.",
+  "category": "Dashboards",
+  "categorySlug": "dashboards",
+  "tags": [
+    "dashboard",
+    "kanban",
+    "calendar",
+    "team",
+    "analytics"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FernlyDashboard from \"@/components/ui/fernly-project-dashboard\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/fernly-project-dashboard.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "accent",
+          "description": "Starting accent. Every other shade is mixed from it; Settings > Appearance can change it live.",
+          "type": "string",
+          "default": "\"#1d7347\""
+        },
+        {
+          "name": "workspaceName",
+          "description": "Workspace name in the sidebar and in the signed-in email.",
+          "type": "string",
+          "default": "\"Fernly\""
+        },
+        {
+          "name": "userName",
+          "description": "Signed-in user, shown in the top bar and as the owner of \"My tasks\".",
+          "type": "string",
+          "default": "\"Noah Castell\""
+        },
+        {
+          "name": "theme",
+          "description": "Starting theme. Settings and the top-bar toggle own it after that; a later change from the parent still applies.",
+          "type": "\"light\" | \"dark\"",
+          "default": "\"light\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9884ed88cb0a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 3437
+}

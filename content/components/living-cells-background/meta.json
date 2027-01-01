@@ -1,0 +1,76 @@
+{
+  "slug": "living-cells-background",
+  "name": "Living Cells Background",
+  "description": "A background that is alive: Conway's Game of Life in soft rounded cells, with new ones sown by the pointer. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "canvas",
+    "grid",
+    "pointer"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import LivingCellsBackground from \"@/components/ui/living-cells-background\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/living-cells-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "cell",
+          "description": "Size of one cell in pixels.",
+          "type": "number",
+          "default": "22"
+        },
+        {
+          "name": "speed",
+          "description": "Generations in a second.",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "colors",
+          "description": "Colours a cell can be born with.",
+          "type": "string[]",
+          "default": "[\"#3b6cf6\", \"#19a974\", \"#f2a51f\"]"
+        },
+        {
+          "name": "strength",
+          "description": "How strong the cells are, 0 to 1.",
+          "type": "number",
+          "default": "0.5"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8339caed8643",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 163
+}

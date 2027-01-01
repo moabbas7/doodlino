@@ -1,0 +1,46 @@
+{
+  "slug": "calendar-range-select",
+  "name": "Calendar Range Select",
+  "description": "A month calendar where two clicks pick a date range, with a soft band between the two ends. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Forms",
+  "categorySlug": "forms",
+  "tags": [
+    "calendar",
+    "date",
+    "range",
+    "picker"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "react-day-picker",
+    "lucide-react",
+    "@radix-ui/react-slot",
+    "class-variance-authority"
+  ],
+  "importLine": "import CustomRangeSelectDemo from \"@/components/ui/calendar-range-select\";",
+  "install": "npm i react-day-picker lucide-react @radix-ui/react-slot class-variance-authority",
+  "files": [
+    {
+      "path": "components/ui/calendar-range-select.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/calendar-range-select-utils/calendar.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [],
+  "credits": [],
+  "sourceHash": "d5dcc36c5333",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 158
+}

@@ -1,0 +1,68 @@
+{
+  "slug": "sprint-lane-board",
+  "name": "Sprint Lane Board",
+  "description": "A four-column sprint board where cards can be dragged between lanes or moved with the keyboard, with spring-animated reordering. Free React code.",
+  "category": "Kanban",
+  "categorySlug": "kanban",
+  "tags": [
+    "kanban",
+    "board",
+    "drag-and-drop",
+    "tasks",
+    "productivity"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SprintLaneBoard from \"@/components/ui/sprint-lane-board\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sprint-lane-board.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Sprint 24 · Growth squad\""
+        },
+        {
+          "name": "columns",
+          "description": "Initial columns. The board keeps its own state and reports changes through onChange. Each one has id, title and cards, and optionally accent.",
+          "type": "BoardColumn[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(columns: BoardColumn[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3313d31d285a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 383
+}

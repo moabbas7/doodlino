@@ -1,0 +1,86 @@
+{
+  "slug": "swipe-edge-drawer",
+  "name": "Swipe Edge Drawer",
+  "description": "A drawer that slides in from any edge and closes when dragged back toward it, on Escape or on a backdrop click. Free React code.",
+  "category": "Drawers",
+  "categorySlug": "drawers",
+  "tags": [
+    "drawer",
+    "sheet",
+    "panel",
+    "swipe",
+    "modal"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SwipeEdgeDrawer from \"@/components/ui/swipe-edge-drawer\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/swipe-edge-drawer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "",
+          "type": "boolean",
+          "default": "Required"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "Required"
+        },
+        {
+          "name": "side",
+          "description": "",
+          "type": "\"left\" | \"right\" | \"bottom\" | \"top\"",
+          "default": "\"right\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c972302452f5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 108
+}

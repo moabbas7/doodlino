@@ -1,0 +1,62 @@
+{
+  "slug": "folding-breadcrumb",
+  "name": "Folding Breadcrumb",
+  "description": "A breadcrumb that always fits on one line. The middle folds into a menu when space gets tight, and arrows jump to neighbouring pages. Free React code.",
+  "category": "Paginations",
+  "categorySlug": "paginations",
+  "tags": [
+    "breadcrumb",
+    "navigation",
+    "responsive",
+    "menu",
+    "path"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FoldingBreadcrumb from \"@/components/ui/folding-breadcrumb\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/folding-breadcrumb.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has label and href, and optionally icon and siblings.",
+          "type": "Crumb[]",
+          "default": "Required"
+        },
+        {
+          "name": "onNavigate",
+          "description": "Called instead of following a link, for routers.",
+          "type": "(href: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f3d3b9654591",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 194
+}

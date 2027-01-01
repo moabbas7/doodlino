@@ -1,0 +1,78 @@
+{
+  "slug": "needle-field-background",
+  "name": "Needle Field Background",
+  "description": "A field of compass needles that sway in a slow wind, turn to face the pointer and pass a ring along when you click.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "canvas",
+    "interactive",
+    "pointer"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import NeedleFieldBackground from \"@/components/ui/needle-field-background\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/needle-field-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "gap",
+          "description": "Space between two needles, in pixels.",
+          "type": "number",
+          "default": "26"
+        },
+        {
+          "name": "length",
+          "description": "Length of a needle, in pixels.",
+          "type": "number",
+          "default": "13"
+        },
+        {
+          "name": "accent",
+          "description": "Colour of the needles near the pointer. The others use the current text colour.",
+          "type": "string",
+          "default": "\"#ff4f2e\""
+        },
+        {
+          "name": "reach",
+          "description": "How far the pointer reaches, in pixels.",
+          "type": "number",
+          "default": "190"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "025dfc578a33",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 162
+}

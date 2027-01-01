@@ -1,0 +1,59 @@
+{
+  "slug": "hover-expand-gallery",
+  "name": "Hover Expand Gallery",
+  "description": "A row of panels where the hovered or focused one widens and reveals its caption. Use images or gradients. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Galleries",
+  "categorySlug": "galleries",
+  "tags": [
+    "gallery",
+    "accordion",
+    "images",
+    "expand",
+    "hover"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import HoverExpandGallery from \"@/components/ui/hover-expand-gallery\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/hover-expand-gallery.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "panels",
+          "description": "Each one has title, and optionally subtitle, image and background.",
+          "type": "GalleryPanel[]",
+          "default": "Required"
+        },
+        {
+          "name": "height",
+          "description": "",
+          "type": "number",
+          "default": "420"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "72a7a305dbdc",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 74
+}

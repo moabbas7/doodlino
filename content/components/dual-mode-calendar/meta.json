@@ -1,0 +1,158 @@
+{
+  "slug": "dual-mode-calendar",
+  "name": "Dual Mode Calendar",
+  "description": "A calendar card that switches between picking a single day and picking a date range, with check-in style summary fields, a night count. Free React code.",
+  "category": "Date Pickers",
+  "categorySlug": "date-pickers",
+  "tags": [
+    "calendar",
+    "date-picker",
+    "range",
+    "booking",
+    "react-day-picker"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "react-day-picker",
+    "lucide-react"
+  ],
+  "importLine": "import DualModeCalendar from \"@/components/ui/dual-mode-calendar\";",
+  "install": "npm i react-day-picker lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dual-mode-calendar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "mode",
+          "description": "Controlled mode. Leave out to let the built-in switch manage it.",
+          "type": "\"single\" | \"range\"",
+          "default": "None"
+        },
+        {
+          "name": "defaultMode",
+          "description": "",
+          "type": "\"single\" | \"range\"",
+          "default": "\"single\""
+        },
+        {
+          "name": "onModeChange",
+          "description": "",
+          "type": "(mode: CalendarMode) => void",
+          "default": "None"
+        },
+        {
+          "name": "date",
+          "description": "Controlled single date.",
+          "type": "Date",
+          "default": "None"
+        },
+        {
+          "name": "defaultDate",
+          "description": "",
+          "type": "Date",
+          "default": "None"
+        },
+        {
+          "name": "onDateChange",
+          "description": "",
+          "type": "(date: Date | undefined) => void",
+          "default": "None"
+        },
+        {
+          "name": "range",
+          "description": "Controlled date range.",
+          "type": "DateRange",
+          "default": "None"
+        },
+        {
+          "name": "defaultRange",
+          "description": "",
+          "type": "DateRange",
+          "default": "None"
+        },
+        {
+          "name": "onRangeChange",
+          "description": "",
+          "type": "(range: DateRange | undefined) => void",
+          "default": "None"
+        },
+        {
+          "name": "showModeSwitch",
+          "description": "Show the Single / Range switch at the top.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "numberOfMonths",
+          "description": "How many months to show side by side (they stack on small screens).",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "defaultMonth",
+          "description": "Month shown first. Defaults to the selected date, or the current month.",
+          "type": "Date",
+          "default": "None"
+        },
+        {
+          "name": "disabled",
+          "description": "Days that can't be picked, e.g. `{ before: someDate }` or a list of dates.",
+          "type": "Matcher | Matcher[]",
+          "default": "None"
+        },
+        {
+          "name": "labels",
+          "description": "Labels for the two summary fields.",
+          "type": "{ single?: string; from?: string; to?: string }",
+          "default": "None"
+        },
+        {
+          "name": "locale",
+          "description": "BCP 47 locale for date formatting.",
+          "type": "string",
+          "default": "\"en-US\""
+        },
+        {
+          "name": "title",
+          "description": "Optional heading shown above the calendar.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "onApply",
+          "description": "Called by the confirm button. Hide the footer buttons by leaving this out.",
+          "type": "(value: { mode: CalendarMode; date?: Date; range?: DateRange }) => void",
+          "default": "None"
+        },
+        {
+          "name": "applyLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Apply\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "421edeee196a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 248
+}

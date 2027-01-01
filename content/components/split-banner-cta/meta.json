@@ -1,0 +1,97 @@
+{
+  "slug": "split-banner-cta",
+  "name": "Split Banner CTA",
+  "description": "A bold call-to-action banner with headline, copy, one or two buttons and reassurance points beside a framed product image. Free React code.",
+  "category": "CTAs",
+  "categorySlug": "ctas",
+  "tags": [
+    "cta",
+    "banner",
+    "landing",
+    "conversion",
+    "section"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SplitBannerCta from \"@/components/ui/split-banner-cta\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/split-banner-cta.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Get started today\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Ship your next launch in days, not months\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "primary",
+          "description": "It has label and href.",
+          "type": "CtaAction",
+          "default": "{ label: \"Start for free\", href: \"#signup\" }"
+        },
+        {
+          "name": "secondary",
+          "description": "Optional second button. Pass null to hide it.",
+          "type": "CtaAction | null",
+          "default": "{ label: \"Book a demo\", href: \"#demo\" }"
+        },
+        {
+          "name": "points",
+          "description": "Short reassurance points under the buttons.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "{ src: string; alt: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "proof",
+          "description": "Social proof line shown over the image. Pass null to hide it.",
+          "type": "{ text: string; avatars: string[] } | null",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "806b916f1c84",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 114
+}

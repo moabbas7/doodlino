@@ -1,0 +1,91 @@
+{
+  "slug": "spotlight-hover-card",
+  "name": "Spotlight Hover Card",
+  "description": "A card wrapper that casts a soft coloured spotlight under the pointer and lights the border where it passes. Free React code.",
+  "category": "Borders",
+  "categorySlug": "borders",
+  "tags": [
+    "spotlight",
+    "border",
+    "card",
+    "hover",
+    "glow"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SpotlightHoverCard from \"@/components/ui/spotlight-hover-card\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spotlight-hover-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "color",
+          "description": "Any CSS colour for the spotlight.",
+          "type": "string",
+          "default": "\"rgba(120, 119, 255, 0.55)\""
+        },
+        {
+          "name": "size",
+          "description": "Diameter of the spotlight in px.",
+          "type": "number",
+          "default": "360"
+        },
+        {
+          "name": "intensity",
+          "description": "Strength of the fill spotlight, 0-1.",
+          "type": "number",
+          "default": "0.35"
+        },
+        {
+          "name": "border",
+          "description": "Also light up the border under the pointer.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "restingSpot",
+          "description": "Keep the spotlight on at this spot (0-1 fractions of width and height) while the pointer is away.",
+          "type": "[number, number]",
+          "default": "None"
+        },
+        {
+          "name": "as",
+          "description": "",
+          "type": "\"div\" | \"article\" | \"section\" | \"li\"",
+          "default": "\"div\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "7a5536cd1f9f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 161
+}

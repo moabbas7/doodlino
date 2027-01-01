@@ -1,0 +1,92 @@
+{
+  "slug": "quick-jump-command-palette",
+  "name": "Quick Jump Command Palette",
+  "description": "A command palette that opens with Cmd+K or Ctrl+K, fuzzy-filters grouped commands, highlights matches and runs one with Enter.",
+  "category": "Command Palettes",
+  "categorySlug": "command-palettes",
+  "tags": [
+    "command",
+    "palette",
+    "search",
+    "keyboard",
+    "cmdk"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import QuickJumpCommandPalette from \"@/components/ui/quick-jump-command-palette\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/quick-jump-command-palette.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has id, label and group, and optionally icon, keywords, shortcut and hint.",
+          "type": "CommandItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Type a command or search...\""
+        },
+        {
+          "name": "triggerLabel",
+          "description": "Text on the trigger button.",
+          "type": "string",
+          "default": "\"Search or jump to...\""
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "contained",
+          "description": "Keep the overlay inside the nearest positioned parent instead of the whole viewport.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "hotkey",
+          "description": "Listen for Cmd+K / Ctrl+K on the window.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(item: CommandItem) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "92fd307fe85c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 363
+}

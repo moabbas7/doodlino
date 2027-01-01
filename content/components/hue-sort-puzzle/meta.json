@@ -1,0 +1,79 @@
+{
+  "slug": "hue-sort-puzzle",
+  "name": "Hue Sort Puzzle",
+  "description": "A quiet puzzle: swap tiles until every colour melts into the next. Drag, tap or play with the keyboard. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Games",
+  "categorySlug": "games",
+  "tags": [
+    "game",
+    "puzzle",
+    "gradient",
+    "color",
+    "drag"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import HueSortPuzzle from \"@/components/ui/hue-sort-puzzle\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/hue-sort-puzzle.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "cols",
+          "description": "",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "rows",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "corners",
+          "description": "Hex colours of the four corners: top left, top right, bottom left, bottom right.",
+          "type": "[string, string, string, string]",
+          "default": "Built in"
+        },
+        {
+          "name": "seed",
+          "description": "The same number always gives the same first puzzle.",
+          "type": "number",
+          "default": "4"
+        },
+        {
+          "name": "onSolved",
+          "description": "",
+          "type": "(moves: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2feecd9a1ce3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 164
+}

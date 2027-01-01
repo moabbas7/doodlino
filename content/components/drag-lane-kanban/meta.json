@@ -1,0 +1,61 @@
+{
+  "slug": "drag-lane-kanban",
+  "name": "Drag Lane Kanban",
+  "description": "A kanban board with pointer drag and drop between and within columns and a full keyboard path: Space picks a card up, arrows move it. Free React code.",
+  "category": "Kanban",
+  "categorySlug": "kanban",
+  "tags": [
+    "kanban",
+    "board",
+    "tasks",
+    "keyboard"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DragLaneKanban from \"@/components/ui/drag-lane-kanban\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/drag-lane-kanban.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "columns",
+          "description": "Each one has id, title and cards.",
+          "type": "KanbanColumn[]",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(columns: KanbanColumn[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "aa2ce7cf3690",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 188
+}

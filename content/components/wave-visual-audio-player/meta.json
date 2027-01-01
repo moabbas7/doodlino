@@ -1,0 +1,91 @@
+{
+  "slug": "wave-visual-audio-player",
+  "name": "Wave Visual Audio Player",
+  "description": "A music player card over layered canvas waves that swell while a track plays and follow the volume. Free React code.",
+  "category": "Media Players",
+  "categorySlug": "media-players",
+  "tags": [
+    "audio",
+    "player",
+    "music",
+    "waveform",
+    "canvas"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import WaveVisualAudioPlayer from \"@/components/ui/wave-visual-audio-player\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/wave-visual-audio-player.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "src",
+          "description": "Audio file URL. Without it the player runs a silent preview clock of `duration` seconds.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Low Tide Signals\""
+        },
+        {
+          "name": "artist",
+          "description": "",
+          "type": "string",
+          "default": "\"Marlow & The Quiet Hours\""
+        },
+        {
+          "name": "cover",
+          "description": "Cover image URL.",
+          "type": "string",
+          "default": "\"https://picsum.photos/seed/lowtide/400/400\""
+        },
+        {
+          "name": "duration",
+          "description": "Length in seconds used before metadata loads, or for the silent preview.",
+          "type": "number",
+          "default": "214"
+        },
+        {
+          "name": "defaultVolume",
+          "description": "Initial volume from 0 to 1.",
+          "type": "number",
+          "default": "0.8"
+        },
+        {
+          "name": "skipSeconds",
+          "description": "Seconds moved by the arrow keys and skip buttons.",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "7b076fab146e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 356
+}

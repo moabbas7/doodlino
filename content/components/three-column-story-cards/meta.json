@@ -1,0 +1,79 @@
+{
+  "slug": "three-column-story-cards",
+  "name": "Three Column Story Cards",
+  "description": "A classic blog section with three fully clickable post cards showing cover image, tag, date, excerpt and author. Free React code.",
+  "category": "Blog",
+  "categorySlug": "blog",
+  "tags": [
+    "blog",
+    "posts",
+    "cards",
+    "articles",
+    "grid"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ThreeColumnStoryCards from \"@/components/ui/three-column-story-cards\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/three-column-story-cards.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"From the blog\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Notes from the team\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "posts",
+          "description": "Each one has title, excerpt, image, date, author and href, and optionally tag and readTime.",
+          "type": "StoryPost[]",
+          "default": "Built in"
+        },
+        {
+          "name": "viewAll",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "{ label: \"View all posts\", href: \"#blog\" }"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "732781ca5ecd",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 154
+}

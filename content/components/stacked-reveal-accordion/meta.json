@@ -1,0 +1,86 @@
+{
+  "slug": "stacked-reveal-accordion",
+  "name": "Stacked Reveal Accordion",
+  "description": "A stack of card-style questions that open with a smooth height animation. Free React code.",
+  "category": "Accordions",
+  "categorySlug": "accordions",
+  "tags": [
+    "accordion",
+    "faq",
+    "collapsible",
+    "disclosure",
+    "keyboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StackedRevealAccordion from \"@/components/ui/stacked-reveal-accordion\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/stacked-reveal-accordion.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has id, title and content, and optionally icon and disabled.",
+          "type": "AccordionEntry[]",
+          "default": "Built in"
+        },
+        {
+          "name": "type",
+          "description": "\"single\" keeps one panel open, \"multiple\" lets several stay open.",
+          "type": "\"single\" | \"multiple\"",
+          "default": "\"single\""
+        },
+        {
+          "name": "collapsible",
+          "description": "In single mode, allow closing the open panel so none is open.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "defaultValue",
+          "description": "Ids open on first render.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "onValueChange",
+          "description": "Called with the ids of the open panels whenever they change.",
+          "type": "(value: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "variant",
+          "description": "\"cards\" draws each item as its own card; \"plain\" uses dividers.",
+          "type": "\"cards\" | \"plain\"",
+          "default": "\"cards\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8ca14a9fda27",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 187
+}

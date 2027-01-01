@@ -1,0 +1,92 @@
+{
+  "slug": "orbiting-integrations-grid",
+  "name": "Orbiting Integrations Grid",
+  "description": "An integrations section where app logos circle a central hub on two counter-rotating rings, above a grid of linked cards.",
+  "category": "Integrations",
+  "categorySlug": "integrations",
+  "tags": [
+    "integrations",
+    "orbit",
+    "logos",
+    "apps",
+    "saas"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import OrbitingIntegrationsGrid from \"@/components/ui/orbiting-integrations-grid\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbiting-integrations-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Integrations\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "integrations",
+          "description": "Each one has name, description and logo, and optionally href and category.",
+          "type": "Integration[]",
+          "default": "Built in"
+        },
+        {
+          "name": "hub",
+          "description": "Content of the centre hub in the orbit.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "orbitCount",
+          "description": "How many integrations ride on the orbit rings (the rest only show in the grid).",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "cta",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "166285f17838",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 198
+}

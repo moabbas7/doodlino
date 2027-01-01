@@ -1,0 +1,79 @@
+{
+  "slug": "red-pen-text",
+  "name": "Red Pen Text",
+  "description": "A sentence and its editor: a red pen strikes the weak words out and writes better ones above them. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "handwriting",
+    "headline",
+    "editing",
+    "reveal"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import RedPenText from \"@/components/ui/red-pen-text\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/red-pen-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "parts",
+          "description": "The sentence: plain pieces, and the words that get corrected, one or two at a time so that they stay on a line. An empty `now` just takes the word out.",
+          "type": "(string | Correction)[]",
+          "default": "Required"
+        },
+        {
+          "name": "as",
+          "description": "",
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"p\"",
+          "default": "\"h2\""
+        },
+        {
+          "name": "pen",
+          "description": "Colour of the pen.",
+          "type": "string",
+          "default": "\"#d92d20\""
+        },
+        {
+          "name": "pace",
+          "description": "Seconds for one correction.",
+          "type": "number",
+          "default": "1.15"
+        },
+        {
+          "name": "again",
+          "description": "Label of the button that lets the editor start again; leave it out for no button.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1c11eaac9c2b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 84
+}

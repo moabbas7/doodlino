@@ -1,0 +1,134 @@
+{
+  "slug": "stacked-layer-dialog",
+  "name": "Stacked Layer Dialog",
+  "description": "A modal dialog that can open a second dialog on top of itself: the layer underneath scales back and dims. Free React code.",
+  "category": "Dialogs",
+  "categorySlug": "dialogs",
+  "tags": [
+    "dialog",
+    "modal",
+    "nested",
+    "focus-trap",
+    "overlay"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StackedLayerDialog from \"@/components/ui/stacked-layer-dialog\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/stacked-layer-dialog.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "Controlled open state.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "trigger",
+          "description": "Label of the built-in trigger button. Pass null to render no trigger (fully controlled).",
+          "type": "ReactNode | null",
+          "default": "\"Open dialog\""
+        },
+        {
+          "name": "triggerClassName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "icon",
+          "description": "Small icon shown beside the title.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "Body content, or a function that receives `{ close }`.",
+          "type": "ReactNode | ((api: DialogApi) => ReactNode)",
+          "default": "None"
+        },
+        {
+          "name": "footer",
+          "description": "Footer actions, or a function that receives `{ close }`.",
+          "type": "ReactNode | ((api: DialogApi) => ReactNode)",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "tone",
+          "description": "\"destructive\" tints the icon and announces the dialog as an alert.",
+          "type": "\"default\" | \"destructive\"",
+          "default": "\"default\""
+        },
+        {
+          "name": "closeOnBackdrop",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "showClose",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "56e10c7ef4f7",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 295
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "spring-dropdown-menu",
+  "name": "Spring Dropdown Menu",
+  "description": "A menu button whose list springs open with a short stagger. Arrow keys, Home and End, type-to-jump, Escape and click-outside all work. Free React code.",
+  "category": "Menus",
+  "categorySlug": "menus",
+  "tags": [
+    "dropdown",
+    "menu",
+    "keyboard",
+    "actions",
+    "spring"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SpringDropdownMenu from \"@/components/ui/spring-dropdown-menu\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spring-dropdown-menu.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "items",
+          "description": "Each one has id and label, and optionally icon, shortcut, danger, disabled and separated.",
+          "type": "DropdownItem[]",
+          "default": "Required"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(id: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "align",
+          "description": "",
+          "type": "\"start\" | \"end\"",
+          "default": "\"start\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f7fd4fc54d69",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 149
+}

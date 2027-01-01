@@ -1,0 +1,72 @@
+{
+  "slug": "slot-limit-kanban",
+  "name": "Slot Limit Kanban",
+  "description": "A board whose columns know how much fits: free places are drawn, and a full column shakes and sends the card back.",
+  "category": "Kanban",
+  "categorySlug": "kanban",
+  "tags": [
+    "kanban",
+    "board",
+    "keyboard"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SlotLimitKanban from \"@/components/ui/slot-limit-kanban\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/slot-limit-kanban.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "columns",
+          "description": "Each one has id and title, and optionally limit.",
+          "type": "SlotColumn[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultCards",
+          "description": "Each one has id, column and title, and optionally note and who.",
+          "type": "SlotCard[]",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "Name of the board for screen readers.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(cards: SlotCard[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "530a40034d72",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 220
+}

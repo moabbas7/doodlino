@@ -1,0 +1,86 @@
+{
+  "slug": "review-changes-dialog",
+  "name": "Review Changes Dialog",
+  "description": "The step between save and saved: every change with its old and new value, and an undo for each one. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Dialogs",
+  "categorySlug": "dialogs",
+  "tags": [
+    "dialog",
+    "modal",
+    "diff",
+    "undo",
+    "form"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ReviewChangesDialog from \"@/components/ui/review-changes-dialog\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/review-changes-dialog.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "open",
+          "description": "",
+          "type": "boolean",
+          "default": "Required"
+        },
+        {
+          "name": "onClose",
+          "description": "",
+          "type": "() => void",
+          "default": "Required"
+        },
+        {
+          "name": "changes",
+          "description": "Each one has id, field, from and to.",
+          "type": "PendingChange[]",
+          "default": "Required"
+        },
+        {
+          "name": "onUndo",
+          "description": "Puts one change back to what it was.",
+          "type": "(id: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "onSave",
+          "description": "Saves what is left. Reject to keep the dialog open.",
+          "type": "(changes: PendingChange[]) => Promise<void> | void",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Before you save\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "bb09e9fda2c8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 132
+}

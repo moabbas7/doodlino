@@ -1,0 +1,66 @@
+{
+  "slug": "smooth-accordion",
+  "name": "Smooth Accordion",
+  "description": "An FAQ accordion that animates its real height, with a plus that turns into a cross. Single or multiple open.",
+  "category": "Accordions",
+  "categorySlug": "accordions",
+  "tags": [
+    "accordion",
+    "faq",
+    "collapse",
+    "disclosure"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SmoothAccordion from \"@/components/ui/smooth-accordion\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/smooth-accordion.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has question and answer.",
+          "type": "AccordionItem[]",
+          "default": "Required"
+        },
+        {
+          "name": "multiple",
+          "description": "Allow several panels open at once.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "number[]",
+          "default": "[0]"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "fdd92ac867f4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 75
+}

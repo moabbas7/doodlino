@@ -1,0 +1,73 @@
+{
+  "slug": "guided-code-walkthrough",
+  "name": "Guided Code Walkthrough",
+  "description": "Explains code step by step: the lines a step talks about light up and scroll into place while the rest steps back.",
+  "category": "Code Blocks",
+  "categorySlug": "code-blocks",
+  "tags": [
+    "code",
+    "tutorial",
+    "steps",
+    "docs"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GuidedCodeWalkthrough from \"@/components/ui/guided-code-walkthrough\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/guided-code-walkthrough.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "code",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "steps",
+          "description": "Each one has title, body and lines.",
+          "type": "CodeStep[]",
+          "default": "Required"
+        },
+        {
+          "name": "file",
+          "description": "File name above the code.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "autoPlay",
+          "description": "Moves on by itself every so many milliseconds. 0 turns it off.",
+          "type": "number",
+          "default": "4500"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ffb7ed702775",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 160
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "tree-ring-about",
+  "name": "Tree Ring About",
+  "description": "A company history as a cut tree: wide rings for good years, thin ones for hard years, and a story in every ring.",
+  "category": "About",
+  "categorySlug": "about",
+  "tags": [
+    "about",
+    "timeline",
+    "history",
+    "svg",
+    "slider"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import TreeRingAbout from \"@/components/ui/tree-ring-about\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/tree-ring-about.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "years",
+          "description": "Oldest first. Each one has year, title, text and growth.",
+          "type": "RingYear[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4e6f86604d24",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 114
+}

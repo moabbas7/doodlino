@@ -1,0 +1,86 @@
+{
+  "slug": "tiered-zoom-parallax",
+  "name": "Tiered Zoom Parallax",
+  "description": "A scroll scene where seven photos zoom outward at different speeds until the centre image fills the screen. Free React code.",
+  "category": "Scroll Animations",
+  "categorySlug": "scroll-animations",
+  "tags": [
+    "parallax",
+    "scroll",
+    "zoom",
+    "gallery",
+    "photography"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TieredZoomParallax from \"@/components/ui/tiered-zoom-parallax\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/tiered-zoom-parallax.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "images",
+          "description": "Up to 7 images. The first one sits in the middle and fills the screen at the end. Each one has src and alt.",
+          "type": "ParallaxImage[]",
+          "default": "Built in"
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Field Notes · Issue 07\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Seven places that taught us to slow down\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "outroTitle",
+          "description": "",
+          "type": "string",
+          "default": "\"The north, up close\""
+        },
+        {
+          "name": "outroText",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6a196157858d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 131
+}

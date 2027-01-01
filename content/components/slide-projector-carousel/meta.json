@@ -1,0 +1,68 @@
+{
+  "slug": "slide-projector-carousel",
+  "name": "Slide Projector Carousel",
+  "description": "Slides drop into the light a little out of focus, the lamp flickers, dust floats, and the tray moves on by one.",
+  "category": "Carousels",
+  "categorySlug": "carousels",
+  "tags": [
+    "carousel",
+    "slideshow",
+    "photos",
+    "retro",
+    "autoplay"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SlideProjectorCarousel from \"@/components/ui/slide-projector-carousel\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/slide-projector-carousel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "slides",
+          "description": "Each one has image, alt and title, and optionally note.",
+          "type": "ProjectorSlide[]",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "Name of the show for screen readers.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "autoplay",
+          "description": "Seconds per slide; 0 waits for the button.",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "159851f642e0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 127
+}

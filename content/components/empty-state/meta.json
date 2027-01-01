@@ -1,0 +1,82 @@
+{
+  "slug": "empty-state",
+  "name": "Empty State",
+  "description": "A friendly empty state with a floating icon card, short copy and a primary action. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Empty States",
+  "categorySlug": "empty-states",
+  "tags": [
+    "placeholder",
+    "onboarding"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import EmptyState from \"@/components/ui/empty-state\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/empty-state.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "icon",
+          "description": "",
+          "type": "ComponentType<{ className?: string; strokeWidth?: number }>",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "actionLabel",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onAction",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "secondary",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e2ad44a804e6",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 57
+}

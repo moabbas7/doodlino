@@ -1,0 +1,86 @@
+{
+  "slug": "stacked-pulse-toasts",
+  "name": "Stacked Pulse Toasts",
+  "description": "A toast system with a simple toast() API for success, error, info, warning, loading and promise toasts. Free React code.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "toast",
+    "notification",
+    "snackbar",
+    "stack",
+    "alerts"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StackedPulseToasts, { toast } from \"@/components/ui/stacked-pulse-toasts\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/stacked-pulse-toasts.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "position",
+          "description": "",
+          "type": "\"top-left\" | \"top-center\" | \"top-right\" | \"bottom-left\" | \"bottom-center\" | \"bottom-right\"",
+          "default": "\"bottom-right\""
+        },
+        {
+          "name": "visibleToasts",
+          "description": "How many toasts stay visible in the collapsed stack.",
+          "type": "number",
+          "default": "3"
+        },
+        {
+          "name": "gap",
+          "description": "Gap between toasts when the stack is expanded.",
+          "type": "number",
+          "default": "12"
+        },
+        {
+          "name": "expand",
+          "description": "Always show every toast expanded.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "contained",
+          "description": "Pin the toaster to its nearest positioned parent instead of the viewport.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "hotkey",
+          "description": "Keyboard shortcut (with Alt) that moves focus to the toasts.",
+          "type": "string",
+          "default": "\"t\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3a7364891eaa",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 403
+}

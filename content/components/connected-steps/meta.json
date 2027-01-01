@@ -1,0 +1,67 @@
+{
+  "slug": "connected-steps",
+  "name": "Connected Steps",
+  "description": "How-it-works steps joined by a line that draws itself as the section scrolls in, with numbered or icon badges. Free React code.",
+  "category": "How It Works",
+  "categorySlug": "how-it-works",
+  "tags": [
+    "steps",
+    "process",
+    "timeline",
+    "onboarding"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ConnectedSteps from \"@/components/ui/connected-steps\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/connected-steps.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "steps",
+          "description": "Each one has title and description, and optionally icon.",
+          "type": "ConnectedStep[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "168b96d85166",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 68
+}

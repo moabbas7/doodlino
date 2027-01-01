@@ -1,0 +1,56 @@
+{
+  "slug": "zoom-bento-gallery",
+  "name": "Zoom Bento Gallery",
+  "description": "A mosaic of photos where any tile grows to fill the gallery, with the others lined up in a strip to swipe through.",
+  "category": "Bento Grids",
+  "categorySlug": "bento-grids",
+  "tags": [
+    "gallery",
+    "bento",
+    "lightbox",
+    "photos",
+    "swipe"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ZoomBentoGallery from \"@/components/ui/zoom-bento-gallery\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/zoom-bento-gallery.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "photos",
+          "description": "Each one has id, src, alt and title, and optionally thumb, place and size.",
+          "type": "BentoPhoto[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ec7be2bcc0c9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 194
+}

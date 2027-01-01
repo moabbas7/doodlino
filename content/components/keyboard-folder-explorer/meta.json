@@ -1,0 +1,80 @@
+{
+  "slug": "keyboard-folder-explorer",
+  "name": "Keyboard Folder Explorer",
+  "description": "A monospace file tree built from a nested data prop, with animated folders, file-type icons and a breadcrumb of the selected path. Free React code.",
+  "category": "Developer Tools",
+  "categorySlug": "developer-tools",
+  "tags": [
+    "file-tree",
+    "explorer",
+    "keyboard",
+    "monospace",
+    "developer"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import KeyboardFolderExplorer from \"@/components/ui/keyboard-folder-explorer\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/keyboard-folder-explorer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "rootLabel",
+          "description": "Label shown in the header bar, usually the repo or folder name.",
+          "type": "string",
+          "default": "\"acme-web\""
+        },
+        {
+          "name": "nodes",
+          "description": "Each one has name, and optionally children and meta.",
+          "type": "TreeNode[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultExpanded",
+          "description": "Paths (joined with \"/\") of folders open at first render.",
+          "type": "string[]",
+          "default": "[\"app\", \"app/dashboard\", \"components\"]"
+        },
+        {
+          "name": "defaultSelected",
+          "description": "Path selected at first render.",
+          "type": "string",
+          "default": "\"app/dashboard/page.tsx\""
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(path: string, node: TreeNode) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a6392ee9f23d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 301
+}

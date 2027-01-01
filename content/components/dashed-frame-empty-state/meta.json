@@ -1,0 +1,98 @@
+{
+  "slug": "dashed-frame-empty-state",
+  "name": "Dashed Frame Empty State",
+  "description": "An empty state card inside a dashed frame with fanned icon tiles, a short message and primary and secondary actions. Free React code.",
+  "category": "Empty States",
+  "categorySlug": "empty-states",
+  "tags": [
+    "empty-state",
+    "placeholder",
+    "card",
+    "onboarding",
+    "zero-data"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DashedFrameEmptyState from \"@/components/ui/dashed-frame-empty-state\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dashed-frame-empty-state.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "icon",
+          "description": "Icon shown in the centre tile.",
+          "type": "LucideIcon",
+          "default": "FolderPlus"
+        },
+        {
+          "name": "sideIcons",
+          "description": "Optional small icons that float on either side of the main tile.",
+          "type": "[LucideIcon, LucideIcon]",
+          "default": "None"
+        },
+        {
+          "name": "illustration",
+          "description": "Replaces the icon tiles entirely, e.g. a custom illustration.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"No projects yet\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "primaryAction",
+          "description": "It has label, and optionally onClick, href and icon.",
+          "type": "EmptyStateAction",
+          "default": "{ label: \"Create project\" }"
+        },
+        {
+          "name": "secondaryAction",
+          "description": "It has label, and optionally onClick, href and icon.",
+          "type": "EmptyStateAction",
+          "default": "None"
+        },
+        {
+          "name": "footnote",
+          "description": "Small line under the buttons, e.g. a docs hint.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e3824a1c9a68",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

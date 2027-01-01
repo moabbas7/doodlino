@@ -1,0 +1,86 @@
+{
+  "slug": "shader-gradient-hero",
+  "name": "Shader Gradient Hero",
+  "description": "A SaaS hero over a flowing WebGL mesh gradient that reacts to the pointer, with a glass nav and waitlist form.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "webgl",
+    "shader",
+    "gradient",
+    "saas",
+    "waitlist"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "WebGL",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ShaderGradientHero from \"@/components/ui/shader-gradient-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/shader-gradient-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Lumen\""
+        },
+        {
+          "name": "badge",
+          "description": "",
+          "type": "string",
+          "default": "\"v2 is live — see what's new\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Build the product. Skip the busywork.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "colors",
+          "description": "Four hex colours mixed by the shader, darkest first.",
+          "type": "[string, string, string, string]",
+          "default": "[\"#0b0b2b\", \"#4f46e5\", \"#ec4899\", \"#fbbf24\"]"
+        },
+        {
+          "name": "onJoin",
+          "description": "",
+          "type": "(email: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2f53919db542",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 206
+}

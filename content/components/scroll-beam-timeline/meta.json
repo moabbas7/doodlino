@@ -1,0 +1,73 @@
+{
+  "slug": "scroll-beam-timeline",
+  "name": "Scroll Beam Timeline",
+  "description": "A vertical timeline with sticky dates and a glowing beam that fills down the line as you scroll. Entries fade in and can hold images or lists. Free React code.",
+  "category": "Timelines",
+  "categorySlug": "timelines",
+  "tags": [
+    "timeline",
+    "scroll",
+    "sticky",
+    "history",
+    "changelog"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ScrollBeamTimeline from \"@/components/ui/scroll-beam-timeline\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/scroll-beam-timeline.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Our story\""
+        },
+        {
+          "name": "heading",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "intro",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "events",
+          "description": "Each one has date, title and description, and optionally content and dateTime.",
+          "type": "TimelineEvent[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "87f125e5e5f9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 121
+}

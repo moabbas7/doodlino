@@ -1,0 +1,73 @@
+{
+  "slug": "social-proof-quote-cards",
+  "name": "Social Proof Quote Cards",
+  "description": "A responsive grid of testimonial cards with star ratings, avatars and profile handles. Free React code.",
+  "category": "Testimonials",
+  "categorySlug": "testimonials",
+  "tags": [
+    "testimonials",
+    "reviews",
+    "cards",
+    "rating",
+    "social-proof"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SocialProofQuoteCards from \"@/components/ui/social-proof-quote-cards\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/social-proof-quote-cards.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Testimonials\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Loved by teams who ship every week\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "testimonials",
+          "description": "Each one has quote, name, role and avatar, and optionally rating, handle and href.",
+          "type": "QuoteTestimonial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c362937fb3dd",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 162
+}

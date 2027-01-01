@@ -1,0 +1,82 @@
+{
+  "slug": "pulse-loading-button",
+  "name": "Pulse Loading Button",
+  "description": "A button with seven variants and four sizes built on cva. A ripple pulses out from the press point, and a loading state swaps the label. Free React code.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "variants",
+    "loading",
+    "ripple",
+    "cva"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "lucide-react"
+  ],
+  "importLine": "import PulseLoadingButton from \"@/components/ui/pulse-loading-button\";",
+  "install": "npm i motion @radix-ui/react-slot class-variance-authority lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pulse-loading-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "loading",
+          "description": "Shows a spinner, blocks clicks and sets aria-busy. Width stays the same.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "loadingText",
+          "description": "Text read by screen readers and shown next to the spinner while loading.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "asChild",
+          "description": "Render the child element (e.g. a link) with button styles instead of a <button>.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "disableRipple",
+          "description": "Turn off the pulse ripple that spreads from the click point.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"default\" | \"secondary\" | \"outline\" | \"ghost\" | \"destructive\" | \"glow\" | \"link\"",
+          "default": "\"default\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"default\" | \"lg\" | \"icon\"",
+          "default": "\"default\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4d62f2fa6d06",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 175
+}

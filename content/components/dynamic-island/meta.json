@@ -1,0 +1,196 @@
+{
+  "slug": "dynamic-island",
+  "name": "Dynamic Island",
+  "description": "An iPhone-style Dynamic Island that morphs between compact, ring, timer and media states. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "ios",
+    "morph",
+    "notification"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "@radix-ui/react-slot",
+    "framer-motion",
+    "class-variance-authority",
+    "lucide-react"
+  ],
+  "importLine": "import { Badge } from \"@/components/ui/badge\";",
+  "install": "npm i @radix-ui/react-slot framer-motion class-variance-authority lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dynamic-island.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "Badge",
+      "rows": [
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"default\" | \"secondary\" | \"destructive\" | \"outline\"",
+          "default": "\"default\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    },
+    {
+      "component": "Button",
+      "rows": [
+        {
+          "name": "asChild",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"default\" | \"destructive\" | \"outline\" | \"secondary\" | \"ghost\" | \"link\"",
+          "default": "\"default\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"default\" | \"sm\" | \"lg\" | \"icon\"",
+          "default": "\"default\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    },
+    {
+      "component": "Component",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "id",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "DynamicContainer",
+      "rows": [
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "DynamicDescription",
+      "rows": [
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "DynamicDiv",
+      "rows": [
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "DynamicIslandProvider",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "initialSize",
+          "description": "",
+          "type": "SizePresets",
+          "default": "Built in"
+        },
+        {
+          "name": "initialAnimation",
+          "description": "",
+          "type": "Array<{ size: SizePresets; delay: number }>",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "DynamicTitle",
+      "rows": [
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8aab6e36b98e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 621
+}

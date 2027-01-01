@@ -1,0 +1,96 @@
+{
+  "slug": "dotted-spin-globe",
+  "name": "Dotted Spin Globe",
+  "description": "An auto-rotating dotted globe with pulsing location markers and animated arcs between them. Free React code.",
+  "category": "3D",
+  "categorySlug": "3d",
+  "tags": [
+    "globe",
+    "3d",
+    "canvas",
+    "map",
+    "network",
+    "interactive"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import DottedSpinGlobe from \"@/components/ui/dotted-spin-globe\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/dotted-spin-globe.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "markers",
+          "description": "Each one has lat and lon, and optionally label and size.",
+          "type": "GlobeMarker[]",
+          "default": "Built in"
+        },
+        {
+          "name": "arcs",
+          "description": "Draw great-circle arcs between consecutive pairs of markers: [fromIndex, toIndex].",
+          "type": "[number, number][]",
+          "default": "Built in"
+        },
+        {
+          "name": "dotColor",
+          "description": "CSS color for land dots. Defaults to the current text color (theme foreground).",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "markerColor",
+          "description": "CSS color for markers and arcs. Defaults to the theme's --chart-3 token.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "speed",
+          "description": "Degrees per second of auto rotation. 0 turns it off.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "tilt",
+          "description": "Tilt toward the viewer in degrees.",
+          "type": "number",
+          "default": "18"
+        },
+        {
+          "name": "initialLon",
+          "description": "Starting longitude facing the viewer.",
+          "type": "number",
+          "default": "-40"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "aria-label",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "fcda67325530",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 365
+}

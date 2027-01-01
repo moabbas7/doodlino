@@ -1,0 +1,85 @@
+{
+  "slug": "cursor-trail-hero",
+  "name": "Cursor Trail Hero",
+  "description": "A portfolio hero where project photos spill out behind the cursor, over a huge name set in per-letter spans. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "portfolio",
+    "cursor",
+    "trail",
+    "photo"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import CursorTrailHero from \"@/components/ui/cursor-trail-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/cursor-trail-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "\"Ines Laurent\""
+        },
+        {
+          "name": "role",
+          "description": "",
+          "type": "string",
+          "default": "\"Independent designer & art director\""
+        },
+        {
+          "name": "location",
+          "description": "",
+          "type": "string",
+          "default": "\"Lisbon\""
+        },
+        {
+          "name": "status",
+          "description": "",
+          "type": "string",
+          "default": "\"Available from March\""
+        },
+        {
+          "name": "projects",
+          "description": "Each one has title and year, and optionally image and background.",
+          "type": "TrailProject[]",
+          "default": "Required"
+        },
+        {
+          "name": "spacing",
+          "description": "Pointer distance in pixels between new cards.",
+          "type": "number",
+          "default": "90"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "fba2fc5c309d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 159
+}

@@ -1,0 +1,79 @@
+{
+  "slug": "hover-bar-chart",
+  "name": "Hover Bar Chart",
+  "description": "A bar chart whose bars grow in on view. Hovering a bar dims the others, shows a tooltip and puts its value and share in the header. Free React code.",
+  "category": "Charts",
+  "categorySlug": "charts",
+  "tags": [
+    "chart",
+    "bar",
+    "analytics",
+    "tooltip",
+    "dashboard"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import HoverBarChart from \"@/components/ui/hover-bar-chart\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/hover-bar-chart.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "data",
+          "description": "Each one has label and value.",
+          "type": "BarDatum[]",
+          "default": "Required"
+        },
+        {
+          "name": "format",
+          "description": "Formats values for the axis, total and tooltip.",
+          "type": "(v: number) => string",
+          "default": "Built in"
+        },
+        {
+          "name": "color",
+          "description": "Bar colour (any CSS colour).",
+          "type": "string",
+          "default": "\"#6366f1\""
+        },
+        {
+          "name": "height",
+          "description": "",
+          "type": "number",
+          "default": "220"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4be20404e103",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 114
+}

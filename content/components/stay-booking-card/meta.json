@@ -1,0 +1,68 @@
+{
+  "slug": "stay-booking-card",
+  "name": "Stay Booking Card",
+  "description": "A holiday-rental listing with a photo slider, a date-range calendar that skips booked nights, a guest stepper and a live price breakdown. Free React code.",
+  "category": "Industry Blocks",
+  "categorySlug": "industry-blocks",
+  "tags": [
+    "booking",
+    "calendar",
+    "travel",
+    "rental",
+    "checkout"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StayBookingCard from \"@/components/ui/stay-booking-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/stay-booking-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "listing",
+          "description": "It has title, location, photos, rating, reviews, nightly, cleaningFee, serviceRate and maxGuests, and optionally currency and booked.",
+          "type": "StayListing",
+          "default": "Required"
+        },
+        {
+          "name": "month",
+          "description": "First month shown in the calendar; defaults to the current month.",
+          "type": "Date",
+          "default": "None"
+        },
+        {
+          "name": "onReserve",
+          "description": "",
+          "type": "(booking: { checkIn: string; checkOut: string; guests: number; total: number }) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9445f30ae530",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 221
+}

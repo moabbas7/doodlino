@@ -1,0 +1,85 @@
+{
+  "slug": "push-aside-sheet",
+  "name": "Push Aside Sheet",
+  "description": "A sheet from any of the four sides. The page steps back and out of the way, and you throw the sheet back where it came from.",
+  "category": "Drawers",
+  "categorySlug": "drawers",
+  "tags": [
+    "sheet",
+    "drawer",
+    "dialog",
+    "swipe"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PushAsideSheet from \"@/components/ui/push-aside-sheet\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/push-aside-sheet.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "side",
+          "description": "The side it comes from, or null while it is shut.",
+          "type": "SheetSide | null",
+          "default": "Required"
+        },
+        {
+          "name": "onClose",
+          "description": "",
+          "type": "() => void",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "sheet",
+          "description": "What is in the sheet.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "children",
+          "description": "The page behind it, which moves out of the way.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "behind",
+          "description": "Colour that shows behind the page.",
+          "type": "string",
+          "default": "\"#17171b\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ec0fd0cdb179",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 127
+}

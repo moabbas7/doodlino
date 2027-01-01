@@ -1,0 +1,95 @@
+{
+  "slug": "orbit-ring-spinner",
+  "name": "Orbit Ring Spinner",
+  "description": "A lightweight SVG spinner with orbit, twin-arc and chasing-dot styles, five sizes and theme tones. Free React code.",
+  "category": "Loaders",
+  "categorySlug": "loaders",
+  "tags": [
+    "spinner",
+    "loader",
+    "progress",
+    "svg",
+    "accessible"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import OrbitRingSpinner from \"@/components/ui/orbit-ring-spinner\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/orbit-ring-spinner.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "size",
+          "description": "Preset size or a pixel number.",
+          "type": "\"xs\" | \"sm\" | \"md\" | \"lg\" | \"xl\" | number",
+          "default": "\"md\""
+        },
+        {
+          "name": "variant",
+          "description": "orbit: arc with a satellite dot. twin: two counter-rotating arcs. dots: three dots chasing each other.",
+          "type": "\"orbit\" | \"twin\" | \"dots\"",
+          "default": "\"orbit\""
+        },
+        {
+          "name": "tone",
+          "description": "Colour from the theme. \"current\" follows the surrounding text colour.",
+          "type": "\"primary\" | \"muted\" | \"current\" | \"success\" | \"warning\" | \"destructive\"",
+          "default": "\"primary\""
+        },
+        {
+          "name": "value",
+          "description": "0 to 100 for a determinate progress ring. Leave undefined to spin.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "showValue",
+          "description": "Show the percentage inside the ring (determinate, md and up).",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "label",
+          "description": "Accessible name, also shown as a caption when `caption` is true.",
+          "type": "string",
+          "default": "\"Loading\""
+        },
+        {
+          "name": "caption",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "speed",
+          "description": "Seconds per turn.",
+          "type": "number",
+          "default": "0.9"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c0ba10c67811",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 160
+}

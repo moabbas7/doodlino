@@ -1,0 +1,80 @@
+{
+  "slug": "expanding-row-table",
+  "name": "Expanding Row Table",
+  "description": "A project table that opens in place: press a row and its milestones unfold beneath it. Sorting moves rows to their new places.",
+  "category": "Tables",
+  "categorySlug": "tables",
+  "tags": [
+    "table",
+    "projects",
+    "sortable",
+    "expandable",
+    "milestones"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ExpandingRowTable from \"@/components/ui/expanding-row-table\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/expanding-row-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "rows",
+          "description": "Each one has id, name, client, owner, due, budget, spent and steps, and optionally note.",
+          "type": "ProjectRow[]",
+          "default": "Required"
+        },
+        {
+          "name": "caption",
+          "description": "Name of the table for screen readers.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"EUR\""
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onOpen",
+          "description": "",
+          "type": "(id: string | null) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b57772037345",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 136
+}

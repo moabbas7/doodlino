@@ -1,0 +1,73 @@
+{
+  "slug": "lift-off-prompt",
+  "name": "Lift Off Prompt",
+  "description": "A prompt box whose words lift out of the field one after the other and land in the conversation. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "prompt",
+    "input",
+    "placeholder",
+    "words"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LiftOffPrompt from \"@/components/ui/lift-off-prompt\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/lift-off-prompt.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "Stands above the field until the first question is sent.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "hints",
+          "description": "Questions that slide through the empty field. Tab takes the one on show.",
+          "type": "string[]",
+          "default": "Required"
+        },
+        {
+          "name": "onSend",
+          "description": "Return the answer.",
+          "type": "(text: string) => Promise<string>",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "Name of the field for screen readers.",
+          "type": "string",
+          "default": "\"Your question\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1a4e0e38d1f0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 159
+}

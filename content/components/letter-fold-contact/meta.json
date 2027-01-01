@@ -1,0 +1,78 @@
+{
+  "slug": "letter-fold-contact",
+  "name": "Letter Fold Contact",
+  "description": "A contact form on writing paper. Sending it folds the sheet in three, slips it into an envelope and off it goes.",
+  "category": "Contact",
+  "categorySlug": "contact",
+  "tags": [
+    "letter",
+    "envelope",
+    "validation",
+    "3d"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import LetterFoldContact from \"@/components/ui/letter-fold-contact\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/letter-fold-contact.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "details",
+          "description": "",
+          "type": "{ label: string; value: ReactNode }[]",
+          "default": "Required"
+        },
+        {
+          "name": "onSend",
+          "description": "Reject to keep the letter open with a message.",
+          "type": "(values: LetterValues) => Promise<void> | void",
+          "default": "None"
+        },
+        {
+          "name": "thanks",
+          "description": "",
+          "type": "{ title: string; text: string }",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5efa1c0abbc7",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 172
+}

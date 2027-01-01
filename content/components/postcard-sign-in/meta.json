@@ -1,0 +1,98 @@
+{
+  "slug": "postcard-sign-in",
+  "name": "Postcard Sign In",
+  "description": "A sign-in page written on a postcard. The address lines are the form, and a postmark cancels the stamp when you are in.",
+  "category": "Sign In",
+  "categorySlug": "sign-in",
+  "tags": [
+    "login",
+    "auth",
+    "form",
+    "postcard",
+    "passkey"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PostcardSignIn from \"@/components/ui/postcard-sign-in\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/postcard-sign-in.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "photo",
+          "description": "The picture side of the card.",
+          "type": "{ src: string; alt: string }",
+          "default": "Required"
+        },
+        {
+          "name": "greeting",
+          "description": "Large words on the picture.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "place",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "stamp",
+          "description": "Shown on the stamp, e.g. your logo.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Resolve to let people in; throw an Error to show its message on the card.",
+          "type": "(values: { email: string; password: string }) => Promise<void> | void",
+          "default": "None"
+        },
+        {
+          "name": "onPasskey",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "forgotHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#\""
+        },
+        {
+          "name": "signUpHref",
+          "description": "",
+          "type": "string",
+          "default": "\"#\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a7ca7045eab8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 168
+}

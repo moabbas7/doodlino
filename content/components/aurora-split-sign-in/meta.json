@@ -1,0 +1,122 @@
+{
+  "slug": "aurora-split-sign-in",
+  "name": "Aurora Split Sign In",
+  "description": "A split-screen sign in page with drifting aurora colour on one side and an animated email and password form on the other, with validation. Free React code.",
+  "category": "Sign In",
+  "categorySlug": "sign-in",
+  "tags": [
+    "sign-in",
+    "login",
+    "auth",
+    "form",
+    "animated"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import AuroraSplitSignIn from \"@/components/ui/aurora-split-sign-in\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/aurora-split-sign-in.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Lumen\""
+        },
+        {
+          "name": "heading",
+          "description": "",
+          "type": "string",
+          "default": "\"Welcome back\""
+        },
+        {
+          "name": "subheading",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "quote",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "quoteAuthor",
+          "description": "",
+          "type": "string",
+          "default": "\"Priya Raman\""
+        },
+        {
+          "name": "quoteRole",
+          "description": "",
+          "type": "string",
+          "default": "\"Head of Product, Fieldnote\""
+        },
+        {
+          "name": "quoteAvatar",
+          "description": "",
+          "type": "string",
+          "default": "\"https://i.pravatar.cc/96?img=47\""
+        },
+        {
+          "name": "providers",
+          "description": "Each one has id, label and icon.",
+          "type": "SignInProvider[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Called with valid values. Throw (or reject) to show an error message.",
+          "type": "(values: SignInValues) => Promise<void> | void",
+          "default": "Built in"
+        },
+        {
+          "name": "onProvider",
+          "description": "",
+          "type": "(id: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "onForgotPassword",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "onSignUp",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9fce04729e00",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 381
+}

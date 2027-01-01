@@ -1,0 +1,58 @@
+{
+  "slug": "aurora-background",
+  "name": "Aurora Background",
+  "description": "Slow, blurred colour blobs that drift behind your content like an aurora. Works in light and dark. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "aurora",
+    "gradient",
+    "blur"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import AuroraBackground from \"@/components/ui/aurora-background\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/aurora-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "colors",
+          "description": "Four blob colours, from back to front.",
+          "type": "[string, string, string, string] | string[]",
+          "default": "[\"#6366f1\", \"#22d3ee\", \"#a855f7\", \"#34d399\"]"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5f55db55a089",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 37
+}

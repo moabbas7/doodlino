@@ -1,0 +1,69 @@
+{
+  "slug": "split-flap-text",
+  "name": "Split-Flap Text",
+  "description": "An airport departure board: every tile clicks through the alphabet until it lands on the next word, left tiles settling first.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "airport",
+    "board"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import SplitFlapText from \"@/components/ui/split-flap-text\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/split-flap-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "words",
+          "description": "Words the board cycles through, uppercase works best.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "hold",
+          "description": "Milliseconds a word stays on the board once settled.",
+          "type": "number",
+          "default": "1800"
+        },
+        {
+          "name": "flipSpeed",
+          "description": "Milliseconds between flips of one tile.",
+          "type": "number",
+          "default": "45"
+        },
+        {
+          "name": "length",
+          "description": "Number of tiles; words are padded to this length.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ea0d01703285",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 111
+}

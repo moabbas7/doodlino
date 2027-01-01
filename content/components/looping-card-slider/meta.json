@@ -1,0 +1,87 @@
+{
+  "slug": "looping-card-slider",
+  "name": "Looping Card Slider",
+  "description": "An endless image card carousel that loops in both directions with spring motion. Free React code.",
+  "category": "Carousels",
+  "categorySlug": "carousels",
+  "tags": [
+    "carousel",
+    "slider",
+    "infinite",
+    "autoplay",
+    "swipe",
+    "cards"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LoopingCardSlider from \"@/components/ui/looping-card-slider\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/looping-card-slider.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "slides",
+          "description": "Each one has id, image and title, and optionally subtitle, tag and meta.",
+          "type": "LoopSlide[]",
+          "default": "Built in"
+        },
+        {
+          "name": "title",
+          "description": "Section heading shown above the slider.",
+          "type": "string",
+          "default": "\"Trips people are booking this month\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "autoplay",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "interval",
+          "description": "Milliseconds between automatic moves.",
+          "type": "number",
+          "default": "4500"
+        },
+        {
+          "name": "onChange",
+          "description": "Fired with the real slide index when the user moves the slider.",
+          "type": "(index: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "586338e22450",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 262
+}

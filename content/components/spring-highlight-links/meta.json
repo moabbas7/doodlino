@@ -1,0 +1,80 @@
+{
+  "slug": "spring-highlight-links",
+  "name": "Spring Highlight Links",
+  "description": "Icon links that share one soft highlight. It springs to the link you hover or tab to and settles back on the current page when you leave. Free React code.",
+  "category": "Links & Icons",
+  "categorySlug": "links-and-icons",
+  "tags": [
+    "navigation",
+    "links",
+    "icons",
+    "hover",
+    "spring"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SpringHighlightLinks from \"@/components/ui/spring-highlight-links\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spring-highlight-links.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "links",
+          "description": "Each one has href, label and icon, and optionally badge.",
+          "type": "HighlightLink[]",
+          "default": "Required"
+        },
+        {
+          "name": "activeHref",
+          "description": "href of the link for the current page; it keeps the highlight when nothing is hovered.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "orientation",
+          "description": "Row of pills or a vertical menu.",
+          "type": "\"horizontal\" | \"vertical\"",
+          "default": "\"horizontal\""
+        },
+        {
+          "name": "label",
+          "description": "Accessible name of the navigation.",
+          "type": "string",
+          "default": "\"Sections\""
+        },
+        {
+          "name": "onNavigate",
+          "description": "",
+          "type": "(href: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "938ad763025d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 92
+}

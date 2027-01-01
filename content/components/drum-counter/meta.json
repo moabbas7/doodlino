@@ -1,0 +1,84 @@
+{
+  "slug": "drum-counter",
+  "name": "Drum Counter",
+  "description": "A counter with real drums, as in a car: each one is carried along when its neighbours pass nine. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Counters",
+  "categorySlug": "counters",
+  "tags": [
+    "counter",
+    "odometer",
+    "number",
+    "animation"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import DrumCounter from \"@/components/ui/drum-counter\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/drum-counter.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "digits",
+          "description": "Number of drums before the point.",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "decimals",
+          "description": "Drums after the point, painted red as on an old meter.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "from",
+          "description": "Where it starts when it first comes into view.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for a change of value.",
+          "type": "number",
+          "default": "2.2"
+        },
+        {
+          "name": "unit",
+          "description": "Says what is counted, for screen readers: \"kilometres\".",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "07d3b507666c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 74
+}

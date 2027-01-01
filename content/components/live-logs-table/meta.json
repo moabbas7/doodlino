@@ -1,0 +1,62 @@
+{
+  "slug": "live-logs-table",
+  "name": "Live Logs Table",
+  "description": "An observability log panel with level chips and counts, a service picker, search, and rows that open to show their fields. Free React code.",
+  "category": "Dashboards",
+  "categorySlug": "dashboards",
+  "tags": [
+    "logs",
+    "observability",
+    "table",
+    "dashboard",
+    "filters"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LiveLogsTable from \"@/components/ui/live-logs-table\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/live-logs-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "logs",
+          "description": "Each one has id, time, level, service and message, and optionally status, durationMs and meta.",
+          "type": "LogEntry[]",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Logs\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8276f954e0bf",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 150
+}

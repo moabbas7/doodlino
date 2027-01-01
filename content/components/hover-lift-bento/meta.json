@@ -1,0 +1,56 @@
+{
+  "slug": "hover-lift-bento",
+  "name": "Hover Lift Bento",
+  "description": "A four-column bento grid with mixed column and row spans. Tiles take any content, lift on a spring and deepen their shadow. Free React code.",
+  "category": "Bento Grids",
+  "categorySlug": "bento-grids",
+  "tags": [
+    "bento",
+    "grid",
+    "features",
+    "hover",
+    "layout"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import HoverLiftBento from \"@/components/ui/hover-lift-bento\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/hover-lift-bento.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tiles",
+          "description": "Each one has id and title, and optionally description, children, cols, rows and href.",
+          "type": "BentoTile[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0a40e6af89c1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 64
+}

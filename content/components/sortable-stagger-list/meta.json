@@ -1,0 +1,86 @@
+{
+  "slug": "sortable-stagger-list",
+  "name": "Sortable Stagger List",
+  "description": "A ranked list whose rows spring in one after another and can be reordered by dragging a handle or with Space and the arrow keys. Free React code.",
+  "category": "Lists",
+  "categorySlug": "lists",
+  "tags": [
+    "list",
+    "reorder",
+    "drag-and-drop",
+    "stagger",
+    "keyboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SortableStaggerList from \"@/components/ui/sortable-stagger-list\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sortable-stagger-list.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has id and title, and optionally description, meta, avatar and icon.",
+          "type": "StaggerListItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Sprint priorities\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "stagger",
+          "description": "Delay between each item's entrance, in seconds.",
+          "type": "number",
+          "default": "0.08"
+        },
+        {
+          "name": "showReplay",
+          "description": "Show the replay button that runs the entrance again.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onReorder",
+          "description": "",
+          "type": "(items: StaggerListItem[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a67e94ae57ca",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 215
+}

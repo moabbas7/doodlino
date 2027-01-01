@@ -1,0 +1,71 @@
+{
+  "slug": "pill-pagination",
+  "name": "Pill Pagination",
+  "description": "Compact pagination in a pill with smart ellipses, previous/next buttons and accessible labels. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Paginations",
+  "categorySlug": "paginations",
+  "tags": [
+    "pagination",
+    "pages",
+    "navigation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import PillPagination from \"@/components/ui/pill-pagination\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pill-pagination.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "page",
+          "description": "Current page, starting at 1.",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "total",
+          "description": "",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "onPageChange",
+          "description": "",
+          "type": "(page: number) => void",
+          "default": "Required"
+        },
+        {
+          "name": "siblings",
+          "description": "Pages shown on each side of the current one.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0cdb8e1da6a1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 82
+}

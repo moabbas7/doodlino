@@ -1,0 +1,61 @@
+{
+  "slug": "scroll-word-reveal",
+  "name": "Scroll Word Reveal",
+  "description": "A paragraph whose words light up one after another as it scrolls up through the screen. Shows the full text at once for reduced motion. Free React code.",
+  "category": "Scroll Animations",
+  "categorySlug": "scroll-animations",
+  "tags": [
+    "scroll",
+    "text",
+    "reveal",
+    "words",
+    "story"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ScrollWordReveal from \"@/components/ui/scroll-word-reveal\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/scroll-word-reveal.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "from",
+          "description": "How faint words are before they are reached (0 to 1).",
+          "type": "number",
+          "default": "0.15"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "820b45734523",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 42
+}

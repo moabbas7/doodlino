@@ -1,0 +1,91 @@
+{
+  "slug": "testimonial-marquee-wall",
+  "name": "Testimonial Marquee Wall",
+  "description": "A testimonials section with a headline and two rows of quote cards scrolling endlessly in opposite directions. Free React code.",
+  "category": "Marquees",
+  "categorySlug": "marquees",
+  "tags": [
+    "testimonials",
+    "marquee",
+    "reviews",
+    "social-proof",
+    "infinite-scroll"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import TestimonialMarqueeWall from \"@/components/ui/testimonial-marquee-wall\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/testimonial-marquee-wall.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Loved by teams who ship\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "testimonials",
+          "description": "Each one has name, role and quote, and optionally avatar and rating.",
+          "type": "Testimonial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one full loop of a row. Lower is faster.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "direction",
+          "description": "Direction of the first row; the second row runs the other way.",
+          "type": "\"left\" | \"right\"",
+          "default": "\"left\""
+        },
+        {
+          "name": "rows",
+          "description": "Number of rows (1 or 2).",
+          "type": "1 | 2",
+          "default": "2"
+        },
+        {
+          "name": "pauseOnHover",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "cf9bb8beeb90",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 151
+}

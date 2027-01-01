@@ -1,0 +1,73 @@
+{
+  "slug": "metro-line-timeline",
+  "name": "Metro Line Timeline",
+  "description": "A company history drawn as a metro map. Pick a stop and the train rides there around the bends. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Timelines",
+  "categorySlug": "timelines",
+  "tags": [
+    "timeline",
+    "history",
+    "map",
+    "roadmap",
+    "svg"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import MetroLineTimeline from \"@/components/ui/metro-line-timeline\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/metro-line-timeline.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "stops",
+          "description": "Each one has date, title and body, and optionally major.",
+          "type": "MetroStop[]",
+          "default": "Required"
+        },
+        {
+          "name": "line",
+          "description": "Name of the line, shown in its badge.",
+          "type": "string",
+          "default": "\"M1\""
+        },
+        {
+          "name": "color",
+          "description": "",
+          "type": "string",
+          "default": "\"#e0482f\""
+        },
+        {
+          "name": "defaultStop",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c25a249a7974",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 169
+}

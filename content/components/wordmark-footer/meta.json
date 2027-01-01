@@ -1,0 +1,85 @@
+{
+  "slug": "wordmark-footer",
+  "name": "Wordmark Footer",
+  "description": "A SaaS footer with link columns, socials and a newsletter form, closed by a giant brand wordmark that rises into view on scroll. Free React code.",
+  "category": "Footers",
+  "categorySlug": "footers",
+  "tags": [
+    "footer",
+    "newsletter",
+    "links",
+    "saas"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import WordmarkFooter from \"@/components/ui/wordmark-footer\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/wordmark-footer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "tagline",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "columns",
+          "description": "Each one has title and links.",
+          "type": "FooterColumn[]",
+          "default": "Required"
+        },
+        {
+          "name": "socials",
+          "description": "",
+          "type": "{ label: string; href: string; icon: ReactNode }[]",
+          "default": "None"
+        },
+        {
+          "name": "onSubscribe",
+          "description": "Called with the email when someone subscribes; leave out to hide the form.",
+          "type": "(email: string) => void | Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "copyright",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5199de2001c9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 128
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "tear-off-ticket-cta",
+  "name": "Tear Off Ticket CTA",
+  "description": "A call to action you tear off: the stub rips along the perforation, drops away, and what they get is printed underneath.",
+  "category": "CTAs",
+  "categorySlug": "ctas",
+  "tags": [
+    "cta",
+    "ticket",
+    "event",
+    "drag",
+    "banner"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import TearOffTicketCta from \"@/components/ui/tear-off-ticket-cta\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/tear-off-ticket-cta.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "facts",
+          "description": "Short facts printed on the ticket: date, place, price.",
+          "type": "{ label: string; value: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "action",
+          "description": "On the stub, before and after it is torn off.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "claimed",
+          "description": "What comes to light where the stub was.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "color",
+          "description": "",
+          "type": "string",
+          "default": "\"#f2b632\""
+        },
+        {
+          "name": "onClaim",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6692fee06326",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 95
+}

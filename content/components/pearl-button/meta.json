@@ -1,0 +1,46 @@
+{
+  "slug": "pearl-button",
+  "name": "Pearl Button",
+  "description": "A glossy pearl-like button with soft iridescent highlights and a tactile press. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "glossy",
+    "3d",
+    "cta"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import { PearlButton } from \"@/components/ui/pearl-button\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/pearl-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Pearl Button\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "75fd4a88806c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 129
+}

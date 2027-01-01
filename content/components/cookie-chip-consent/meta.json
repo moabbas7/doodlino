@@ -1,0 +1,84 @@
+{
+  "slug": "cookie-chip-consent",
+  "name": "Cookie Chip Consent",
+  "description": "A consent box with a cookie that shows what you agree to: switch a purpose off and its chips fly out. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Alerts",
+  "categorySlug": "alerts",
+  "tags": [
+    "privacy",
+    "switch",
+    "gdpr",
+    "banner"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import CookieChipConsent from \"@/components/ui/cookie-chip-consent\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/cookie-chip-consent.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Pick your cookie\""
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "kinds",
+          "description": "Each one has id, name, text and color, and optionally needed.",
+          "type": "ConsentKind[]",
+          "default": "Required"
+        },
+        {
+          "name": "storageKey",
+          "description": "Name the choice is kept under in this browser.",
+          "type": "string",
+          "default": "\"cookie-choice\""
+        },
+        {
+          "name": "onChoice",
+          "description": "",
+          "type": "(allowed: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "reopen",
+          "description": "Label of the small button that brings the box back.",
+          "type": "string",
+          "default": "\"Cookies\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2f29ed88cdae",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 162
+}

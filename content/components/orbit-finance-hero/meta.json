@@ -1,0 +1,79 @@
+{
+  "slug": "orbit-finance-hero",
+  "name": "Orbit Finance Hero",
+  "description": "A fintech hero where currencies orbit a glowing core, the balance ticks up and activity cards pop in. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "fintech",
+    "finance",
+    "orbit",
+    "banking"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import OrbitFinanceHero from \"@/components/ui/orbit-finance-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-finance-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Orbitpay\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Money that moves at your speed.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "startBalance",
+          "description": "",
+          "type": "number",
+          "default": "48210.32"
+        },
+        {
+          "name": "accent",
+          "description": "",
+          "type": "string",
+          "default": "\"#b8ff4f\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "167280b3c571",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 145
+}

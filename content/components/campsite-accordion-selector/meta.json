@@ -1,0 +1,80 @@
+{
+  "slug": "campsite-accordion-selector",
+  "name": "Campsite Accordion Selector",
+  "description": "A row of photo panels for premium camping stays where the chosen one smoothly widens to show its title, story and price. Free React code.",
+  "category": "Mockups",
+  "categorySlug": "mockups",
+  "tags": [
+    "accordion",
+    "selector",
+    "gallery",
+    "travel",
+    "images"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CampsiteAccordionSelector from \"@/components/ui/campsite-accordion-selector\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/campsite-accordion-selector.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Escape in style\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "options",
+          "description": "Each one has id, title, description, image and icon, and optionally meta.",
+          "type": "CampsiteOption[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultIndex",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(option: CampsiteOption, index: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "64bdf91e5863",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 199
+}

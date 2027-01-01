@@ -1,0 +1,73 @@
+{
+  "slug": "state-morph-icons",
+  "name": "State Morph Icons",
+  "description": "Twelve line icons that turn into their own opposite: play becomes pause, a lock springs open, an eye closes. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Links & Icons",
+  "categorySlug": "links-and-icons",
+  "tags": [
+    "icons",
+    "svg",
+    "morph",
+    "toggle",
+    "animation"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import StateMorphIcon, { MORPH_LABELS } from \"@/components/ui/state-morph-icons\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/state-morph-icons.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "name",
+          "description": "",
+          "type": "MorphIconName",
+          "default": "Required"
+        },
+        {
+          "name": "on",
+          "description": "Which of its two states the icon shows.",
+          "type": "boolean",
+          "default": "Required"
+        },
+        {
+          "name": "size",
+          "description": "Width and height in pixels.",
+          "type": "number",
+          "default": "24"
+        },
+        {
+          "name": "strokeWidth",
+          "description": "",
+          "type": "number",
+          "default": "1.8"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e58edc280d3e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

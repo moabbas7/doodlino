@@ -1,0 +1,55 @@
+{
+  "slug": "rainbow-button",
+  "name": "Rainbow Button",
+  "description": "A pill button with a slowly turning rainbow rim and a soft coloured glow underneath, in solid and outline styles.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "rainbow",
+    "gradient",
+    "glow",
+    "cta"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import RainbowButton from \"@/components/ui/rainbow-button\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/rainbow-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "variant",
+          "description": "\"solid\" is dark with a rainbow rim; \"outline\" keeps the page colour inside.",
+          "type": "\"solid\" | \"outline\"",
+          "default": "\"solid\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ac383ffd2bec",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 70
+}

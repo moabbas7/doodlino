@@ -1,0 +1,48 @@
+{
+  "slug": "interactive-hover-button",
+  "name": "Interactive Hover Button",
+  "description": "A pill button whose label slides away as a lime dot expands to fill it, revealing the label again with an arrow.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "hover",
+    "cta",
+    "animation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import { InteractiveHoverButton } from \"@/components/ui/interactive-hover-button\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/interactive-hover-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "\"Button\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "caa5ea085b80",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 35
+}

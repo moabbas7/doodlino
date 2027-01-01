@@ -1,0 +1,55 @@
+{
+  "slug": "feature-tabs-showcase",
+  "name": "Feature Tabs Showcase",
+  "description": "A feature list beside a live preview. Tabs advance on their own with a progress bar, pause on hover. Free React code.",
+  "category": "Features",
+  "categorySlug": "features",
+  "tags": [
+    "features",
+    "tabs",
+    "autoplay",
+    "marketing"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FeatureTabsShowcase from \"@/components/ui/feature-tabs-showcase\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/feature-tabs-showcase.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "interval",
+          "description": "",
+          "type": "number",
+          "default": "5000"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "f1adaf074baf",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 221
+}

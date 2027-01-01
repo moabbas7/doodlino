@@ -1,0 +1,78 @@
+{
+  "slug": "smart-tooltip",
+  "name": "Smart Tooltip",
+  "description": "A small tooltip for any side, with an arrow, an optional keyboard shortcut and keyboard focus support. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Tooltips",
+  "categorySlug": "tooltips",
+  "tags": [
+    "tooltip",
+    "hint",
+    "shortcut",
+    "hover"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SmartTooltip from \"@/components/ui/smart-tooltip\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/smart-tooltip.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "content",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "side",
+          "description": "",
+          "type": "\"top\" | \"bottom\" | \"left\" | \"right\"",
+          "default": "\"top\""
+        },
+        {
+          "name": "shortcut",
+          "description": "Optional keyboard hint shown next to the text, e.g. \"⌘K\".",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "delay",
+          "description": "Milliseconds before showing.",
+          "type": "number",
+          "default": "150"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1f5919ea2beb",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 78
+}

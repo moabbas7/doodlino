@@ -1,0 +1,74 @@
+{
+  "slug": "timed-stack-banner",
+  "name": "Timed Stack Banner",
+  "description": "A stack of success, error and info banners you trigger with a banner() hook. Free React code.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "notification",
+    "banner",
+    "toast",
+    "alert",
+    "timer"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TimedStackBanner, { useBanner } from \"@/components/ui/timed-stack-banner\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/timed-stack-banner.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "initial",
+          "description": "Banners shown on first render. Each one has title, and optionally description, variant, duration and action.",
+          "type": "BannerOptions[]",
+          "default": "None"
+        },
+        {
+          "name": "duration",
+          "description": "Default auto-dismiss time in ms.",
+          "type": "number",
+          "default": "5000"
+        },
+        {
+          "name": "max",
+          "description": "Most banners visible at once; older ones are dropped.",
+          "type": "number",
+          "default": "4"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "eee8a7d1f79f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 234
+}

@@ -1,0 +1,92 @@
+{
+  "slug": "status-callout",
+  "name": "Status Callout",
+  "description": "Callout cards for info, success, warning and error with an icon chip, foldable details, an action button and an optional countdown. Free React code.",
+  "category": "Notifications",
+  "categorySlug": "notifications",
+  "tags": [
+    "alert",
+    "callout",
+    "notification",
+    "toast",
+    "status"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import StatusCallout from \"@/components/ui/status-callout\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/status-callout.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tone",
+          "description": "",
+          "type": "\"info\" | \"success\" | \"warning\" | \"error\"",
+          "default": "\"info\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "details",
+          "description": "Extra text hidden behind a \"Show details\" toggle.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "action",
+          "description": "",
+          "type": "{ label: string; onClick: () => void }",
+          "default": "None"
+        },
+        {
+          "name": "autoClose",
+          "description": "Closes itself after this many seconds; a thin bar shows the time left. Pauses on hover.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "onClose",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "da7e18ec4721",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 125
+}

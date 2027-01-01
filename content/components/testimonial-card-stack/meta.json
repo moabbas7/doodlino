@@ -1,0 +1,55 @@
+{
+  "slug": "testimonial-card-stack",
+  "name": "Testimonial Card Stack",
+  "description": "A deck of testimonial cards: drag or swipe the top card away and it flies off while the deck springs forward. Arrow buttons and dots too. Free React code.",
+  "category": "Testimonials",
+  "categorySlug": "testimonials",
+  "tags": [
+    "testimonials",
+    "swipe",
+    "cards",
+    "drag"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TestimonialCardStack from \"@/components/ui/testimonial-card-stack\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/testimonial-card-stack.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has quote, name, role and avatar, and optionally rating.",
+          "type": "Testimonial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1f8eb88693c4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 166
+}

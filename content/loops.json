@@ -1,0 +1,784 @@
+{
+ "3d": {
+  "slug": "wireframe-orbit-globe",
+  "key": "d448e87cc961",
+  "action": "hover",
+  "movement": 6.38,
+  "swapped": "dotted-spin-globe"
+ },
+ "about": {
+  "slug": "tree-ring-about",
+  "key": "4e6f86604d24",
+  "action": "hover",
+  "movement": 19.06
+ },
+ "accordions": {
+  "slug": "chat-thread-faq",
+  "key": "6fc16d06b5b2",
+  "action": "click",
+  "movement": 79.19,
+  "dark": 35.04,
+  "zoom": 1.06,
+  "how": "crop",
+  "was": 0.57,
+  "fill": 0.81,
+  "fillDark": 0.8
+ },
+ "ai-chats": {
+  "slug": "lift-off-prompt",
+  "key": "1a4e0e38d1f0",
+  "action": "click",
+  "movement": 21.95
+ },
+ "alerts": {
+  "slug": "cookie-chip-consent",
+  "key": "2f29ed88cdae",
+  "action": "click",
+  "movement": 10.57
+ },
+ "app-pages": {
+  "slug": "summit-trail-checklist",
+  "key": "18ce3bc76a2f",
+  "action": "click",
+  "movement": 40.38
+ },
+ "app-screens": {
+  "slug": "task-inbox-checklist",
+  "key": "2588ac6aa7d1",
+  "action": "click",
+  "movement": 8.22,
+  "swapped": "link-in-bio-page",
+  "dark": 8.56,
+  "zoom": 1.24,
+  "how": "crop",
+  "was": 0.64,
+  "fill": 0.8,
+  "fillDark": 0.79
+ },
+ "avatars": {
+  "slug": "avatar-presence-group",
+  "key": "2ca029f5c931",
+  "action": "faces",
+  "movement": 204.97,
+  "dark": 187.66,
+  "swapped": "story-ring-avatar",
+  "zoom": 2.96,
+  "how": "page",
+  "was": 0.31,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "backgrounds": {
+  "slug": "living-cells-background",
+  "key": "8339caed8643",
+  "action": "hover",
+  "movement": 19.25
+ },
+ "badges": {
+  "slug": "bell-badge",
+  "key": "10534778932a",
+  "action": "click",
+  "movement": 13.67,
+  "swapped": "fallback-initials-avatar",
+  "dark": 13.42,
+  "zoom": 2.4,
+  "how": "crop",
+  "was": 0.34,
+  "fill": 0.8,
+  "fillDark": 0.72
+ },
+ "bento-grids": {
+  "slug": "zoom-bento-gallery",
+  "key": "ec7be2bcc0c9",
+  "action": "hover",
+  "movement": 16.01
+ },
+ "blog": {
+  "slug": "minutes-to-read-blog",
+  "key": "ade4dc878f60",
+  "action": "type",
+  "movement": 5.24
+ },
+ "borders": {
+  "slug": "orbit-beam-frame",
+  "key": "6f4533c1b1ae",
+  "action": "hover",
+  "movement": 10.21,
+  "dark": 10.72,
+  "zoom": 1.3,
+  "how": "crop",
+  "was": 0.62,
+  "fill": 0.8,
+  "fillDark": 0.81
+ },
+ "buttons": {
+  "slug": "like-burst-button",
+  "key": "d1b88a63d7fe",
+  "action": "click",
+  "movement": 26.67,
+  "swapped": "keycap-button",
+  "dark": 21.84,
+  "zoom": 4.17,
+  "how": "page",
+  "was": 0.19,
+  "fill": 0.78,
+  "fillDark": 0.79
+ },
+ "cards": {
+  "slug": "foil-trading-card",
+  "key": "3773071e4465",
+  "action": "hover",
+  "movement": 45.47,
+  "dark": 36.74,
+  "zoom": 1.3,
+  "how": "crop",
+  "was": 0.62,
+  "fill": 0.81,
+  "fillDark": 0.73
+ },
+ "carousels": {
+  "slug": "slide-projector-carousel",
+  "key": "159851f642e0",
+  "action": "click",
+  "movement": 123.83
+ },
+ "charts": {
+  "slug": "add-up-pie-chart",
+  "key": "3f9d02a6c1c0",
+  "action": "click",
+  "movement": 42.99
+ },
+ "checkboxes": {
+  "slug": "glide-toggle-switch",
+  "key": "9ec781ea5afc",
+  "action": "click",
+  "movement": 14.16,
+  "dark": 12.97,
+  "zoom": 1.21,
+  "how": "crop",
+  "was": 0.66,
+  "fill": 0.81,
+  "fillDark": 0.79
+ },
+ "clocks": {
+  "slug": "rolling-digit-countdown",
+  "key": "d55a471d95e9",
+  "action": "hover",
+  "movement": 32.94,
+  "swapped": "sun-arc-clock",
+  "dark": 30.22,
+  "zoom": 1.59,
+  "how": "crop",
+  "was": 0.5,
+  "fill": 0.8,
+  "fillDark": 0.79
+ },
+ "code-blocks": {
+  "slug": "guided-code-walkthrough",
+  "key": "ffb7ed702775",
+  "action": "type",
+  "movement": 3.71
+ },
+ "command-palettes": {
+  "slug": "quick-action-search-bar",
+  "key": "45b2dacff918",
+  "action": "type",
+  "movement": 13.14,
+  "swapped": "time-zone-combobox",
+  "dark": 13.24,
+  "zoom": 1.59,
+  "how": "crop",
+  "was": 0.64,
+  "fill": 0.8,
+  "fillDark": 0.77
+ },
+ "comparisons": {
+  "slug": "before-after-slider",
+  "key": "52c30c3d5b39",
+  "action": "drag",
+  "movement": 33.28,
+  "dark": 28.74,
+  "zoom": 1.21,
+  "how": "crop",
+  "was": 0.66,
+  "fill": 0.8,
+  "fillDark": 0.79
+ },
+ "contact": {
+  "slug": "split-reach-contact-card",
+  "key": "7f6c99f73b36",
+  "action": "type",
+  "movement": 8.26,
+  "swapped": "letter-fold-contact"
+ },
+ "counters": {
+  "slug": "drum-counter",
+  "key": "07d3b507666c",
+  "action": "click",
+  "movement": 24.06,
+  "dark": 23.97,
+  "zoom": 1.64,
+  "how": "crop",
+  "was": 0.49,
+  "fill": 0.8,
+  "fillDark": 0.78
+ },
+ "ctas": {
+  "slug": "tear-off-ticket-cta",
+  "key": "6692fee06326",
+  "action": "click",
+  "movement": 96.29
+ },
+ "cursor-effects": {
+  "slug": "xray-lens",
+  "key": "9f92b17ec84c",
+  "action": "hover",
+  "movement": 200.41,
+  "dark": 194.24,
+  "zoom": 1.17,
+  "how": "crop",
+  "was": 0.61,
+  "fill": 0.81,
+  "fillDark": 0.83
+ },
+ "dashboards": {
+  "slug": "fernly-project-dashboard",
+  "key": "9884ed88cb0a",
+  "action": "hover",
+  "movement": 115.39,
+  "swapped": "dinner-service-dashboard"
+ },
+ "date-pickers": {
+  "slug": "dual-mode-range-calendar",
+  "key": "d2f11f85a1f9",
+  "action": "click",
+  "movement": 59.1,
+  "swapped": "overlap-call-booker",
+  "dark": 56.2,
+  "zoom": 1.4,
+  "how": "crop",
+  "was": 0.57,
+  "fill": 0.81,
+  "fillDark": 0.81
+ },
+ "developer-tools": {
+  "slug": "json-path-explorer",
+  "key": "75e909f4e44b",
+  "action": "type",
+  "movement": 5.47,
+  "dark": 5.39,
+  "zoom": 1.43,
+  "how": "crop",
+  "was": 0.56,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "dialogs": {
+  "slug": "review-changes-dialog",
+  "key": "bb09e9fda2c8",
+  "action": "click",
+  "movement": 59.01,
+  "dark": 31.26,
+  "zoom": 1.1,
+  "how": "crop",
+  "was": 0.66,
+  "fill": 0.72,
+  "fillDark": 0.76
+ },
+ "docks": {
+  "slug": "glass-magnify-dock",
+  "key": "aefd48a9b0fe",
+  "action": "hover",
+  "movement": 13.17,
+  "swapped": "unfolding-dock"
+ },
+ "drawers": {
+  "slug": "push-aside-sheet",
+  "key": "ec0fd0cdb179",
+  "action": "click",
+  "movement": 152.6
+ },
+ "e-commerce": {
+  "slug": "peel-corner-product-card",
+  "key": "334cd6e933d9",
+  "action": "click",
+  "movement": 6.7
+ },
+ "editors": {
+  "slug": "tone-ladder-picker",
+  "key": "23ea19c6671e",
+  "action": "type",
+  "movement": 43.85,
+  "dark": 41.13,
+  "zoom": 1.21,
+  "how": "crop",
+  "was": 0.66,
+  "fill": 0.79,
+  "fillDark": 0.8
+ },
+ "effects": {
+  "slug": "contribution-skyline",
+  "key": "088d9e6520bb",
+  "action": "hover",
+  "movement": 25.41,
+  "swapped": "neon-tube-sign"
+ },
+ "empty-states": {
+  "slug": "peeking-box-empty-state",
+  "key": "ed956dd12a37",
+  "action": "type",
+  "movement": 6.64,
+  "dark": 5.49,
+  "zoom": 1.69,
+  "how": "crop",
+  "was": 0.47,
+  "fill": 0.79,
+  "fillDark": 0.79
+ },
+ "error-pages": {
+  "slug": "baggage-claim-404",
+  "key": "b2e26677fe20",
+  "action": "hover",
+  "movement": 33.71
+ },
+ "faqs": {
+  "slug": "gradient-glow-faq",
+  "key": "8832e437991c",
+  "action": "click",
+  "movement": 30.23,
+  "swapped": "highlight-search-faq"
+ },
+ "features": {
+  "slug": "rotary-dial-features",
+  "key": "c8aeafbaeac1",
+  "action": "click",
+  "movement": 26.4,
+  "dark": 30.56
+ },
+ "file-trees": {
+  "slug": "file-tree",
+  "key": "9fb04da92a2f",
+  "action": "click",
+  "movement": 69.02,
+  "swapped": "recursive-file-tree",
+  "dark": 62.69,
+  "zoom": 1.14,
+  "how": "crop",
+  "was": 0.48,
+  "fill": 0.81,
+  "fillDark": 0.8
+ },
+ "file-uploads": {
+  "slug": "dropzone-image-uploader",
+  "key": "dfdf7a64552e",
+  "action": "click",
+  "movement": 25.53,
+  "swapped": "document-slot-uploader",
+  "dark": 35.27,
+  "zoom": 1.01,
+  "how": "crop",
+  "was": 0.69,
+  "fill": 0.79,
+  "fillDark": 0.79
+ },
+ "folders": {
+  "slug": "glass-folder-cards",
+  "key": "8f04ba21a9e2",
+  "action": "click",
+  "movement": 226.23
+ },
+ "footers": {
+  "slug": "wordmark-footer",
+  "key": "5199de2001c9",
+  "action": "click",
+  "movement": 11.44
+ },
+ "forms": {
+  "slug": "sentence-builder-form",
+  "key": "a647f4dd356d",
+  "action": "type",
+  "movement": 110.12,
+  "dark": 101.42,
+  "zoom": 1.24,
+  "how": "crop",
+  "was": 0.64,
+  "fill": 0.79,
+  "fillDark": 0.78
+ },
+ "galleries": {
+  "slug": "arc-wheel-gallery",
+  "key": "5c0dad1d7b1e",
+  "action": "click",
+  "movement": 179.08
+ },
+ "games": {
+  "slug": "hue-sort-puzzle",
+  "key": "2feecd9a1ce3",
+  "action": "click",
+  "movement": 63.67
+ },
+ "heroes": {
+  "slug": "window-light-hero",
+  "key": "6ff679a163e8",
+  "action": "hover",
+  "movement": 17.24
+ },
+ "how-it-works": {
+  "slug": "pinned-string-steps",
+  "key": "3648682e1a04",
+  "action": "hover",
+  "movement": 11.78
+ },
+ "image-effects": {
+  "slug": "venetian-slideshow",
+  "key": "5c8f2b5f8005",
+  "action": "click",
+  "movement": 97.06
+ },
+ "industry-blocks": {
+  "slug": "stay-booking-card",
+  "key": "9445f30ae530",
+  "action": "click",
+  "movement": 66.47
+ },
+ "inputs": {
+  "slug": "counted-field-textarea",
+  "key": "e297e7b97a5c",
+  "action": "type",
+  "movement": 4.71,
+  "swapped": "mention-textarea"
+ },
+ "integrations": {
+  "slug": "patch-bay-integrations",
+  "key": "1b9a904bc5f5",
+  "action": "click",
+  "movement": 10.81
+ },
+ "kanban": {
+  "slug": "drag-lane-kanban",
+  "key": "aa2ce7cf3690",
+  "action": "drag",
+  "movement": 13.74,
+  "swapped": "slot-limit-kanban"
+ },
+ "links-and-icons": {
+  "slug": "state-morph-icons",
+  "key": "e58edc280d3e",
+  "action": "click",
+  "movement": 10.56,
+  "dark": 11.06,
+  "zoom": 1.51,
+  "how": "crop",
+  "was": 0.53,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "lists": {
+  "slug": "playlist-sorter",
+  "key": "a1e92107dfc7",
+  "action": "click",
+  "movement": 58.37,
+  "dark": 40.76,
+  "zoom": 1.3,
+  "how": "crop",
+  "was": 0.61,
+  "fill": 0.8,
+  "fillDark": 0.77
+ },
+ "loaders": {
+  "slug": "segment-spinner",
+  "key": "1c89c2bcb516",
+  "action": "click",
+  "movement": 15.83,
+  "dark": 14.52,
+  "zoom": 2.04,
+  "how": "crop",
+  "was": 0.39,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "logo-clouds": {
+  "slug": "grayscale-logo-wall",
+  "key": "2a02de1a7c68",
+  "action": "hover",
+  "movement": 3.9,
+  "swapped": "orbit-icon-cloud"
+ },
+ "maps": {
+  "slug": "folding-paper-map",
+  "key": "8751df2a3ead",
+  "action": "click",
+  "movement": 2.63
+ },
+ "marquees": {
+  "slug": "fling-marquee",
+  "key": "8115a320efb5",
+  "action": "hover",
+  "movement": 44.37
+ },
+ "media-players": {
+  "slug": "chapter-filmstrip-player",
+  "key": "2d92698eaee4",
+  "action": "click",
+  "movement": 147.86
+ },
+ "menus": {
+  "slug": "command-action-menu",
+  "key": "8474102ab09b",
+  "action": "click",
+  "movement": 14.2,
+  "swapped": "drill-down-menu"
+ },
+ "mockups": {
+  "slug": "light-dark-phone-mockup",
+  "key": "710ce457ce8d",
+  "action": "click",
+  "movement": 203.99
+ },
+ "navigation": {
+  "slug": "dropdown-mega-navbar",
+  "key": "433669e300c2",
+  "action": "hover",
+  "movement": 13.06,
+  "dark": 17.59
+ },
+ "newsletter": {
+  "slug": "glow-waitlist-form",
+  "key": "3910576ffa77",
+  "action": "type",
+  "movement": 5.56,
+  "dark": 7.23,
+  "swapped": "mailing-label-newsletter",
+  "zoom": 1.92,
+  "how": "crop",
+  "was": 0.42,
+  "fill": 0.81,
+  "fillDark": 0.82
+ },
+ "notifications": {
+  "slug": "burning-fuse-banner",
+  "key": "40c2329d5197",
+  "action": "hover",
+  "movement": 6.46,
+  "dark": 8.97,
+  "zoom": 1.77,
+  "how": "crop",
+  "was": 0.45,
+  "fill": 0.78,
+  "fillDark": 0.77
+ },
+ "pages": {
+  "slug": "exploded-layers-landing",
+  "key": "ed30ac4f5e02",
+  "action": "scroll",
+  "movement": 12.31
+ },
+ "paginations": {
+  "slug": "folding-breadcrumb",
+  "key": "f3d3b9654591",
+  "action": "drag",
+  "movement": 21.08,
+  "dark": 15.94,
+  "zoom": 1.39,
+  "how": "crop",
+  "was": 0.57,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "particles": {
+  "slug": "leaf-fall-background",
+  "key": "ed52739939ea",
+  "action": "hover",
+  "movement": 7.71
+ },
+ "pricing": {
+  "slug": "glide-toggle-pricing",
+  "key": "dc82888f99a5",
+  "action": "hover",
+  "movement": 18.6,
+  "swapped": "pull-down-pricing-card"
+ },
+ "radio-groups": {
+  "slug": "sliding-radio-group",
+  "key": "036253c81a51",
+  "action": "click",
+  "movement": 2.87
+ },
+ "ratings": {
+  "slug": "star-rating",
+  "key": "f67c5fd5ca22",
+  "action": "stars",
+  "movement": 10.05,
+  "dark": 42.56,
+  "zoom": 3.58,
+  "how": "page",
+  "was": 0.22,
+  "fill": 0.79,
+  "fillDark": 0.79
+ },
+ "scroll-animations": {
+  "slug": "paper-theatre-parallax",
+  "key": "fb30689bd1e0",
+  "action": "scroll",
+  "movement": 25.62
+ },
+ "selects": {
+  "slug": "issue-status-select",
+  "key": "0ab367bd9ab9",
+  "action": "click",
+  "movement": 16.62,
+  "dark": 11.16,
+  "zoom": 1,
+  "how": "crop",
+  "was": 0.59,
+  "fill": 0.76,
+  "fillDark": 0.72
+ },
+ "shaders": {
+  "slug": "ripple-ring-shader",
+  "key": "30ebf8c70bbe",
+  "action": "hover",
+  "movement": 49.88
+ },
+ "sidebars": {
+  "slug": "two-level-sidebar",
+  "key": "18f571281e31",
+  "action": "click",
+  "movement": 16.65
+ },
+ "sign-in": {
+  "slug": "aurora-split-sign-in",
+  "key": "9fce04729e00",
+  "action": "type",
+  "movement": 9.52,
+  "dark": 17.05,
+  "swapped": "postcard-sign-in"
+ },
+ "sliders": {
+  "slug": "price-histogram-slider",
+  "key": "87ee3c135fd3",
+  "action": "handles",
+  "movement": 90.8,
+  "dark": 77.15,
+  "zoom": 2.05,
+  "how": "crop",
+  "was": 0.39,
+  "fill": 0.79,
+  "fillDark": 0.79
+ },
+ "stats": {
+  "slug": "inline-stat-story",
+  "key": "35362d9f903f",
+  "action": "click",
+  "movement": 20.7,
+  "dark": 23.69,
+  "zoom": 1.15,
+  "how": "crop",
+  "was": 0.7,
+  "fill": 0.79,
+  "fillDark": 0.79
+ },
+ "steppers": {
+  "slug": "step-progress",
+  "key": "468d2ae76695",
+  "action": "click",
+  "movement": 7.93,
+  "dark": 6.08,
+  "zoom": 1.61,
+  "how": "crop",
+  "was": 0.5,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "svg-animations": {
+  "slug": "self-drawing-blueprint",
+  "key": "e30853d864e7",
+  "action": "hover",
+  "movement": 17.76
+ },
+ "tables": {
+  "slug": "facet-data-table",
+  "key": "f94e71225647",
+  "action": "click",
+  "movement": 17.65,
+  "swapped": "expanding-row-table"
+ },
+ "tabs": {
+  "slug": "paper-folder-tabs",
+  "key": "9ed4f0a1a784",
+  "action": "click",
+  "movement": 18.38,
+  "dark": 57.42,
+  "zoom": 1.49,
+  "how": "crop",
+  "was": 0.54,
+  "fill": 0.79,
+  "fillDark": 0.78
+ },
+ "team": {
+  "slug": "photo-booth-team",
+  "key": "ee64784b3054",
+  "action": "hover",
+  "movement": 83.1
+ },
+ "testimonials": {
+  "slug": "fanned-photo-testimonials",
+  "key": "18e7c80eea42",
+  "action": "click",
+  "movement": 87.72
+ },
+ "texts": {
+  "slug": "red-pen-text",
+  "key": "1c11eaac9c2b",
+  "action": "click",
+  "movement": 23.44,
+  "dark": 21.29,
+  "zoom": 1.23,
+  "how": "crop",
+  "was": 0.65,
+  "fill": 0.82,
+  "fillDark": 0.82
+ },
+ "timelines": {
+  "slug": "metro-line-timeline",
+  "key": "c25a249a7974",
+  "action": "click",
+  "movement": 3.35
+ },
+ "toggles": {
+  "slug": "lamp-cord-theme-toggle",
+  "key": "2e8df281188d",
+  "action": "click",
+  "movement": 215
+ },
+ "tooltips": {
+  "slug": "gliding-tooltip-bar",
+  "key": "6ed2e87282e8",
+  "action": "click",
+  "movement": 103.72,
+  "dark": 113.86,
+  "zoom": 2.16,
+  "how": "crop",
+  "was": 0.36,
+  "fill": 0.79,
+  "fillDark": 0.79
+ },
+ "utilities": {
+  "slug": "copy-field-kit",
+  "key": "a87f0ba7ee38",
+  "action": "click",
+  "movement": 41.62,
+  "dark": 36.91,
+  "zoom": 1.36,
+  "how": "crop",
+  "was": 0.59,
+  "fill": 0.8,
+  "fillDark": 0.8
+ },
+ "widgets": {
+  "slug": "corner-snap-panel",
+  "key": "5eb8b2ab0b33",
+  "action": "click",
+  "movement": 10.26
+ }
+}

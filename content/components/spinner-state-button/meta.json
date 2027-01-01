@@ -1,0 +1,87 @@
+{
+  "slug": "spinner-state-button",
+  "name": "Spinner State Button",
+  "description": "A button with six variants and four sizes built on cva, plus a loading state with spinner, optional icons and ref forwarding. Free React code.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "cva",
+    "loading",
+    "variants",
+    "spinner"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "@radix-ui/react-slot",
+    "class-variance-authority",
+    "lucide-react"
+  ],
+  "importLine": "import SpinnerStateButton from \"@/components/ui/spinner-state-button\";",
+  "install": "npm i @radix-ui/react-slot class-variance-authority lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spinner-state-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "asChild",
+          "description": "Render the child element (e.g. a link) with button styles instead of a <button>.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "loading",
+          "description": "Shows a spinner, disables the button and sets aria-busy.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "loadingText",
+          "description": "Label to show while loading. Defaults to the normal children.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "leftIcon",
+          "description": "Icon placed before the label. Replaced by the spinner while loading.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "rightIcon",
+          "description": "Icon placed after the label.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "variant",
+          "description": "",
+          "type": "\"default\" | \"destructive\" | \"outline\" | \"secondary\" | \"ghost\" | \"link\"",
+          "default": "\"default\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"default\" | \"lg\" | \"icon\"",
+          "default": "\"default\""
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "cc2837f2b5d3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 100
+}

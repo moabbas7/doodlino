@@ -1,0 +1,97 @@
+{
+  "slug": "mailing-label-newsletter",
+  "name": "Mailing Label Newsletter",
+  "description": "Your address appears on the label of the next issue while you type it. Subscribing presses it down and stamps it.",
+  "category": "Newsletter",
+  "categorySlug": "newsletter",
+  "tags": [
+    "newsletter",
+    "email",
+    "magazine",
+    "form",
+    "stamp"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import MailingLabelNewsletter from \"@/components/ui/mailing-label-newsletter\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/mailing-label-newsletter.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "cover",
+          "description": "The cover of the next issue, drawn or a picture. It is cut to 4 by 5.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "issue",
+          "description": "Printed on the label under the address.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "postmark",
+          "description": "In the postmark: place and date.",
+          "type": "[string, string]",
+          "default": "Required"
+        },
+        {
+          "name": "action",
+          "description": "",
+          "type": "string",
+          "default": "\"Send me this one\""
+        },
+        {
+          "name": "thanks",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onSubscribe",
+          "description": "",
+          "type": "(email: string) => Promise<void> | void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d3fc3e886fa2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 128
+}

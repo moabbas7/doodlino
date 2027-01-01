@@ -1,0 +1,73 @@
+{
+  "slug": "grayscale-logo-wall",
+  "name": "Grayscale Logo Wall",
+  "description": "A responsive grid of customer logos that sit muted and grayscale until hovered or focused, when each one lights up in its brand colour. Free React code.",
+  "category": "Logo Clouds",
+  "categorySlug": "logo-clouds",
+  "tags": [
+    "logos",
+    "clients",
+    "social-proof",
+    "grayscale",
+    "grid"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import GrayscaleLogoWall from \"@/components/ui/grayscale-logo-wall\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/grayscale-logo-wall.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Trusted by product teams\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "logos",
+          "description": "Each one has name, icon and color, and optionally href.",
+          "type": "LogoWallItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "note",
+          "description": "Footnote under the grid.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2a02de1a7c68",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 95
+}

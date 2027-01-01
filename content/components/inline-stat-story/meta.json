@@ -1,0 +1,55 @@
+{
+  "slug": "inline-stat-story",
+  "name": "Inline Stat Story",
+  "description": "Figures told as a sentence. The numbers count up inside the text, and each one opens its own small chart below.",
+  "category": "Stats",
+  "categorySlug": "stats",
+  "tags": [
+    "stats",
+    "numbers",
+    "counter",
+    "chart",
+    "text"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import InlineStatStory from \"@/components/ui/inline-stat-story\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/inline-stat-story.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "story",
+          "description": "The sentence, in order: plain words and the numbers between them.",
+          "type": "(string | StoryStat)[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "35362d9f903f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 122
+}

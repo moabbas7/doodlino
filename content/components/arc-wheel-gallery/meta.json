@@ -1,0 +1,80 @@
+{
+  "slug": "arc-wheel-gallery",
+  "name": "Arc Wheel Gallery",
+  "description": "Photos set on the rim of a large wheel that you drag, scroll or arrow through, with a lightbox for the photo in front.",
+  "category": "Galleries",
+  "categorySlug": "galleries",
+  "tags": [
+    "gallery",
+    "carousel",
+    "photos",
+    "lightbox",
+    "drag"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ArcWheelGallery from \"@/components/ui/arc-wheel-gallery\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/arc-wheel-gallery.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "images",
+          "description": "Each one has src and alt, and optionally title.",
+          "type": "ArcImage[]",
+          "default": "Required"
+        },
+        {
+          "name": "spacing",
+          "description": "Degrees between neighbouring cards.",
+          "type": "number",
+          "default": "14"
+        },
+        {
+          "name": "radius",
+          "description": "Radius of the wheel in px; larger means a flatter arc.",
+          "type": "number",
+          "default": "900"
+        },
+        {
+          "name": "cardWidth",
+          "description": "",
+          "type": "number",
+          "default": "220"
+        },
+        {
+          "name": "startIndex",
+          "description": "Photo in front at the start; defaults to the middle one.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5c0dad1d7b1e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 190
+}

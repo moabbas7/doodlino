@@ -1,0 +1,68 @@
+{
+  "slug": "ring-carousel-3d",
+  "name": "Ring Carousel 3D",
+  "description": "Pictures on a slowly turning 3D ring. Drag to spin it, step with the arrows or arrow keys, and click a card to bring it to the front. Free React code.",
+  "category": "Carousels",
+  "categorySlug": "carousels",
+  "tags": [
+    "carousel",
+    "3d",
+    "gallery",
+    "images",
+    "drag"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import RingCarousel3D from \"@/components/ui/ring-carousel-3d\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/ring-carousel-3d.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "slides",
+          "description": "Each one has src and alt, and optionally caption.",
+          "type": "RingSlide[]",
+          "default": "Required"
+        },
+        {
+          "name": "cardWidth",
+          "description": "Card width in pixels; the ring's size follows from it.",
+          "type": "number",
+          "default": "200"
+        },
+        {
+          "name": "spin",
+          "description": "Degrees per second while idle; 0 turns auto spin off.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0bad90debb90",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 123
+}

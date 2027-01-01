@@ -1,0 +1,176 @@
+{
+  "slug": "generating-orb",
+  "name": "Generating Orb",
+  "description": "A glowing AI orb with a wave of letters that pulses while something is being generated. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Loaders",
+  "categorySlug": "loaders",
+  "tags": [
+    "ai",
+    "loader",
+    "orb",
+    "gradient"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import GeneratingOrb from \"@/components/ui/generating-orb\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/generating-orb.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/generating-orb-utils/types.ts",
+      "lang": "ts"
+    },
+    {
+      "path": "components/ui/generating-orb-utils/orb-text.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/generating-orb-utils/generating-orb-css.tsx",
+      "lang": "tsx"
+    },
+    {
+      "path": "components/ui/generating-orb-utils/generating-orb-canvas.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "renderer",
+          "description": "\"css\" (layered gradients) or \"canvas\" (2D canvas).",
+          "type": "\"css\" | \"canvas\"",
+          "default": "\"css\""
+        },
+        {
+          "name": "size",
+          "description": "Diameter in px.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "depth",
+          "description": "How strong the rim light and inner shading are (0–2).",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "speed",
+          "description": "Rotation speed multiplier of the light inside the orb.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "duration",
+          "description": "Length of one text wave in ms.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "stagger",
+          "description": "Delay between letters in ms.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "pop",
+          "description": "Peak scale of a letter as the wave passes.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "restOpacity",
+          "description": "Opacity of letters at rest (0–1).",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "textSize",
+          "description": "Text size relative to the orb (1 = size / 10).",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "tracking",
+          "description": "Letter spacing in em.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "showText",
+          "description": "",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "highlightColor",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "haloColor",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "coreColor",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "haloColorAlt",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "coreColorAlt",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "textColor",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "playback",
+          "description": "",
+          "type": "\"play\" | \"pause\"",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "92b654cecf8f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 315
+}

@@ -1,0 +1,71 @@
+{
+  "slug": "light-dark-phone-mockup",
+  "name": "Light Dark Phone Mockup",
+  "description": "A phone that shows an app in its light and dark theme at once, cut along a slanting seam you can drag. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Mockups",
+  "categorySlug": "mockups",
+  "tags": [
+    "comparison",
+    "slider"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LightDarkPhoneMockup from \"@/components/ui/light-dark-phone-mockup\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/light-dark-phone-mockup.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "light",
+          "description": "The same screen twice, once for each theme.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "dark",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "defaultSplit",
+          "description": "Where the seam rests, from 0 (all dark) to 100 (all light).",
+          "type": "number",
+          "default": "50"
+        },
+        {
+          "name": "slant",
+          "description": "Slant of the seam: how far its top is ahead of its foot, in percent of the width.",
+          "type": "number",
+          "default": "26"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "710ce457ce8d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 114
+}

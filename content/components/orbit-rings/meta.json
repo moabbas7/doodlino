@@ -1,0 +1,73 @@
+{
+  "slug": "orbit-rings",
+  "name": "Orbit Rings",
+  "description": "Icons orbiting a centre logo on concentric dashed rings, each ring at its own speed and direction, built with plain CSS.",
+  "category": "Integrations",
+  "categorySlug": "integrations",
+  "tags": [
+    "orbit",
+    "integrations",
+    "icons",
+    "rings",
+    "animation"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import OrbitRings from \"@/components/ui/orbit-rings\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-rings.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "rings",
+          "description": "Each one has radius and items, and optionally duration, reverse and itemSize.",
+          "type": "OrbitRing[]",
+          "default": "Required"
+        },
+        {
+          "name": "center",
+          "description": "Shown in the middle, e.g. a logo.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "showPaths",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "pauseOnHover",
+          "description": "Pause the orbit while the pointer is over it.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ccb94ea4550f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 85
+}

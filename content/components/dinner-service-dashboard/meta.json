@@ -1,0 +1,85 @@
+{
+  "slug": "dinner-service-dashboard",
+  "name": "Dinner Service Dashboard",
+  "description": "One evening in a restaurant on one screen: a floor plan of tables, kitchen tickets to tick off and the rush by half hour.",
+  "category": "Dashboards",
+  "categorySlug": "dashboards",
+  "tags": [
+    "dashboard",
+    "restaurant",
+    "orders",
+    "admin"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DinnerServiceDashboard from \"@/components/ui/dinner-service-dashboard\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dinner-service-dashboard.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "place",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "evening",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "tables",
+          "description": "Each one has id, x, y, seats and state, and optionally round, guest, time and bill.",
+          "type": "DiningTable[]",
+          "default": "Required"
+        },
+        {
+          "name": "tickets",
+          "description": "Each one has id, table, minutes and dishes.",
+          "type": "KitchenTicket[]",
+          "default": "Required"
+        },
+        {
+          "name": "covers",
+          "description": "Guests for every half hour; `now` marks the present one.",
+          "type": "{ time: string; guests: number; now?: boolean }[]",
+          "default": "Required"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"EUR\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1c38eb67f309",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 184
+}

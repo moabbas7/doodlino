@@ -1,0 +1,55 @@
+{
+  "slug": "sticky-stack-cards",
+  "name": "Sticky Stack Cards",
+  "description": "Cards that stick and stack as you scroll, with earlier cards shrinking back slightly under newer ones. Free React code.",
+  "category": "Cards",
+  "categorySlug": "cards",
+  "tags": [
+    "cards",
+    "stack",
+    "scroll",
+    "services",
+    "sticky"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import StickyStackCards from \"@/components/ui/sticky-stack-cards\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/sticky-stack-cards.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "cards",
+          "description": "Each one has title, description, image and imageAlt, and optionally tone and action.",
+          "type": "StackCard[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "61fbe04363b5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 56
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "dot-spotlight-background",
+  "name": "Dot Spotlight Background",
+  "description": "A quiet dot grid that lights up in a soft circle wherever the cursor points. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Backgrounds",
+  "categorySlug": "backgrounds",
+  "tags": [
+    "background",
+    "dots",
+    "grid",
+    "spotlight",
+    "cursor"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import DotSpotlightBackground from \"@/components/ui/dot-spotlight-background\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/dot-spotlight-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "spotlight",
+          "description": "Spotlight radius in pixels.",
+          "type": "number",
+          "default": "260"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "802f2636816c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 52
+}

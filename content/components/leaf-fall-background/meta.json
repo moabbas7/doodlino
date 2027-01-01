@@ -1,0 +1,79 @@
+{
+  "slug": "leaf-fall-background",
+  "name": "Leaf Fall Background",
+  "description": "Leaves that rock, turn over and drift down behind your content, and are swept along by the pointer. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Particles",
+  "categorySlug": "particles",
+  "tags": [
+    "particles",
+    "background",
+    "canvas",
+    "autumn",
+    "leaves"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import LeafFallBackground from \"@/components/ui/leaf-fall-background\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/leaf-fall-background.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "colors",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "density",
+          "description": "Leaves for every 100,000 square pixels.",
+          "type": "number",
+          "default": "7"
+        },
+        {
+          "name": "speed",
+          "description": "1 is a calm afternoon.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "wind",
+          "description": "Steady wind: above zero blows to the right.",
+          "type": "number",
+          "default": "0.25"
+        },
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ed52739939ea",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 155
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "perspective-tunnel-hero",
+  "name": "Perspective Tunnel Hero",
+  "description": "A fly-through gallery hero: architecture photos drift towards you through a 3D tunnel. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "3d",
+    "gallery",
+    "photography",
+    "architecture"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import PerspectiveTunnelHero from \"@/components/ui/perspective-tunnel-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/perspective-tunnel-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Plinth\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Selected work · 2019 — 2026\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Architecture you can walk into.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "panels",
+          "description": "Each one has src, title and place.",
+          "type": "TunnelPanel[]",
+          "default": "Built in"
+        },
+        {
+          "name": "speed",
+          "description": "Multiplier for the drift speed.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "63262f5e42a5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 203
+}

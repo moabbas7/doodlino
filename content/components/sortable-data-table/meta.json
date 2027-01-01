@@ -1,0 +1,85 @@
+{
+  "slug": "sortable-data-table",
+  "name": "Sortable Data Table",
+  "description": "A data table with search, three-way column sorting, row selection and paging, plus custom cell renderers. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Tables",
+  "categorySlug": "tables",
+  "tags": [
+    "table",
+    "data",
+    "sort",
+    "filter",
+    "pagination"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SortableDataTable from \"@/components/ui/sortable-data-table\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sortable-data-table.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "rows",
+          "description": "",
+          "type": "T[]",
+          "default": "Required"
+        },
+        {
+          "name": "columns",
+          "description": "Each one has key and header, and optionally align, sortable and render.",
+          "type": "Column<T>[]",
+          "default": "Required"
+        },
+        {
+          "name": "searchKeys",
+          "description": "Fields the search box looks in.",
+          "type": "(keyof T & string)[]",
+          "default": "None"
+        },
+        {
+          "name": "pageSize",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "selectable",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "onSelectionChange",
+          "description": "",
+          "type": "(ids: T[\"id\"][]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "949945e00c84",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 196
+}

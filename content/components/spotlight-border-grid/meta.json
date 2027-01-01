@@ -1,0 +1,55 @@
+{
+  "slug": "spotlight-border-grid",
+  "name": "Spotlight Border Grid",
+  "description": "A grid of cards that share one light: the cursor lights the borders of every nearby card and fills the one it is over with a soft glow. Free React code.",
+  "category": "Borders",
+  "categorySlug": "borders",
+  "tags": [
+    "border",
+    "spotlight",
+    "glow",
+    "cursor"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SpotlightBorderGrid from \"@/components/ui/spotlight-border-grid\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spotlight-border-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "items",
+          "description": "Each one has icon, title and text.",
+          "type": "SpotlightItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6958fa07d5cc",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 80
+}

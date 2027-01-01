@@ -1,0 +1,145 @@
+{
+  "slug": "pointer-glow-border",
+  "name": "Pointer Glow Border",
+  "description": "A wrapper that lights up the border of any card on the side nearest the cursor, gliding after the pointer with smooth easing. Free React code.",
+  "category": "Cursor Effects",
+  "categorySlug": "cursor-effects",
+  "tags": [
+    "cursor",
+    "glow",
+    "border",
+    "card",
+    "hover"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import PointerGlowBorder, { GlowFeature, glowIcons } from \"@/components/ui/pointer-glow-border\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/pointer-glow-border.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "PointerGlowBorder",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "spread",
+          "description": "Width of the lit arc in degrees.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "proximity",
+          "description": "How far outside the box (px) the pointer still lights the border.",
+          "type": "number",
+          "default": "64"
+        },
+        {
+          "name": "inactiveZone",
+          "description": "Fraction (0-1) of the box's centre where the glow switches off.",
+          "type": "number",
+          "default": "0.1"
+        },
+        {
+          "name": "borderWidth",
+          "description": "",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "colors",
+          "description": "Colours of the lit arc, from edge to centre.",
+          "type": "string[]",
+          "default": "[\"#dd7bbb\", \"#d79f1e\", \"#5a922c\", \"#4c7894\"]"
+        },
+        {
+          "name": "easing",
+          "description": "0-1. Higher follows the pointer faster.",
+          "type": "number",
+          "default": "0.14"
+        },
+        {
+          "name": "radius",
+          "description": "Corner radius in px, shared by the glow and the content.",
+          "type": "number",
+          "default": "20"
+        },
+        {
+          "name": "restingOpacity",
+          "description": "Glow strength (0-1) while the pointer is away.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "initialAngle",
+          "description": "Where the arc sits before the pointer moves, in degrees (0 = top).",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "disabled",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "contentClassName",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "GlowFeature",
+      "rows": [
+        {
+          "name": "icon",
+          "description": "",
+          "type": "typeof Cpu",
+          "default": "Cpu"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "body",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "441b1d66d15e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 174
+}

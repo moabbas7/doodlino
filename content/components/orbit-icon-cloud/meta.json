@@ -1,0 +1,72 @@
+{
+  "slug": "orbit-icon-cloud",
+  "name": "Orbit Icon Cloud",
+  "description": "Icons spread evenly over a slowly turning 3D sphere. Drag to spin it with momentum; each icon stays grey until you hover it. Free React code.",
+  "category": "Logo Clouds",
+  "categorySlug": "logo-clouds",
+  "tags": [
+    "3d",
+    "sphere",
+    "logos",
+    "integrations"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import OrbitIconCloud from \"@/components/ui/orbit-icon-cloud\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-icon-cloud.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "icons",
+          "description": "Each one has label and icon, and optionally color and href.",
+          "type": "CloudIcon[]",
+          "default": "Required"
+        },
+        {
+          "name": "size",
+          "description": "Diameter in px; shrinks to fit narrow screens.",
+          "type": "number",
+          "default": "360"
+        },
+        {
+          "name": "speed",
+          "description": "Degrees per second when idle.",
+          "type": "number",
+          "default": "12"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Tools we work with\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3a49f6ee3ba6",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 149
+}

@@ -1,0 +1,74 @@
+{
+  "slug": "orbit-shimmer-button",
+  "name": "Orbit Shimmer Button",
+  "description": "A pill button with a thin streak of light that keeps travelling around its border. Free React code.",
+  "category": "Buttons",
+  "categorySlug": "buttons",
+  "tags": [
+    "button",
+    "shimmer",
+    "glow",
+    "border",
+    "cta"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import OrbitShimmerButton from \"@/components/ui/orbit-shimmer-button\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-shimmer-button.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "shimmerColor",
+          "description": "Colour of the light that runs around the edge.",
+          "type": "string",
+          "default": "\"#ffffff\""
+        },
+        {
+          "name": "background",
+          "description": "Fill colour of the button.",
+          "type": "string",
+          "default": "\"#0a0a0a\""
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one lap of the light.",
+          "type": "number",
+          "default": "2.8"
+        },
+        {
+          "name": "edge",
+          "description": "Width of the lit edge in pixels.",
+          "type": "number",
+          "default": "1.5"
+        }
+      ],
+      "note": "It also takes the usual HTML attributes, such as id and onClick."
+    }
+  ],
+  "credits": [],
+  "sourceHash": "749ed1e56e09",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 65
+}

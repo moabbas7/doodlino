@@ -1,0 +1,75 @@
+{
+  "slug": "sun-arc-clock",
+  "name": "Sun Arc Clock",
+  "description": "The time in a place, told by its sun: the real path of the sun there today, under a sky with the colour it should have now.",
+  "category": "Clocks",
+  "categorySlug": "clocks",
+  "tags": [
+    "clock",
+    "sunrise",
+    "sunset"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import SunArcClock from \"@/components/ui/sun-arc-clock\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/sun-arc-clock.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "place",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "timeZone",
+          "description": "\"Europe/Lisbon\".",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "latitude",
+          "description": "",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "longitude",
+          "description": "",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "hour12",
+          "description": "24 hour clock or am and pm.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ec43b9910388",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 134
+}

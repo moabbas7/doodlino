@@ -1,0 +1,80 @@
+{
+  "slug": "spotlight-reorder-list",
+  "name": "Spotlight Reorder List",
+  "description": "A portfolio project list that dims the other rows on hover and floats a spring-following image preview. Free React code.",
+  "category": "Lists",
+  "categorySlug": "lists",
+  "tags": [
+    "list",
+    "reorder",
+    "drag-and-drop",
+    "portfolio",
+    "hover"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SpotlightReorderList from \"@/components/ui/spotlight-reorder-list\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spotlight-reorder-list.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "heading",
+          "description": "",
+          "type": "string",
+          "default": "\"Selected work\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Portfolio · 2023 to 2025\""
+        },
+        {
+          "name": "items",
+          "description": "Each one has id, title, client, discipline, year and image.",
+          "type": "SpotlightItem[]",
+          "default": "Built in"
+        },
+        {
+          "name": "onReorder",
+          "description": "Called with the new order after every drag or keyboard move.",
+          "type": "(items: SpotlightItem[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "onOpen",
+          "description": "Called when a row's open button is pressed.",
+          "type": "(item: SpotlightItem) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a5465c132602",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 297
+}

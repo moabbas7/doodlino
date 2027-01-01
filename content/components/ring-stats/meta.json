@@ -1,0 +1,52 @@
+{
+  "slug": "ring-stats",
+  "name": "Ring Stats",
+  "description": "Stat cards with glowing progress rings that fill and numbers that count up, staggered, the first time they scroll into view.",
+  "category": "Stats",
+  "categorySlug": "stats",
+  "tags": [
+    "stats",
+    "metrics"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import RingStats from \"@/components/ui/ring-stats\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/ring-stats.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "stats",
+          "description": "Each one has label and percent, and optionally value, suffix, caption and color.",
+          "type": "RingStat[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1a316b1998b0",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 85
+}

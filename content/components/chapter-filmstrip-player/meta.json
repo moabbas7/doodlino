@@ -1,0 +1,92 @@
+{
+  "slug": "chapter-filmstrip-player",
+  "name": "Chapter Filmstrip Player",
+  "description": "A video thumbnail that becomes the player, with a seek bar cut into chapters and a small picture of the moment you point at.",
+  "category": "Media Players",
+  "categorySlug": "media-players",
+  "tags": [
+    "video",
+    "player",
+    "thumbnail",
+    "chapters",
+    "seek"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ChapterFilmstripPlayer from \"@/components/ui/chapter-filmstrip-player\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/chapter-filmstrip-player.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "src",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "poster",
+          "description": "A picture for the thumbnail. Without one, the frame at `posterAt` is used.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "posterAt",
+          "description": "Second of the film whose frame serves as the thumbnail.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "chapters",
+          "description": "Each one has at and label.",
+          "type": "VideoChapter[]",
+          "default": "None"
+        },
+        {
+          "name": "duration",
+          "description": "Length in seconds, shown until the file itself has told it.",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2d92698eaee4",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 218
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "fanned-photo-testimonials",
+  "name": "Fanned Photo Testimonials",
+  "description": "Customer quotes beside a fan of portrait photos that swing into place; the quote fades in word by word and autoplay pauses on hover. Free React code.",
+  "category": "Testimonials",
+  "categorySlug": "testimonials",
+  "tags": [
+    "testimonials",
+    "reviews",
+    "quotes",
+    "carousel"
+  ],
+  "added": "2026-12-22",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FannedPhotoTestimonials from \"@/components/ui/fanned-photo-testimonials\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/fanned-photo-testimonials.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "testimonials",
+          "description": "Each one has quote, name, role and avatar, and optionally rating.",
+          "type": "FannedTestimonial[]",
+          "default": "Required"
+        },
+        {
+          "name": "autoplay",
+          "description": "Seconds between slides; 0 turns autoplay off.",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "18e7c80eea42",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 129
+}

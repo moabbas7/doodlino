@@ -1,0 +1,65 @@
+{
+  "slug": "dropzone-upload",
+  "name": "Dropzone Upload",
+  "description": "Drag-and-drop file upload with size checks and per-file progress bars. Plug in your own upload function. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "File Uploads",
+  "categorySlug": "file-uploads",
+  "tags": [
+    "upload",
+    "dropzone",
+    "files"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import DropzoneUpload from \"@/components/ui/dropzone-upload\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dropzone-upload.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "accept",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "maxSizeMb",
+          "description": "",
+          "type": "number",
+          "default": "10"
+        },
+        {
+          "name": "upload",
+          "description": "",
+          "type": "(file: File, onProgress: (pct: number) => void) => Promise<void>",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4f7e15f05e2c",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 152
+}

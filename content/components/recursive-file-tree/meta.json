@@ -1,0 +1,73 @@
+{
+  "slug": "recursive-file-tree",
+  "name": "Recursive File Tree",
+  "description": "A file tree of any depth rendered recursively, with icons by file type, animated folders and the full tree keyboard model. Free React code.",
+  "category": "File Trees",
+  "categorySlug": "file-trees",
+  "tags": [
+    "explorer",
+    "folders",
+    "keyboard",
+    "developer"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import RecursiveFileTree from \"@/components/ui/recursive-file-tree\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/recursive-file-tree.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tree",
+          "description": "Each one has name, and optionally children.",
+          "type": "FsNode[]",
+          "default": "Required"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Paths (\"src/app\") opened at first.",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(path: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Files\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "60a2db250364",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 156
+}

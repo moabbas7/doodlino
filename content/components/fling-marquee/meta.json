@@ -1,0 +1,78 @@
+{
+  "slug": "fling-marquee",
+  "name": "Fling Marquee",
+  "description": "An endless row you can grab and throw: it races off, leans into the turn and settles back to its own pace. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Marquees",
+  "categorySlug": "marquees",
+  "tags": [
+    "marquee",
+    "drag",
+    "inertia",
+    "swatches"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import FlingMarquee from \"@/components/ui/fling-marquee\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/fling-marquee.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "What goes inside.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "What the row holds, for screen readers.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "speed",
+          "description": "Pixels per second when nobody touches it. Below zero it runs to the right.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "gap",
+          "description": "Space between two items, in pixels.",
+          "type": "number",
+          "default": "16"
+        },
+        {
+          "name": "lean",
+          "description": "How far the items lean over at full speed, in degrees.",
+          "type": "number",
+          "default": "9"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8115a320efb5",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 117
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "toggle-theme-footer",
+  "name": "Toggle Theme Footer",
+  "description": "A site footer with a brand slot, newsletter signup, link columns, social icons and a sliding light and dark theme switch. Free React code.",
+  "category": "Footers",
+  "categorySlug": "footers",
+  "tags": [
+    "footer",
+    "theme-toggle",
+    "newsletter",
+    "dark-mode",
+    "links"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ToggleThemeFooter from \"@/components/ui/toggle-theme-footer\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/toggle-theme-footer.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "Brand slot: logo or wordmark.",
+          "type": "ReactNode",
+          "default": "Built in"
+        },
+        {
+          "name": "tagline",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "columns",
+          "description": "Each one has title and links.",
+          "type": "FooterLinkColumn[]",
+          "default": "Built in"
+        },
+        {
+          "name": "socials",
+          "description": "Each one has label, href and icon.",
+          "type": "FooterSocial[]",
+          "default": "Built in"
+        },
+        {
+          "name": "newsletter",
+          "description": "Hide the newsletter form by passing false.",
+          "type": "{ title: string; description: string; placeholder?: string; cta?: string } | false",
+          "default": "Built in"
+        },
+        {
+          "name": "onSubscribe",
+          "description": "",
+          "type": "(email: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "copyright",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "legal",
+          "description": "",
+          "type": "{ label: string; href: string }[]",
+          "default": "Built in"
+        },
+        {
+          "name": "theme",
+          "description": "Controlled theme. When omitted the footer toggles the \"dark\" class on <html>.",
+          "type": "\"light\" | \"dark\"",
+          "default": "None"
+        },
+        {
+          "name": "onThemeChange",
+          "description": "",
+          "type": "(theme: \"light\" | \"dark\") => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b292ee833284",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 300
+}

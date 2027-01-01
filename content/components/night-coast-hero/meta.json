@@ -1,0 +1,91 @@
+{
+  "slug": "night-coast-hero",
+  "name": "Night Coast Hero",
+  "description": "A cinematic travel hero on a real night-harbour photo with a slow drift, a stacked headline, coordinates and a glass booking bar. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "travel",
+    "cinematic",
+    "photo",
+    "booking"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import NightCoastHero from \"@/components/ui/night-coast-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/night-coast-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Marea Charters\""
+        },
+        {
+          "name": "lines",
+          "description": "Headline, one entry per line.",
+          "type": "string[]",
+          "default": "[\"Sail into\", \"the night\", \"coast\"]"
+        },
+        {
+          "name": "season",
+          "description": "",
+          "type": "string",
+          "default": "\"’27\""
+        },
+        {
+          "name": "place",
+          "description": "",
+          "type": "string",
+          "default": "\"Vernazza, Cinque Terre\""
+        },
+        {
+          "name": "coords",
+          "description": "",
+          "type": "string",
+          "default": "\"44.13° N · 9.68° E\""
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onSearch",
+          "description": "",
+          "type": "(query: { month: string; guests: string }) => void",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "52e02d0a0804",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 111
+}

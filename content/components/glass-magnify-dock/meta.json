@@ -1,0 +1,68 @@
+{
+  "slug": "glass-magnify-dock",
+  "name": "Glass Magnify Dock",
+  "description": "A frosted-glass app dock whose icons swell toward the pointer on springs, with a label above each on hover or keyboard focus. Free React code.",
+  "category": "Docks",
+  "categorySlug": "docks",
+  "tags": [
+    "dock",
+    "glass",
+    "magnify",
+    "apps",
+    "navigation"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlassMagnifyDock from \"@/components/ui/glass-magnify-dock\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/glass-magnify-dock.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "apps",
+          "description": "Each one has id, label and icon, and optionally href, onClick and active.",
+          "type": "DockApp[]",
+          "default": "Required"
+        },
+        {
+          "name": "size",
+          "description": "Resting icon size in px.",
+          "type": "number",
+          "default": "44"
+        },
+        {
+          "name": "magnified",
+          "description": "Size under the pointer in px.",
+          "type": "number",
+          "default": "72"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "aefd48a9b0fe",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 81
+}

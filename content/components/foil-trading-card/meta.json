@@ -1,0 +1,91 @@
+{
+  "slug": "foil-trading-card",
+  "name": "Foil Trading Card",
+  "description": "A collector's card with rainbow foil that travels with the light. It leans towards the pointer and turns over on a press.",
+  "category": "Cards",
+  "categorySlug": "cards",
+  "tags": [
+    "card",
+    "tilt",
+    "holographic",
+    "flip",
+    "3d"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import FoilTradingCard from \"@/components/ui/foil-trading-card\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/foil-trading-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "art",
+          "description": "The picture. The foil shines on it.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "number",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "line",
+          "description": "Under the name.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "back",
+          "description": "The other side.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "color",
+          "description": "Colour of the frame and the back.",
+          "type": "string",
+          "default": "\"#23395d\""
+        },
+        {
+          "name": "tilt",
+          "description": "Degrees it leans at the edge.",
+          "type": "number",
+          "default": "14"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3773071e4465",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 93
+}

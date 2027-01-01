@@ -1,0 +1,85 @@
+{
+  "slug": "scribble-circle-text",
+  "name": "Scribble Circle Text",
+  "description": "A heading where one phrase gets circled by a hand-drawn pen stroke when it scrolls into view. Pen colour and drawing speed are props. Free React code.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "handwriting",
+    "svg",
+    "highlight",
+    "heading"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ScribbleCircleText from \"@/components/ui/scribble-circle-text\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/scribble-circle-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "before",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "highlight",
+          "description": "The words that get circled by hand.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "after",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "color",
+          "description": "Colour of the pen stroke.",
+          "type": "string",
+          "default": "\"#ef4444\""
+        },
+        {
+          "name": "duration",
+          "description": "Seconds the stroke takes to draw.",
+          "type": "number",
+          "default": "1.4"
+        },
+        {
+          "name": "as",
+          "description": "",
+          "type": "\"h1\" | \"h2\" | \"h3\" | \"p\"",
+          "default": "\"h2\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "7ae087fc6b91",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 50
+}

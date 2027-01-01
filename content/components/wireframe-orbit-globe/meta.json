@@ -1,0 +1,87 @@
+{
+  "slug": "wireframe-orbit-globe",
+  "name": "Wireframe Orbit Globe",
+  "description": "A three.js globe made of a fine latitude and longitude wireframe with dotted continents and glowing city markers. Free React code.",
+  "category": "3D",
+  "categorySlug": "3d",
+  "tags": [
+    "globe",
+    "3d",
+    "three",
+    "wireframe",
+    "map",
+    "interactive"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "WebGL",
+  "dependencies": [
+    "three",
+    "lucide-react"
+  ],
+  "importLine": "import WireframeOrbitGlobe from \"@/components/ui/wireframe-orbit-globe\";",
+  "install": "npm i three lucide-react",
+  "files": [
+    {
+      "path": "components/ui/wireframe-orbit-globe.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "markers",
+          "description": "Each one has lat, lon and label.",
+          "type": "OrbitGlobeMarker[]",
+          "default": "Built in"
+        },
+        {
+          "name": "color",
+          "description": "CSS color for the wireframe and land dots. Defaults to the theme foreground.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "markerColor",
+          "description": "CSS color for markers. Defaults to the theme's --chart-3 token.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "autoRotateSpeed",
+          "description": "Idle spin in degrees per second. 0 turns it off.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "showControls",
+          "description": "Show the zoom and reset buttons.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "aria-label",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d448e87cc961",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 385
+}

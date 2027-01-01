@@ -1,0 +1,87 @@
+{
+  "slug": "auto-grow-textarea",
+  "name": "Auto-Grow Textarea",
+  "description": "A textarea that grows with its content and shows a character-count ring that warns near the limit. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "textarea",
+    "autosize",
+    "input"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import AutoGrowTextarea from \"@/components/ui/auto-grow-textarea\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/auto-grow-textarea.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Message\""
+        },
+        {
+          "name": "maxLength",
+          "description": "",
+          "type": "number",
+          "default": "280"
+        },
+        {
+          "name": "minRows",
+          "description": "",
+          "type": "number",
+          "default": "3"
+        },
+        {
+          "name": "maxRows",
+          "description": "",
+          "type": "number",
+          "default": "10"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Write something…\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8a57ae9d4aa9",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 92
+}

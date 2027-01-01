@@ -1,0 +1,56 @@
+{
+  "slug": "launchpad-saas-landing",
+  "name": "Launchpad SaaS Landing",
+  "description": "A full SaaS landing page with sticky header, animated hero, logo cloud, feature grid, stats and call to action, all set in one config object. Free React code.",
+  "category": "Pages",
+  "categorySlug": "pages",
+  "tags": [
+    "landing",
+    "saas",
+    "template",
+    "hero",
+    "page"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LaunchpadSaasLanding from \"@/components/ui/launchpad-saas-landing\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/launchpad-saas-landing.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "config",
+          "description": "",
+          "type": "Partial<LaunchpadSaasLandingConfig>",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e369cadd0c02",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 451
+}

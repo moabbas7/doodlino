@@ -1,0 +1,97 @@
+{
+  "slug": "copy-field-kit",
+  "name": "Copy Field Kit",
+  "description": "A useCopy hook with ready-made parts: copy fields, hidden keys and paint chips that hand you their colour code.",
+  "category": "Utilities",
+  "categorySlug": "utilities",
+  "tags": [
+    "copy",
+    "clipboard",
+    "hook",
+    "colour"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import CopyField, { CopySwatch } from \"@/components/ui/copy-field-kit\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/copy-field-kit.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "CopyField",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "What lands on the clipboard.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "secret",
+          "description": "Hides the middle of the value until the eye is pressed. The copy is always complete.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "prefix",
+          "description": "Drawn in front of the value, e.g. \"$\" or an icon.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "component": "CopySwatch",
+      "rows": [
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "color",
+          "description": "Hex colour, also what is copied.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "ink",
+          "description": "Text colour that reads on it.",
+          "type": "string",
+          "default": "\"#fff\""
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a87f0ba7ee38",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 140
+}

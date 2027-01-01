@@ -1,0 +1,84 @@
+{
+  "slug": "tag-input",
+  "name": "Tag Input",
+  "description": "Type and press Enter or comma to add tags, with suggestions, a limit and Backspace to remove. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "tags",
+    "chips",
+    "multi",
+    "input"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import TagInput from \"@/components/ui/tag-input\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/tag-input.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "",
+          "type": "string[]",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(tags: string[]) => void",
+          "default": "Required"
+        },
+        {
+          "name": "suggestions",
+          "description": "",
+          "type": "string[]",
+          "default": "None"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Add a tag…\""
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "10"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Tags\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "1674a0d7683e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 91
+}

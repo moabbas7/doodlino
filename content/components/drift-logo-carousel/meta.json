@@ -1,0 +1,86 @@
+{
+  "slug": "drift-logo-carousel",
+  "name": "Drift Logo Carousel",
+  "description": "Pages of customer wordmarks that drift in with a staggered blur. It has arrows, dots, swipe, arrow-key control and autoplay that pauses. Free React code.",
+  "category": "Carousels",
+  "categorySlug": "carousels",
+  "tags": [
+    "carousel",
+    "logos",
+    "slider",
+    "autoplay",
+    "social-proof"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DriftLogoCarousel from \"@/components/ui/drift-logo-carousel\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/drift-logo-carousel.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "logos",
+          "description": "Each one has name and icon.",
+          "type": "CarouselLogo[]",
+          "default": "Built in"
+        },
+        {
+          "name": "perSlide",
+          "description": "Logos per slide.",
+          "type": "number",
+          "default": "6"
+        },
+        {
+          "name": "autoplay",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "interval",
+          "description": "Time per slide in ms.",
+          "type": "number",
+          "default": "3600"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9c0c722ae053",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 227
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "rail-collapse-sidebar",
+  "name": "Rail Collapse Sidebar",
+  "description": "An app sidebar built from an array of grouped links. On desktop it springs between a full menu and a slim icon rail. Free React code.",
+  "category": "Sidebars",
+  "categorySlug": "sidebars",
+  "tags": [
+    "sidebar",
+    "navigation",
+    "collapsible",
+    "drawer"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import RailCollapseSidebar from \"@/components/ui/rail-collapse-sidebar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/rail-collapse-sidebar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "groups",
+          "description": "Each one has items, and optionally title.",
+          "type": "SidebarNavGroup[]",
+          "default": "Required"
+        },
+        {
+          "name": "brand",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "footer",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "defaultCollapsed",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onNavigate",
+          "description": "",
+          "type": "(href: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "children",
+          "description": "The page next to the sidebar.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "547b3899670a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 165
+}

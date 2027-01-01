@@ -1,0 +1,98 @@
+{
+  "slug": "midnight-grid-hero",
+  "name": "Midnight Grid Hero",
+  "description": "A dark hero with a fading line grid, a soft violet glow, a badge, gradient headline, two buttons and a framed product picture. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "dark",
+    "grid",
+    "landing",
+    "saas"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import MidnightGridHero from \"@/components/ui/midnight-grid-hero\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/midnight-grid-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "badge",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "Headline; `highlight` is drawn in the gradient.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "highlight",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "primary",
+          "description": "It has label and href.",
+          "type": "HeroLink",
+          "default": "Required"
+        },
+        {
+          "name": "secondary",
+          "description": "It has label and href.",
+          "type": "HeroLink",
+          "default": "None"
+        },
+        {
+          "name": "image",
+          "description": "Optional picture shown in a framed window under the copy.",
+          "type": "{ src: string; alt: string }",
+          "default": "None"
+        },
+        {
+          "name": "footnote",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "229d9e69a2ce",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 95
+}

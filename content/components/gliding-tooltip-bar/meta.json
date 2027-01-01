@@ -1,0 +1,80 @@
+{
+  "slug": "gliding-tooltip-bar",
+  "name": "Gliding Tooltip Bar",
+  "description": "A toolbar with a single tooltip that slides from icon to icon and stretches to fit each name and shortcut. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Tooltips",
+  "categorySlug": "tooltips",
+  "tags": [
+    "tooltip",
+    "toolbar",
+    "shortcut",
+    "hover",
+    "icons"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlidingTooltipBar from \"@/components/ui/gliding-tooltip-bar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/gliding-tooltip-bar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tools",
+          "description": "Each one has id, label and icon, and optionally keys and divider.",
+          "type": "TooltipTool[]",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "Name of the toolbar for screen readers.",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(id: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6ed2e87282e8",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 162
+}

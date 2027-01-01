@@ -1,0 +1,87 @@
+{
+  "slug": "glow-pill-navbar",
+  "name": "Glow Pill Navbar",
+  "description": "A floating pill navbar whose active link carries a glowing tube-light indicator that springs between items. Free React code.",
+  "category": "Navigation",
+  "categorySlug": "navigation",
+  "tags": [
+    "navbar",
+    "navigation",
+    "header",
+    "glow",
+    "animated",
+    "mobile-menu"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GlowPillNavbar from \"@/components/ui/glow-pill-navbar\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/glow-pill-navbar.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "logo",
+          "description": "Logo slot.",
+          "type": "ReactNode",
+          "default": "Built in"
+        },
+        {
+          "name": "links",
+          "description": "Each one has label and href.",
+          "type": "GlowNavLink[]",
+          "default": "Built in"
+        },
+        {
+          "name": "defaultActive",
+          "description": "Label of the link that starts active. Defaults to the first link.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "cta",
+          "description": "",
+          "type": "{ label: string; href: string } | false",
+          "default": "{ label: \"Start free\", href: \"#signup\" }"
+        },
+        {
+          "name": "onNavigate",
+          "description": "",
+          "type": "(link: GlowNavLink) => void",
+          "default": "None"
+        },
+        {
+          "name": "sticky",
+          "description": "Stick to the top of the viewport.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5d352c89bd78",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 254
+}

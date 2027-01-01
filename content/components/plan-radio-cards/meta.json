@@ -1,0 +1,70 @@
+{
+  "slug": "plan-radio-cards",
+  "name": "Plan Radio Cards",
+  "description": "Plan options as selectable cards with a growing radio dot, price and an optional badge. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Radio Groups",
+  "categorySlug": "radio-groups",
+  "tags": [
+    "radio",
+    "cards",
+    "plans",
+    "choice"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import PlanRadioCards from \"@/components/ui/plan-radio-cards\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/plan-radio-cards.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "options",
+          "description": "Each one has value, name, price and description, and optionally badge.",
+          "type": "PlanOption[]",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(value: string) => void",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Choose a plan\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8b2f70b45792",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 72
+}

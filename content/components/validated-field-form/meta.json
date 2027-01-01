@@ -1,0 +1,86 @@
+{
+  "slug": "validated-field-form",
+  "name": "Validated Field Form",
+  "description": "Accessible form field primitives wired with ids and ARIA, plus a ready sign-up form with inline validation, errors and a loading state. Free React code.",
+  "category": "Forms",
+  "categorySlug": "forms",
+  "tags": [
+    "form",
+    "field",
+    "validation",
+    "signup",
+    "accessible"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ValidatedFieldForm from \"@/components/ui/validated-field-form\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/validated-field-form.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Create your workspace\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "\"Free for 14 days. No credit card required.\""
+        },
+        {
+          "name": "submitLabel",
+          "description": "",
+          "type": "string",
+          "default": "\"Create workspace\""
+        },
+        {
+          "name": "domainPrefix",
+          "description": "Domain shown before the workspace name.",
+          "type": "string",
+          "default": "\"app.example.com/\""
+        },
+        {
+          "name": "teamSizes",
+          "description": "",
+          "type": "string[]",
+          "default": "[\"Just me\", \"2–10\", \"11–50\", \"51+\"]"
+        },
+        {
+          "name": "onSubmit",
+          "description": "Called with valid values. Return a promise to show the loading state while it runs.",
+          "type": "(values: SignupValues) => void | Promise<void>",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "762e6e507e07",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 387
+}

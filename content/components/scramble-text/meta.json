@@ -1,0 +1,64 @@
+{
+  "slug": "scramble-text",
+  "name": "Scramble Text",
+  "description": "Text that decodes from random glyphs into the real words, and scrambles again on hover. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Texts",
+  "categorySlug": "texts",
+  "tags": [
+    "text",
+    "scramble",
+    "decode",
+    "hacker"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import ScrambleText from \"@/components/ui/scramble-text\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/scramble-text.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "speed",
+          "description": "Milliseconds between frames.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "scrambleOnHover",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b8fe4f92bb37",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 61
+}

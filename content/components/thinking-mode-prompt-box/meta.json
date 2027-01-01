@@ -1,0 +1,87 @@
+{
+  "slug": "thinking-mode-prompt-box",
+  "name": "Thinking Mode Prompt Box",
+  "description": "An AI chat input with an auto-growing textarea, Search, Think and Canvas mode toggles, a model picker and file attachments. Free React code.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "ai",
+    "chat",
+    "prompt",
+    "input",
+    "streaming",
+    "textarea"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ThinkingModePromptBox from \"@/components/ui/thinking-mode-prompt-box\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/thinking-mode-prompt-box.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "initialMessages",
+          "description": "Messages shown above the input when the box first renders. Each one has id, role and text, and optionally mode and files.",
+          "type": "ChatMessage[]",
+          "default": "Built in"
+        },
+        {
+          "name": "models",
+          "description": "Each one has id, name and note.",
+          "type": "PromptModel[]",
+          "default": "Built in"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onSend",
+          "description": "Called on every send. Return a string to stream it back as the reply.",
+          "type": "(payload: PromptPayload) => string | void | Promise<string | void>",
+          "default": "None"
+        },
+        {
+          "name": "fallbackReply",
+          "description": "Fallback reply used when onSend returns nothing.",
+          "type": "(payload: PromptPayload) => string",
+          "default": "defaultReply"
+        },
+        {
+          "name": "inputOnly",
+          "description": "Hide the conversation and show the input only.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "a341a73a5220",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 592
+}

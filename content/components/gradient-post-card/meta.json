@@ -1,0 +1,86 @@
+{
+  "slug": "gradient-post-card",
+  "name": "Gradient Post Card",
+  "description": "A social media post card in a glowing gradient frame, with author details, highlighted hashtags and like, repost and bookmark buttons. Free React code.",
+  "category": "App Screens",
+  "categorySlug": "app-screens",
+  "tags": [
+    "social",
+    "post",
+    "card",
+    "gradient",
+    "feed"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GradientPostCard from \"@/components/ui/gradient-post-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/gradient-post-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "post",
+          "description": "It has author, handle, avatar, content, timestamp, replies, reposts and likes, and optionally verified, image and views.",
+          "type": "GradientPost",
+          "default": "Built in"
+        },
+        {
+          "name": "gradient",
+          "description": "Two or three CSS colours for the gradient frame.",
+          "type": "string[]",
+          "default": "[\"#f472b6\", \"#a78bfa\", \"#38bdf8\"]"
+        },
+        {
+          "name": "defaultLiked",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "defaultReposted",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "defaultBookmarked",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onAction",
+          "description": "",
+          "type": "(action: PostAction, active?: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5e9c18479030",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 215
+}

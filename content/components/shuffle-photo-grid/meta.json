@@ -1,0 +1,65 @@
+{
+  "slug": "shuffle-photo-grid",
+  "name": "Shuffle Photo Grid",
+  "description": "A 4×4 grid of photos that reshuffles every few seconds, each tile gliding to its new place on a spring. Free React code.",
+  "category": "Effects",
+  "categorySlug": "effects",
+  "tags": [
+    "grid",
+    "shuffle",
+    "photos"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ShufflePhotoGrid from \"@/components/ui/shuffle-photo-grid\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/shuffle-photo-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "tiles",
+          "description": "Each one has id, src and alt.",
+          "type": "ShuffleTile[]",
+          "default": "Required"
+        },
+        {
+          "name": "every",
+          "description": "Seconds between shuffles.",
+          "type": "number",
+          "default": "3"
+        },
+        {
+          "name": "children",
+          "description": "Copy shown beside the grid.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2f818de6e937",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 59
+}

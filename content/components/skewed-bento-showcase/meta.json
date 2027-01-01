@@ -1,0 +1,67 @@
+{
+  "slug": "skewed-bento-showcase",
+  "name": "Skewed Bento Showcase",
+  "description": "A bento grid of feature tiles with mixed spans, each with a visual header, title and description that tilts gently on hover. Free React code.",
+  "category": "Bento Grids",
+  "categorySlug": "bento-grids",
+  "tags": [
+    "bento",
+    "grid",
+    "features",
+    "cards",
+    "layout"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SkewedBentoShowcase from \"@/components/ui/skewed-bento-showcase\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/skewed-bento-showcase.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Everything your team needs\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "tiles",
+          "description": "Each one has title and description, and optionally header, icon, href and className.",
+          "type": "BentoTile[]",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e2549c8e9205",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 155
+}

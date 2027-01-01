@@ -1,0 +1,80 @@
+{
+  "slug": "split-faq-accordion",
+  "name": "Split FAQ Accordion",
+  "description": "An FAQ section with the heading and intro on the left and an accordion on the right. Free React code.",
+  "category": "FAQs",
+  "categorySlug": "faqs",
+  "tags": [
+    "faq",
+    "accordion",
+    "questions",
+    "support",
+    "section"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SplitFaqAccordion from \"@/components/ui/split-faq-accordion\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/split-faq-accordion.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Frequently asked questions\""
+        },
+        {
+          "name": "intro",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "items",
+          "description": "Each one has question and answer.",
+          "type": "FaqEntry[]",
+          "default": "Required"
+        },
+        {
+          "name": "multiple",
+          "description": "Allow more than one answer open at a time.",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "Index opened at first; -1 for none.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "08cd55d89c09",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 99
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "exploded-layers-landing",
+  "name": "Exploded Layers Landing",
+  "description": "A product page whose product comes apart while you scroll: every layer lifts off and says what it is there for.",
+  "category": "Pages",
+  "categorySlug": "pages",
+  "tags": [
+    "product",
+    "3d",
+    "scroll",
+    "isometric"
+  ],
+  "added": "2026-12-24",
+  "isNew": true,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import ExplodedLayersLanding from \"@/components/ui/exploded-layers-landing\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/exploded-layers-landing.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "links",
+          "description": "",
+          "type": "{ label: string; href: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "text",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "action",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "Required"
+        },
+        {
+          "name": "second",
+          "description": "",
+          "type": "{ label: string; href: string }",
+          "default": "None"
+        },
+        {
+          "name": "layers",
+          "description": "From top to bottom. Each one has name, text and color, and optionally height and face.",
+          "type": "ProductLayer[]",
+          "default": "Required"
+        },
+        {
+          "name": "facts",
+          "description": "",
+          "type": "{ value: string; label: string }[]",
+          "default": "Required"
+        },
+        {
+          "name": "closing",
+          "description": "",
+          "type": "{ title: string; text: string }",
+          "default": "Required"
+        },
+        {
+          "name": "footer",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ed30ac4f5e02",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 178
+}

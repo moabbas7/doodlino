@@ -1,0 +1,74 @@
+{
+  "slug": "living-voice-orb",
+  "name": "Living Voice Orb",
+  "description": "The voice of an assistant as a drop of warm glass that ripples with the sound, draws together to think and breathes while it waits. Free React code.",
+  "category": "AI Chats",
+  "categorySlug": "ai-chats",
+  "tags": [
+    "voice",
+    "assistant",
+    "orb",
+    "canvas",
+    "audio"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LivingVoiceOrb from \"@/components/ui/living-voice-orb\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/living-voice-orb.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "state",
+          "description": "",
+          "type": "\"idle\" | \"listening\" | \"thinking\" | \"speaking\"",
+          "default": "\"idle\""
+        },
+        {
+          "name": "level",
+          "description": "Loudness from 0 to 1, or a function that is asked on every frame. Left out, a voice is imitated.",
+          "type": "number | (() => number)",
+          "default": "None"
+        },
+        {
+          "name": "colors",
+          "description": "Three hex colours: the body, the light in it, and the edge.",
+          "type": "[string, string, string]",
+          "default": "[\"#e2502b\", \"#ffc46b\", \"#7a1230\"]"
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "number",
+          "default": "260"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "5f86a5d0a17d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 144
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "prompt-composer-input",
+  "name": "Prompt Composer Input",
+  "description": "A playful AI chat box with a model picker, attachment chips, suggestion prompts and a streamed reply you can stop with Esc. Free React code.",
+  "category": "Games",
+  "categorySlug": "games",
+  "tags": [
+    "ai",
+    "chat",
+    "input",
+    "prompt",
+    "streaming"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import PromptComposerInput from \"@/components/ui/prompt-composer-input\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/prompt-composer-input.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "models",
+          "description": "Each one has id, name and note.",
+          "type": "ComposerModel[]",
+          "default": "Built in"
+        },
+        {
+          "name": "suggestions",
+          "description": "",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Ask anything…\""
+        },
+        {
+          "name": "sampleAttachments",
+          "description": "Attachment chips shown when the paperclip is pressed, in order.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "getReply",
+          "description": "Builds the simulated reply for a prompt.",
+          "type": "(prompt: string, model: ComposerModel) => string",
+          "default": "defaultReply"
+        },
+        {
+          "name": "speed",
+          "description": "Characters revealed per tick while \"streaming\".",
+          "type": "number",
+          "default": "3"
+        },
+        {
+          "name": "maxLength",
+          "description": "",
+          "type": "number",
+          "default": "2000"
+        },
+        {
+          "name": "onSubmit",
+          "description": "",
+          "type": "(prompt: string, model: ComposerModel, attachments: string[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "b504b93fa6a3",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 384
+}

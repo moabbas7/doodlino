@@ -1,0 +1,103 @@
+{
+  "slug": "scroll-portal-hero",
+  "name": "Scroll Portal Hero",
+  "description": "A scroll-driven travel hero: a landscape photo shows through a giant cut-out word, then scrolling zooms through one letter into the scene. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "scroll",
+    "zoom",
+    "mask",
+    "typography"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import ScrollPortalHero from \"@/components/ui/scroll-portal-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/scroll-portal-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Outpost\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Field trips for people who sit at desks\""
+        },
+        {
+          "name": "word",
+          "description": "",
+          "type": "string",
+          "default": "\"OPEN\""
+        },
+        {
+          "name": "portal",
+          "description": "",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "wall",
+          "description": "Colour of the wall the word is cut out of.",
+          "type": "string",
+          "default": "\"#f1ece3\""
+        },
+        {
+          "name": "ink",
+          "description": "Text colour on the wall.",
+          "type": "string",
+          "default": "\"#16130f\""
+        },
+        {
+          "name": "scene",
+          "description": "Any CSS background for the world behind the wall, such as a photo.",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Welcome to the other side.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0b0fa7e80e1a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 151
+}

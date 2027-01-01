@@ -1,0 +1,79 @@
+{
+  "slug": "time-zone-combobox",
+  "name": "Time Zone Combobox",
+  "description": "A searchable city picker that shows each local time, how far it is from yours, and the sky over it right now.",
+  "category": "Command Palettes",
+  "categorySlug": "command-palettes",
+  "tags": [
+    "combobox",
+    "search",
+    "select",
+    "clock"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import TimeZoneCombobox from \"@/components/ui/time-zone-combobox\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/time-zone-combobox.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "cities",
+          "description": "Each one has name, country and zone.",
+          "type": "City[]",
+          "default": "Required"
+        },
+        {
+          "name": "value",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "onValueChange",
+          "description": "",
+          "type": "(zone: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "205972f7eb1b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 224
+}

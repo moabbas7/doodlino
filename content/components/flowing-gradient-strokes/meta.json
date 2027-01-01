@@ -1,0 +1,79 @@
+{
+  "slug": "flowing-gradient-strokes",
+  "name": "Flowing Gradient Strokes",
+  "description": "A full-bleed SVG background where soft colour glows drift while gradient lines draw themselves in and flow across the screen. Free React code.",
+  "category": "SVG Animations",
+  "categorySlug": "svg-animations",
+  "tags": [
+    "svg",
+    "gradient",
+    "background",
+    "lines",
+    "animation"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import FlowingGradientStrokes from \"@/components/ui/flowing-gradient-strokes\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/flowing-gradient-strokes.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "colors",
+          "description": "Colours the strokes and glows blend through. Any CSS colour, theme variables work too.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "duration",
+          "description": "Seconds for one stroke to draw itself in.",
+          "type": "number",
+          "default": "4"
+        },
+        {
+          "name": "lines",
+          "description": "Number of flowing lines.",
+          "type": "number",
+          "default": "9"
+        },
+        {
+          "name": "strokeWidth",
+          "description": "Stroke width in viewBox units.",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "children",
+          "description": "Content laid over the background.",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "77f3141bf320",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 126
+}

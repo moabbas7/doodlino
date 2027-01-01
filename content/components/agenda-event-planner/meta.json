@@ -1,0 +1,98 @@
+{
+  "slug": "agenda-event-planner",
+  "name": "Agenda Event Planner",
+  "description": "A month calendar with category filters and a day panel for browsing, booking, adding and removing events. Free React code.",
+  "category": "Industry Blocks",
+  "categorySlug": "industry-blocks",
+  "tags": [
+    "calendar",
+    "events",
+    "booking",
+    "scheduler",
+    "dashboard"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import AgendaEventPlanner from \"@/components/ui/agenda-event-planner\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/agenda-event-planner.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "events",
+          "description": "Each one has id, title, date, start, end, location, category, price, attendees and capacity.",
+          "type": "PlannerEvent[]",
+          "default": "Built in"
+        },
+        {
+          "name": "today",
+          "description": "The date treated as \"today\", YYYY-MM-DD. Kept as a prop so server and client render the same.",
+          "type": "string",
+          "default": "\"2026-03-12\""
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"USD\""
+        },
+        {
+          "name": "locale",
+          "description": "",
+          "type": "string",
+          "default": "\"en-US\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Events\""
+        },
+        {
+          "name": "onRegister",
+          "description": "",
+          "type": "(event: PlannerEvent) => void",
+          "default": "None"
+        },
+        {
+          "name": "onCreate",
+          "description": "",
+          "type": "(event: PlannerEvent) => void",
+          "default": "None"
+        },
+        {
+          "name": "onDelete",
+          "description": "",
+          "type": "(event: PlannerEvent) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0aebad7be6ca",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 499
+}

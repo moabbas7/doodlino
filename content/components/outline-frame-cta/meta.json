@@ -1,0 +1,78 @@
+{
+  "slug": "outline-frame-cta",
+  "name": "Outline Frame CTA",
+  "description": "A call to action set inside a thin outlined rectangle with marked corners and a faint grid, like a frame on a drawing board. Free React code.",
+  "category": "CTAs",
+  "categorySlug": "ctas",
+  "tags": [
+    "cta",
+    "section",
+    "frame",
+    "landing"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import OutlineFrameCta from \"@/components/ui/outline-frame-cta\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/outline-frame-cta.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "ReactNode",
+          "default": "None"
+        },
+        {
+          "name": "primary",
+          "description": "It has label and href.",
+          "type": "CtaAction",
+          "default": "Required"
+        },
+        {
+          "name": "secondary",
+          "description": "It has label and href.",
+          "type": "CtaAction",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "e09b7ba00ee1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 55
+}

@@ -1,0 +1,90 @@
+{
+  "slug": "dusk-estate-hero",
+  "name": "Dusk Estate Hero",
+  "description": "A real-estate hero on a dusk photo with a slow push-in, a hotspot that stays pinned to the house at any crop, a listing card. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "photo",
+    "search",
+    "hotspot"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import DuskEstateHero from \"@/components/ui/dusk-estate-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/dusk-estate-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Haus Atelier\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "[string, string]",
+          "default": "[\"Homes that\", \"hold the light.\"]"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "ratio",
+          "description": "Width ÷ height of the photo, so the pin can follow the crop.",
+          "type": "number",
+          "default": "1.286"
+        },
+        {
+          "name": "pin",
+          "description": "Where the pin sits on the photo, in percent [x, y].",
+          "type": "[number, number]",
+          "default": "[56, 52]"
+        },
+        {
+          "name": "listing",
+          "description": "It has name, place, beds, baths, area and price.",
+          "type": "EstateListing",
+          "default": "Built in"
+        },
+        {
+          "name": "onSearch",
+          "description": "",
+          "type": "(query: { place: string; type: string; budget: string }) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "95bd63d44cc6",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 172
+}

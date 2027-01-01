@@ -1,0 +1,80 @@
+{
+  "slug": "setup-steps-card",
+  "name": "Setup Steps Card",
+  "description": "An onboarding card that walks through setup steps. Each step spins a ring loader while it runs, then flips to a check and its result. Free React code.",
+  "category": "App Pages",
+  "categorySlug": "app-pages",
+  "tags": [
+    "onboarding",
+    "steps",
+    "progress",
+    "setup",
+    "loader"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SetupStepsCard from \"@/components/ui/setup-steps-card\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/setup-steps-card.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Setting up your workspace\""
+        },
+        {
+          "name": "steps",
+          "description": "Each one has id, title, working and done.",
+          "type": "SetupStep[]",
+          "default": "Required"
+        },
+        {
+          "name": "current",
+          "description": "Index of the step that is running; steps before it are done. Leave out to run the built-in demo timing.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "stepSeconds",
+          "description": "Seconds per step in demo mode.",
+          "type": "number",
+          "default": "1.8"
+        },
+        {
+          "name": "onComplete",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0069e2f6a33b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 95
+}

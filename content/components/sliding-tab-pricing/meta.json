@@ -1,0 +1,92 @@
+{
+  "slug": "sliding-tab-pricing",
+  "name": "Sliding Tab Pricing",
+  "description": "A pricing section with a sliding monthly and yearly tab, prices that roll to their new value, and cards with a pointer spotlight. Free React code.",
+  "category": "Pricing",
+  "categorySlug": "pricing",
+  "tags": [
+    "pricing",
+    "plans",
+    "tabs",
+    "billing",
+    "saas"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import SlidingTabPricing from \"@/components/ui/sliding-tab-pricing\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/sliding-tab-pricing.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Pricing\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Pick a plan, switch whenever you like\""
+        },
+        {
+          "name": "subtitle",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "plans",
+          "description": "Each one has name, description, monthly, yearly, features and cta, and optionally missing, highlighted and note.",
+          "type": "TabPricingPlan[]",
+          "default": "Built in"
+        },
+        {
+          "name": "currency",
+          "description": "",
+          "type": "string",
+          "default": "\"$\""
+        },
+        {
+          "name": "defaultBilling",
+          "description": "",
+          "type": "\"monthly\" | \"yearly\"",
+          "default": "\"monthly\""
+        },
+        {
+          "name": "onSelect",
+          "description": "",
+          "type": "(plan: TabPricingPlan, billing: Billing) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "4f3ed9f0cf05",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 331
+}

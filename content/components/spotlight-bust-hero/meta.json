@@ -1,0 +1,103 @@
+{
+  "slug": "spotlight-bust-hero",
+  "name": "Spotlight Bust Hero",
+  "description": "A museum exhibition hero: the room is dark and a soft spotlight follows the pointer across a marble bust, settling back on the face. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "museum",
+    "photo",
+    "spotlight",
+    "mask"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SpotlightBustHero from \"@/components/ui/spotlight-bust-hero\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spotlight-bust-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "brand",
+          "description": "",
+          "type": "string",
+          "default": "\"Galleria Nove\""
+        },
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "\"Exhibition · Room 4, East Wing\""
+        },
+        {
+          "name": "title",
+          "description": "Two lines; the second is set in italics.",
+          "type": "[string, string]",
+          "default": "[\"The weight\", \"of marble\"]"
+        },
+        {
+          "name": "body",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "dates",
+          "description": "",
+          "type": "string",
+          "default": "\"12 March — 30 August 2027\""
+        },
+        {
+          "name": "caption",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "image",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "ratio",
+          "description": "Width ÷ height of the photo.",
+          "type": "number",
+          "default": "1.5"
+        },
+        {
+          "name": "focus",
+          "description": "Where the subject sits on the photo, in percent [x, y]. The light rests there.",
+          "type": "[number, number]",
+          "default": "[30, 42]"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "3fb2f9a47870",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 169
+}

@@ -1,0 +1,110 @@
+{
+  "slug": "delayed-hint-tooltip",
+  "name": "Delayed Hint Tooltip",
+  "description": "A small label that appears next to a button after a short hover delay, or right away on keyboard focus. Free React code.",
+  "category": "Tooltips",
+  "categorySlug": "tooltips",
+  "tags": [
+    "tooltip",
+    "hint",
+    "popover",
+    "accessibility",
+    "hover"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import DelayedHintTooltip from \"@/components/ui/delayed-hint-tooltip\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/delayed-hint-tooltip.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "children",
+          "description": "The element that triggers the tooltip. Should be focusable (a button or link).",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "content",
+          "description": "What the tooltip says.",
+          "type": "ReactNode",
+          "default": "Required"
+        },
+        {
+          "name": "shortcut",
+          "description": "Optional keyboard shortcut shown at the end, e.g. \"⌘S\".",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "side",
+          "description": "",
+          "type": "\"top\" | \"right\" | \"bottom\" | \"left\"",
+          "default": "\"top\""
+        },
+        {
+          "name": "align",
+          "description": "",
+          "type": "\"start\" | \"center\" | \"end\"",
+          "default": "\"center\""
+        },
+        {
+          "name": "delay",
+          "description": "Milliseconds to wait on hover before opening. Focus opens right away.",
+          "type": "number",
+          "default": "400"
+        },
+        {
+          "name": "offset",
+          "description": "Gap between trigger and tooltip in pixels.",
+          "type": "number",
+          "default": "8"
+        },
+        {
+          "name": "arrow",
+          "description": "Show a small arrow pointing to the trigger.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "open",
+          "description": "Controlled open state.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "bd4bbdd1afdb",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 184
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "avatar-stack",
+  "name": "Avatar Stack",
+  "description": "Overlapping avatars that spread on hover, with names in tooltips, online dots and a +N overflow. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Avatars",
+  "categorySlug": "avatars",
+  "tags": [
+    "avatar",
+    "group",
+    "team",
+    "users"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import AvatarStack from \"@/components/ui/avatar-stack\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/avatar-stack.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "people",
+          "description": "Each one has name, and optionally src and online.",
+          "type": "Person[]",
+          "default": "Required"
+        },
+        {
+          "name": "max",
+          "description": "",
+          "type": "number",
+          "default": "5"
+        },
+        {
+          "name": "size",
+          "description": "Avatar size in pixels.",
+          "type": "number",
+          "default": "40"
+        },
+        {
+          "name": "onMoreClick",
+          "description": "",
+          "type": "() => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0ad1551a5b24",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 82
+}

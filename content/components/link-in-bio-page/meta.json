@@ -1,0 +1,97 @@
+{
+  "slug": "link-in-bio-page",
+  "name": "Link in Bio Page",
+  "description": "One phone page for all your links, with a big card for the latest work and colours that wash over the page from your tap.",
+  "category": "App Screens",
+  "categorySlug": "app-screens",
+  "tags": [
+    "profile",
+    "mobile",
+    "social",
+    "theme"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import LinkInBioPage from \"@/components/ui/link-in-bio-page\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/link-in-bio-page.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "name",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "bio",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "avatar",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "cover",
+          "description": "",
+          "type": "{ src: string; alt: string }",
+          "default": "Required"
+        },
+        {
+          "name": "links",
+          "description": "The first one gets the big card. Each one has title and href, and optionally note, image and icon.",
+          "type": "BioLink[]",
+          "default": "Required"
+        },
+        {
+          "name": "contacts",
+          "description": "Small round buttons under the text.",
+          "type": "{ label: string; href: string; icon: ReactNode }[]",
+          "default": "None"
+        },
+        {
+          "name": "moods",
+          "description": "Each one has name, page, ink and card.",
+          "type": "BioMood[]",
+          "default": "Built in"
+        },
+        {
+          "name": "url",
+          "description": "Address that is shared. Defaults to the page people are on.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "ae00d4d0d49a",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 177
+}

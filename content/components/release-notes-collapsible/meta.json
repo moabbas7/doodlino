@@ -1,0 +1,98 @@
+{
+  "slug": "release-notes-collapsible",
+  "name": "Release Notes Collapsible",
+  "description": "A compact release-notes card that keeps the headline changes visible and expands the rest with a smooth height animation. Free React code.",
+  "category": "Widgets",
+  "categorySlug": "widgets",
+  "tags": [
+    "collapsible",
+    "expand",
+    "changelog",
+    "widget",
+    "disclosure"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import ReleaseNotesCollapsible from \"@/components/ui/release-notes-collapsible\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/release-notes-collapsible.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "version",
+          "description": "",
+          "type": "string",
+          "default": "\"v4.2.0\""
+        },
+        {
+          "name": "date",
+          "description": "",
+          "type": "string",
+          "default": "\"March 18, 2026\""
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"What's new in Fernway\""
+        },
+        {
+          "name": "notes",
+          "description": "Each one has kind and title, and optionally detail.",
+          "type": "ReleaseNote[]",
+          "default": "Built in"
+        },
+        {
+          "name": "visibleCount",
+          "description": "How many notes stay visible while collapsed.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "open",
+          "description": "Controlled open state.",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "0f295513c1dd",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 153
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "floating-pills-hero",
+  "name": "Floating Pills Hero",
+  "description": "A full-height landing hero where glassy, colour-tinted pills drop in and drift slowly behind a gradient headline, supporting copy. Free React code.",
+  "category": "Heroes",
+  "categorySlug": "heroes",
+  "tags": [
+    "hero",
+    "landing",
+    "shapes",
+    "gradient",
+    "motion"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import FloatingPillsHero from \"@/components/ui/floating-pills-hero\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/floating-pills-hero.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "badge",
+          "description": "Small label in the pill above the headline.",
+          "type": "string",
+          "default": "\"Kinetic UI 2.0\""
+        },
+        {
+          "name": "title",
+          "description": "First headline line.",
+          "type": "string",
+          "default": "\"Build interfaces\""
+        },
+        {
+          "name": "highlight",
+          "description": "Second headline line, drawn with a soft gradient.",
+          "type": "string",
+          "default": "\"people remember\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "primaryAction",
+          "description": "It has label, and optionally href and onClick.",
+          "type": "HeroAction",
+          "default": "{ label: \"Start for free\", href: \"#\" }"
+        },
+        {
+          "name": "secondaryAction",
+          "description": "It has label, and optionally href and onClick.",
+          "type": "HeroAction",
+          "default": "{ label: \"Browse components\", href: \"#\" }"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8afbf3325f0b",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 219
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "goal-progress-metric",
+  "name": "Goal Progress Metric",
+  "description": "KPI cards that pair a counting-up headline figure with a drawn-in area chart, a trend badge and a progress bar toward the period's goal. Free React code.",
+  "category": "Stats",
+  "categorySlug": "stats",
+  "tags": [
+    "kpi",
+    "stats",
+    "metrics",
+    "chart",
+    "progress",
+    "dashboard"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import GoalProgressMetric from \"@/components/ui/goal-progress-metric\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/goal-progress-metric.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "metrics",
+          "description": "Each one has label, value, target and series, and optionally trend, format, currency and lowerIsBetter.",
+          "type": "GoalMetric[]",
+          "default": "Built in"
+        },
+        {
+          "name": "period",
+          "description": "",
+          "type": "string",
+          "default": "\"This quarter\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "adea932d3d22",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 128
+}

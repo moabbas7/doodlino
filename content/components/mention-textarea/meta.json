@@ -1,0 +1,85 @@
+{
+  "slug": "mention-textarea",
+  "name": "Mention Textarea",
+  "description": "A comment box where @ opens a list right under the cursor. Names stay highlighted and it says who will be told.",
+  "category": "Inputs",
+  "categorySlug": "inputs",
+  "tags": [
+    "textarea",
+    "mention",
+    "comment",
+    "autocomplete",
+    "team"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import MentionTextarea from \"@/components/ui/mention-textarea\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/mention-textarea.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "people",
+          "description": "Each one has handle and name, and optionally role and avatar.",
+          "type": "MentionPerson[]",
+          "default": "Required"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "placeholder",
+          "description": "",
+          "type": "string",
+          "default": "\"Write a comment. Type @ to mention someone\""
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "action",
+          "description": "Text on the send button.",
+          "type": "string",
+          "default": "\"Comment\""
+        },
+        {
+          "name": "onSend",
+          "description": "Gets the text and everybody mentioned in it.",
+          "type": "(text: string, mentioned: MentionPerson[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "930bac51355f",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 202
+}

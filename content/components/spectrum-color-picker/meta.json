@@ -1,0 +1,85 @@
+{
+  "slug": "spectrum-color-picker",
+  "name": "Spectrum Color Picker",
+  "description": "A colour picker with a saturation pad, hue and opacity sliders, an editable hex field, copy and eyedropper buttons and quick swatches. Free React code.",
+  "category": "Editors",
+  "categorySlug": "editors",
+  "tags": [
+    "color-picker",
+    "color",
+    "hex",
+    "picker",
+    "editor"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "lucide-react"
+  ],
+  "importLine": "import SpectrumColorPicker from \"@/components/ui/spectrum-color-picker\";",
+  "install": "npm i lucide-react",
+  "files": [
+    {
+      "path": "components/ui/spectrum-color-picker.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "Controlled colour as hex: #rrggbb, or #rrggbbaa when alpha is below 1.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "defaultValue",
+          "description": "",
+          "type": "string",
+          "default": "\"#6366f1\""
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(hex: string) => void",
+          "default": "None"
+        },
+        {
+          "name": "swatches",
+          "description": "Quick-pick swatches shown under the sliders.",
+          "type": "string[]",
+          "default": "Built in"
+        },
+        {
+          "name": "showAlpha",
+          "description": "",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"Colour\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "312d3909ac16",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 299
+}

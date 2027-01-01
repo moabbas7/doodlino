@@ -1,0 +1,73 @@
+{
+  "slug": "team-portrait-grid",
+  "name": "Team Portrait Grid",
+  "description": "A team section with portraits that come into colour and zoom slightly on hover, plus name, role, a short bio and social links.",
+  "category": "Team",
+  "categorySlug": "team",
+  "tags": [
+    "team",
+    "people",
+    "about",
+    "portraits",
+    "grid"
+  ],
+  "added": "2026-12-21",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import TeamPortraitGrid from \"@/components/ui/team-portrait-grid\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/team-portrait-grid.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "eyebrow",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "Required"
+        },
+        {
+          "name": "intro",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "members",
+          "description": "Each one has name, role and photo, and optionally bio and socials.",
+          "type": "TeamMember[]",
+          "default": "Required"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "dbd1e7321d87",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 88
+}

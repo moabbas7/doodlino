@@ -1,0 +1,110 @@
+{
+  "slug": "rolling-stat-ticker",
+  "name": "Rolling Stat Ticker",
+  "description": "A number that counts up or down to its target when it scrolls into view, with configurable duration, decimals, prefix and suffix. Free React code.",
+  "category": "Counters",
+  "categorySlug": "counters",
+  "tags": [
+    "counter",
+    "number",
+    "stats",
+    "animation",
+    "ticker"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import RollingStatTicker from \"@/components/ui/rolling-stat-ticker\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/rolling-stat-ticker.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "value",
+          "description": "Number to land on.",
+          "type": "number",
+          "default": "Required"
+        },
+        {
+          "name": "from",
+          "description": "Number to start from. Set it higher than `value` to count down.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "duration",
+          "description": "Animation length in seconds.",
+          "type": "number",
+          "default": "2"
+        },
+        {
+          "name": "delay",
+          "description": "Delay before counting starts, in seconds.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "decimals",
+          "description": "Digits after the decimal point.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "prefix",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "suffix",
+          "description": "",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "locale",
+          "description": "Locale used for thousands separators.",
+          "type": "string",
+          "default": "\"en-US\""
+        },
+        {
+          "name": "format",
+          "description": "Custom formatter; overrides decimals and locale.",
+          "type": "(n: number) => string",
+          "default": "None"
+        },
+        {
+          "name": "once",
+          "description": "Count only the first time it scrolls into view.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "6d2e792eaf8e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 89
+}

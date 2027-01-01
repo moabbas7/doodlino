@@ -1,0 +1,167 @@
+{
+  "slug": "glass-folder-cards",
+  "name": "Glass Folder Cards",
+  "description": "Frosted-glass folders that lean toward you on hover and open on click to fan out their files, with add-file and menu actions.",
+  "category": "Folders",
+  "categorySlug": "folders",
+  "tags": [
+    "folder",
+    "glassmorphism",
+    "files",
+    "3d",
+    "hover"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "Canvas",
+  "dependencies": [],
+  "importLine": "import GlassFolder from \"@/components/ui/glass-folder-cards\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/glass-folder-cards.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "label",
+          "description": "",
+          "type": "string",
+          "default": "\"My Files\""
+        },
+        {
+          "name": "meta",
+          "description": "The second line. Defaults to the number of files, which rolls as you add.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "tone",
+          "description": "`light` is milk glass, `dark` is smoked glass.",
+          "type": "\"light\" | \"dark\"",
+          "default": "\"light\""
+        },
+        {
+          "name": "art",
+          "description": "What the back panel holds. A preset, your own recipe, or `none` for a plain frosted back.",
+          "type": "ArtPreset | ArtRecipe | \"none\"",
+          "default": "\"aurora\""
+        },
+        {
+          "name": "seed",
+          "description": "A different arrangement of the same recipe.",
+          "type": "number",
+          "default": "3"
+        },
+        {
+          "name": "image",
+          "description": "Your own picture for the back panel, instead of generated art.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "files",
+          "description": "The folder's contents. Read once; after that the folder owns the list. Each one has name, and optionally meta, art, image and href.",
+          "type": "FolderFile[]",
+          "default": "Built in"
+        },
+        {
+          "name": "action",
+          "description": "`add` drops new files in, `more` opens a menu, `none` hides the key.",
+          "type": "\"add\" | \"more\" | \"none\"",
+          "default": "\"add\""
+        },
+        {
+          "name": "onAdd",
+          "description": "What `add` puts in the folder. Return nothing for an \"Untitled\" sheet.",
+          "type": "(files: FolderFile[]) => FolderFile | void",
+          "default": "None"
+        },
+        {
+          "name": "onFilesChange",
+          "description": "",
+          "type": "(files: FolderFile[]) => void",
+          "default": "None"
+        },
+        {
+          "name": "menu",
+          "description": "Items for the `more` menu. An Open / Close item is always first. Each one has label, and optionally onSelect and danger.",
+          "type": "FolderMenuItem[]",
+          "default": "None"
+        },
+        {
+          "name": "labelPlacement",
+          "description": "Where the label sits on the front panel.",
+          "type": "\"bottom-left\" | \"top-left\" | \"top-right\"",
+          "default": "\"bottom-left\""
+        },
+        {
+          "name": "open",
+          "description": "",
+          "type": "boolean",
+          "default": "None"
+        },
+        {
+          "name": "defaultOpen",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "onOpenChange",
+          "description": "",
+          "type": "(open: boolean) => void",
+          "default": "None"
+        },
+        {
+          "name": "onFileSelect",
+          "description": "Called when a file is chosen while the folder is open.",
+          "type": "(file: FolderFile, index: number) => void",
+          "default": "None"
+        },
+        {
+          "name": "width",
+          "description": "Width in px. Everything else scales with it; the height is 0.96 × width.",
+          "type": "number",
+          "default": "340"
+        },
+        {
+          "name": "appear",
+          "description": "Assemble itself the first time it scrolls into view.",
+          "type": "boolean",
+          "default": "true"
+        },
+        {
+          "name": "appearDelay",
+          "description": "Delay before that entrance, in ms — for staggering a row of folders.",
+          "type": "number",
+          "default": "0"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "style",
+          "description": "",
+          "type": "CSSProperties",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "8f04ba21a9e2",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 1326
+}

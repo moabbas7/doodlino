@@ -1,0 +1,66 @@
+{
+  "slug": "lamp-cord-theme-toggle",
+  "name": "Lamp Cord Theme Toggle",
+  "description": "A lamp with a cord: pull it down and let go, and the light and the page theme change together. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Toggles",
+  "categorySlug": "toggles",
+  "tags": [
+    "lamp",
+    "drag",
+    "next-themes"
+  ],
+  "added": "2026-12-24",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "next-themes"
+  ],
+  "importLine": "import LampCordThemeToggle from \"@/components/ui/lamp-cord-theme-toggle\";",
+  "install": "npm i motion next-themes",
+  "files": [
+    {
+      "path": "components/ui/lamp-cord-theme-toggle.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "size",
+          "description": "Width of the lamp in pixels; everything else follows.",
+          "type": "number",
+          "default": "132"
+        },
+        {
+          "name": "pull",
+          "description": "How far the cord has to be pulled before the lamp switches, in pixels.",
+          "type": "number",
+          "default": "34"
+        },
+        {
+          "name": "onChange",
+          "description": "",
+          "type": "(theme: \"light\" | \"dark\") => void",
+          "default": "None"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "2e8df281188d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 86
+}

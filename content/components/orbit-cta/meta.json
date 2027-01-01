@@ -1,0 +1,73 @@
+{
+  "slug": "orbit-cta",
+  "name": "Orbit CTA",
+  "description": "A call-to-action whose button sits at the centre of two dashed rings of app icons turning in opposite directions, icons staying upright. Free React code.",
+  "category": "CTAs",
+  "categorySlug": "ctas",
+  "tags": [
+    "cta",
+    "orbit",
+    "integrations",
+    "marketing"
+  ],
+  "added": "2026-12-19",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "",
+  "drawnWith": "",
+  "dependencies": [
+    "motion",
+    "lucide-react"
+  ],
+  "importLine": "import OrbitCta from \"@/components/ui/orbit-cta\";",
+  "install": "npm i motion lucide-react",
+  "files": [
+    {
+      "path": "components/ui/orbit-cta.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "title",
+          "description": "",
+          "type": "string",
+          "default": "\"Every tool your team uses, in one orbit.\""
+        },
+        {
+          "name": "description",
+          "description": "",
+          "type": "string",
+          "default": "Built in"
+        },
+        {
+          "name": "cta",
+          "description": "",
+          "type": "string",
+          "default": "\"Start free\""
+        },
+        {
+          "name": "href",
+          "description": "",
+          "type": "string",
+          "default": "\"#\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "9bd2b89f774d",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 107
+}

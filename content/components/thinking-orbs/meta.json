@@ -1,0 +1,112 @@
+{
+  "slug": "thinking-orbs",
+  "name": "Thinking Orbs",
+  "description": "A set of AI ‘thinking’ loading scenes made of orbiting, breathing orbs. Free React and Tailwind CSS code with an AI prompt.",
+  "category": "Loaders",
+  "categorySlug": "loaders",
+  "tags": [
+    "loader",
+    "ai",
+    "orbs",
+    "animation"
+  ],
+  "added": "2026-12-18",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [],
+  "importLine": "import { Orb, VARIANTS } from \"@/components/ui/thinking-orbs\";",
+  "install": "",
+  "files": [
+    {
+      "path": "components/ui/thinking-orbs.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "state",
+          "description": "",
+          "type": "undefined",
+          "default": "None"
+        },
+        {
+          "name": "variant",
+          "description": "",
+          "type": "undefined",
+          "default": "None"
+        },
+        {
+          "name": "size",
+          "description": "Width and height in px. Every orb is tuned to read at 20.",
+          "type": "number",
+          "default": "20"
+        },
+        {
+          "name": "speed",
+          "description": "How fast it runs: 1 is as designed, 0.5 half speed, 2 double. Every motion in the orb scales together.",
+          "type": "number",
+          "default": "1"
+        },
+        {
+          "name": "label",
+          "description": "What screen readers announce, like \"Thinking\". Without one the orb is hidden from them.",
+          "type": "string",
+          "default": "None"
+        },
+        {
+          "name": "shape",
+          "description": "The form the dots sit on, a sphere without one: a shape from `@yogesharc/thinking-orbs/shapes`, or your own, as an `OrbShape` or just its `points` function. Define it outside your component, or the orb redraws every render.",
+          "type": "OrbShape | OrbShape[\"points\"]",
+          "default": "None"
+        },
+        {
+          "name": "render",
+          "description": "How the dots are drawn, circles without one: a render from `@yogesharc/thinking-orbs/renders`, or your own. It has mount, and optionally flat.",
+          "type": "OrbRender",
+          "default": "None"
+        },
+        {
+          "name": "density",
+          "description": "How many dots, as a multiple of the tuned count.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "dotSize",
+          "description": "How big each dot is, as a multiple of the tuned size.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "tilt",
+          "description": "How far it's seen from above, in degrees: 0 side on, 90 straight down. Tuned to 20.",
+          "type": "number",
+          "default": "None"
+        },
+        {
+          "name": "paused",
+          "description": "",
+          "type": "boolean",
+          "default": "false"
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "d622c5e0e96e",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 545
+}

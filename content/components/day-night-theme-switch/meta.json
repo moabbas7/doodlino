@@ -1,0 +1,79 @@
+{
+  "slug": "day-night-theme-switch",
+  "name": "Day Night Theme Switch",
+  "description": "A light and dark mode switch drawn as a little sky: the sun slides over and turns into a cratered moon while clouds sink and stars come out. Free React code.",
+  "category": "Toggles",
+  "categorySlug": "toggles",
+  "tags": [
+    "theme",
+    "dark-mode",
+    "toggle",
+    "switch",
+    "animation"
+  ],
+  "added": "2026-12-20",
+  "isNew": false,
+  "madeFor": "React 19, Next.js, Tailwind CSS v4",
+  "reducedMotion": "Respected",
+  "drawnWith": "",
+  "dependencies": [
+    "motion"
+  ],
+  "importLine": "import DayNightThemeSwitch from \"@/components/ui/day-night-theme-switch\";",
+  "install": "npm i motion",
+  "files": [
+    {
+      "path": "components/ui/day-night-theme-switch.tsx",
+      "lang": "tsx"
+    }
+  ],
+  "props": [
+    {
+      "component": "",
+      "rows": [
+        {
+          "name": "theme",
+          "description": "Controlled theme. Leave empty to read and write the `dark` class on <html>.",
+          "type": "\"light\" | \"dark\"",
+          "default": "None"
+        },
+        {
+          "name": "onThemeChange",
+          "description": "",
+          "type": "(theme: ThemeMode) => void",
+          "default": "None"
+        },
+        {
+          "name": "storageKey",
+          "description": "localStorage key used to remember the choice (uncontrolled mode only).",
+          "type": "string",
+          "default": "\"theme\""
+        },
+        {
+          "name": "size",
+          "description": "",
+          "type": "\"sm\" | \"md\" | \"lg\"",
+          "default": "\"md\""
+        },
+        {
+          "name": "label",
+          "description": "Accessible label for the switch.",
+          "type": "string",
+          "default": "\"Dark mode\""
+        },
+        {
+          "name": "className",
+          "description": "Extra Tailwind classes.",
+          "type": "string",
+          "default": "None"
+        }
+      ],
+      "note": ""
+    }
+  ],
+  "credits": [],
+  "sourceHash": "c5a8f16e2af1",
+  "fixes": [],
+  "fixesKey": "",
+  "lines": 154
+}
